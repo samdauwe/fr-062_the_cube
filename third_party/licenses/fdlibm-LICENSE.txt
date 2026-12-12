@@ -1,0 +1,12 @@
+fdlibm (Sun Microsystems) and its FreeBSD msun derivatives, used by include/cube/core/gfxmath/fdlibm.inc and fdlibm_extra.inc
+to compute sin, cos, atan, pow, exp, log and log2 identically on every host (the original production linked the same Sun code
+through its C runtime).
+
+====================================================
+Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+
+Developed at SunPro, a Sun Microsystems, Inc. business.
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.
+====================================================

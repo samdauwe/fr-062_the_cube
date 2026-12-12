@@ -1,0 +1,18 @@
+--- a/a/wz4_modmtrl.hpp
++++ b/b/wz4_modmtrl.hpp
+@@ -214,6 +214,7 @@
+ 
+ class ModMtrlParaAssign
+ {
++public:
+   struct ModPara
+   {
+     sInt SourceOffset;
+@@ -318,6 +319,7 @@
+ 
+ class ModMtrl : public Wz4Mtrl
+ {
++public:
+   sArray<CachedModShader *>Cache;
+ 
+   sInt Flags;

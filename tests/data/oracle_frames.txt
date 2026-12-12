@@ -1,0 +1,5841 @@
+# Ground truth from the ORIGINAL render nodes (tools/oracle -frames): what wz4player does for each time of frame_times.txt, with recording hooks instead of drawing. Format: tools/oracle/oracle_frames.inc.
+# Regenerate: tools/oracle/build_oracle.sh build/oracle && (cd build/oracle && ./oracle <fr-062_merged2.wz4> -frames <unpacked pak dir> -frametimes ../../tests/data/frame_times.txt)
+frame 0 tb=0
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=2e82e644 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 729628f1
+par 12 faad804b
+camflag 1 setcam 1
+frame 1 tb=63763
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=ffa594d1 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 729628f1
+par 12 ffc92eaa
+camflag 1 setcam 1
+frame 2 tb=260814
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=fdb3c793 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 729628f1
+par 12 58b4824c
+camflag 1 setcam 1
+frame 3 tb=313012
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=e0a28a22 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 3 726bbf4d
+prep 1 ae40e361
+pass main 1 087258f2
+end 1
+sim 37 a0788ed6
+par 14 d5d7ce86
+camflag 1 setcam 1
+frame 4 tb=459265
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=823c685a env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 3 726bbf4d
+prep 1 1640e51c
+pass main 1 087258f2
+end 1
+sim 37 a0788ed6
+par 14 26b1589c
+camflag 1 setcam 1
+frame 5 tb=521152
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=a348b82f env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 3 726bbf4d
+prep 1 1640e51c
+pass main 1 087258f2
+end 1
+sim 37 a0788ed6
+par 14 2172630c
+camflag 1 setcam 1
+frame 6 tb=536892
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=60fc8bc2 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 5 ac297fc8
+prep 2 28affc7d
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 79701a9b
+camflag 1 setcam 1
+frame 7 tb=562993
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=a4e97446 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 5 ac297fc8
+prep 2 815bd801
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 077197d0
+camflag 1 setcam 1
+frame 8 tb=566425
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=088f0c88 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 5 ac297fc8
+prep 2 4cf509b8
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 a96db7d8
+camflag 1 setcam 1
+frame 9 tb=634624
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=13a31523 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 c75a9d36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 5 ac297fc8
+prep 2 87643b7b
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 e16878b7
+camflag 1 setcam 1
+frame 10 tb=649484
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=e691fa29 env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 5 ac297fc8
+prep 2 811a5b3b
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 6ad641a3
+camflag 1 setcam 1
+frame 11 tb=656666
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=b54472ef env=88773f4e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=88773f4e
+mat 5 ac297fc8
+prep 2 ab3d342a
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 3679bd32
+camflag 1 setcam 1
+frame 12 tb=946870
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=eec44432 env=d97ad0cc
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d97ad0cc
+mat 5 ac297fc8
+prep 2 caa734e9
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 2d940e64
+camflag 1 setcam 1
+frame 13 tb=947709
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=bfadb634 env=fab21923
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fab21923
+mat 5 ac297fc8
+prep 2 caa734e9
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 12807769
+camflag 1 setcam 1
+frame 14 tb=1002931
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=fa941bce env=5ef01295
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5ef01295
+mat 5 ac297fc8
+prep 2 2e23ac4a
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 c1c4226d
+camflag 1 setcam 1
+frame 15 tb=1014881
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=8b4003d3 env=86d219d9
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=86d219d9
+mat 5 ac297fc8
+prep 2 f650052f
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 e125fabe
+camflag 1 setcam 1
+frame 16 tb=1022152
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=f7bbeb62 env=3148c932
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3148c932
+mat 5 ac297fc8
+prep 2 49f46e9f
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 73d86877
+camflag 1 setcam 1
+frame 17 tb=1048575
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=1df6b80b env=9ba9a00c
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9ba9a00c
+mat 5 ac297fc8
+prep 2 38c24b37
+pass main 2 3faaf023
+end 1
+sim 38 08b5e773
+par 16 ef239428
+camflag 1 setcam 1
+frame 18 tb=1048576
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=0acfb3d8 env=d355872e
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d355872e
+mat 3 51a52abe
+prep 1 9987df38
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 82ebd9b4
+camflag 1 setcam 1
+frame 19 tb=1135598
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3ae0512c env=5c9d1334
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5c9d1334
+mat 3 51a52abe
+prep 1 9987df38
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 78ab6255
+camflag 1 setcam 1
+frame 20 tb=1234582
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=b34a1bd7 env=e5019e8d
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e5019e8d
+mat 3 51a52abe
+prep 1 9987df38
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 13b179ba
+camflag 1 setcam 1
+frame 21 tb=1244821
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=f2e5e208 env=54f4bd16
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=54f4bd16
+mat 3 51a52abe
+prep 1 9987df38
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 e2a9f8fb
+camflag 1 setcam 1
+frame 22 tb=1883969
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=05d8e286 env=dc769388
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=dc769388
+mat 3 51a52abe
+prep 1 9987df38
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 21e2ebc3
+camflag 1 setcam 1
+frame 23 tb=1963097
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=ecea9674 env=3f87185b
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3f87185b
+mat 3 51a52abe
+prep 1 50ba7eb3
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 d616808b
+camflag 1 setcam 1
+frame 24 tb=2097151
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=cd491689 env=03b55957
+mat 8 69cd886e
+prep 2 399833c6
+pass main 3 74b6b081
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=03b55957
+mat 3 51a52abe
+prep 1 2fb96737
+pass main 1 45a6de38
+end 1
+sim 37 a7a436f0
+par 14 740a1753
+camflag 1 setcam 1
+frame 25 tb=2097152
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d683ec9b env=d885781d
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d885781d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 fb56c392
+camflag 1 setcam 1
+frame 26 tb=2186214
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=77c6fb05 env=f8f0ad26
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f8f0ad26
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 bfa86bd9
+camflag 1 setcam 1
+frame 27 tb=2209444
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d94cb047 env=3caa82e8
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3caa82e8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 13181f91
+camflag 1 setcam 1
+frame 28 tb=2397885
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=541ce17f env=084dda28
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=084dda28
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 c93d948b
+camflag 1 setcam 1
+frame 29 tb=2538335
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=29dc3e65 env=d6821edd
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d6821edd
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 864aaad4
+camflag 1 setcam 1
+frame 30 tb=2643420
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=46530835 env=5dda7b23
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5dda7b23
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 2af44d4e
+camflag 1 setcam 1
+frame 31 tb=3145727
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7e63ff78 env=0d6c4a70
+mat 8 790dbfa0
+prep 1 59bb1f51
+pass znormal 1 0f0a27a8
+pass main 3 38aaa548
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0d6c4a70
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 227792b4
+par 12 eb492042
+camflag 1 setcam 1
+frame 32 tb=3145728
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4dd0636f env=5480ff52
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5480ff52
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 e1725083
+camflag 1 setcam 1
+frame 33 tb=3281687
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=22f0647f env=4ad839a7
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4ad839a7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 e1adb889
+camflag 1 setcam 1
+frame 34 tb=3360702
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=eebedb09 env=4e104019
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4e104019
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 9d407b4b
+camflag 1 setcam 1
+frame 35 tb=3403230
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1e9b8274 env=6f5ef0ae
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6f5ef0ae
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 b6ba556a
+camflag 1 setcam 1
+frame 36 tb=3412206
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=cfd8b1c1 env=282a0b08
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=282a0b08
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 724b4b45
+camflag 1 setcam 1
+frame 37 tb=3496753
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7273b902 env=7bcc8ee0
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7bcc8ee0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 5491a776
+camflag 1 setcam 1
+frame 38 tb=3810195
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a02f4f1e env=382cef5d
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=382cef5d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 f01ec445
+camflag 1 setcam 1
+frame 39 tb=3832094
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=6e8509d3 env=c7f8e8b1
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c7f8e8b1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 69612723
+camflag 1 setcam 1
+frame 40 tb=3902561
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8bb8188e env=e625e8e2
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e625e8e2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 1e191c97
+camflag 1 setcam 1
+frame 41 tb=4053094
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b818e7be env=39de7eda
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=39de7eda
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 ff7c9269
+camflag 1 setcam 1
+frame 42 tb=4119063
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c2a9928d env=d85ea526
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d85ea526
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 3994952c
+camflag 1 setcam 1
+frame 43 tb=4194303
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=6d47737c env=df6c454e
+mat 9 4323628b
+prep 2 399833c6
+pass znormal 2 e8b251ce
+pass main 4 d2582568
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=df6c454e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 9dff113b
+par 12 e3f8ec66
+camflag 1 setcam 1
+frame 44 tb=4194304
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e56b0e42 env=69c2081c
+mat 9 2b9d2570
+prep 2 909eea57
+pass znormal 2 49e4ab17
+pass main 4 1b979076
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=69c2081c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 66a7fd8f
+camflag 1 setcam 1
+frame 45 tb=4456619
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1ef96652 env=6ae549fb
+mat 9 bacaf6f8
+prep 2 987ec4e4
+pass znormal 2 a86c98d8
+pass main 4 15ca7a89
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6ae549fb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 1d17b738
+camflag 1 setcam 1
+frame 46 tb=4546624
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ecfb9a58 env=765a38a6
+mat 9 03cfd248
+prep 2 557b8565
+pass znormal 2 5f128195
+pass main 4 d40fbec4
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=765a38a6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 46c0566a
+camflag 1 setcam 1
+frame 47 tb=4589592
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7eac4b7f env=9c002ba4
+mat 9 4a7ab098
+prep 2 201e4544
+pass znormal 2 50d59eec
+pass main 4 ac74e779
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9c002ba4
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 d6e1d3cc
+camflag 1 setcam 1
+frame 48 tb=4619830
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3bfa7a1f env=0b721881
+mat 9 9c3ca3ec
+prep 2 1901dd0e
+pass znormal 2 c36ee7de
+pass main 4 24cece0f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0b721881
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 7c574f16
+camflag 1 setcam 1
+frame 49 tb=4646415
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c641970f env=c2ff52f1
+mat 9 3cf46298
+prep 2 f949c80c
+pass znormal 2 c123e1fc
+pass main 4 05cfa349
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c2ff52f1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 12b15007
+camflag 1 setcam 1
+frame 50 tb=4741415
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5e77b354 env=b77ea063
+mat 9 109ed034
+prep 2 1c484409
+pass znormal 2 6fe28bad
+pass main 4 57038778
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b77ea063
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 bbe0d330
+camflag 1 setcam 1
+frame 51 tb=4788017
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a445ca1f env=25310eec
+mat 9 0ac880d8
+prep 2 98741d7e
+pass znormal 2 16e2a112
+pass main 4 c41e903f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=25310eec
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 e1af281c
+camflag 1 setcam 1
+frame 52 tb=4962102
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f924de7f env=a84cce7a
+mat 9 eb804b34
+prep 2 2003c488
+pass znormal 2 4066d3c4
+pass main 4 7ebfe8a9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a84cce7a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 44da7b09
+camflag 1 setcam 1
+frame 53 tb=5030222
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e4ba9803 env=c2215352
+mat 9 bd1cc338
+prep 2 98ef00ad
+pass znormal 2 94f10dc5
+pass main 4 10819cb4
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c2215352
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 8f7f9d68
+camflag 1 setcam 1
+frame 54 tb=5242879
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=398f0d9e env=d1a7589c
+mat 9 4ae6f3d0
+prep 2 8f216ec1
+pass znormal 2 13426bd9
+pass main 4 bf830ca0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d1a7589c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 c6e7fbe9
+camflag 1 setcam 1
+frame 55 tb=5242880
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9ccbf196 env=09d893c8
+mat 9 f2eebbb0
+prep 2 b587625b
+pass znormal 2 603b1b2b
+pass main 4 f5fedbde
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=09d893c8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 23fd4de5
+camflag 1 setcam 1
+frame 56 tb=5272660
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b4da534b env=b234ac1d
+mat 9 3bf5e7a8
+prep 2 7582f2a2
+pass znormal 2 0300628e
+pass main 4 b00138fb
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b234ac1d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 e79a5a17
+camflag 1 setcam 1
+frame 57 tb=5361754
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f0f5eb47 env=2633a841
+mat 9 cbf958f8
+prep 2 d961d128
+pass znormal 2 1b7cff24
+pass main 4 fd47344d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2633a841
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 9ee6cb53
+camflag 1 setcam 1
+frame 58 tb=5379807
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=de295240 env=0d0426c8
+mat 9 7456ea04
+prep 2 e1c607c9
+pass znormal 2 27a47a4d
+pass main 4 2459d728
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0d0426c8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 12d3a2d5
+camflag 1 setcam 1
+frame 59 tb=5419906
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=393f710d env=c5156d13
+mat 9 61bb8d18
+prep 2 1efaa2e3
+pass znormal 2 6e359d37
+pass main 4 b113204a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c5156d13
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 904aae0e
+camflag 1 setcam 1
+frame 60 tb=5434235
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=6d49490c env=60757220
+mat 9 26cd6810
+prep 2 8d5bdcbc
+pass znormal 2 a59e67e4
+pass main 4 2aefad79
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=60757220
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 359c8e80
+camflag 1 setcam 1
+frame 61 tb=5504218
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e9caee9d env=124739c0
+mat 9 b5d563e4
+prep 2 909efb66
+pass znormal 2 94b2b2ce
+pass main 4 189da2b7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=124739c0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 6239e82e
+camflag 1 setcam 1
+frame 62 tb=5620484
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=6faabfb6 env=603a1322
+mat 9 c3ebdc20
+prep 2 4296b2c4
+pass znormal 2 99f97530
+pass main 4 b90f8ba1
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=603a1322
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 955f070a
+camflag 1 setcam 1
+frame 63 tb=5652651
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=483ea52a env=929272a2
+mat 9 14e19408
+prep 2 12ccd2bb
+pass znormal 2 71eb088f
+pass main 4 288fd9ee
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=929272a2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 618dd927
+camflag 1 setcam 1
+frame 64 tb=5662327
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a85ffb30 env=d360d680
+mat 9 15bee40c
+prep 2 f10b25d0
+pass znormal 2 21212f50
+pass main 4 84e6a431
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d360d680
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 e9b94f6c
+camflag 1 setcam 1
+frame 65 tb=5679479
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e240b83f env=05f1eff6
+mat 9 d0fc7950
+prep 2 ea9590d3
+pass znormal 2 b102bd53
+pass main 4 1a2ee45e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=05f1eff6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 4bbacd7e
+camflag 1 setcam 1
+frame 66 tb=5740864
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7418cdad env=266cabeb
+mat 9 329937c4
+prep 2 76ae35a6
+pass znormal 2 d4c96b2e
+pass main 4 387746f7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=266cabeb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 8411c527
+camflag 1 setcam 1
+frame 67 tb=5761009
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9472d7ff env=15dc57cd
+mat 9 ea177510
+prep 2 0e1dad15
+pass znormal 2 0c43c121
+pass main 4 b7bf76c8
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=15dc57cd
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 4cc7ac3e
+camflag 1 setcam 1
+frame 68 tb=5771659
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=dd142409 env=0caee4a5
+mat 9 37cbcf90
+prep 2 de898b90
+pass znormal 2 ac662234
+pass main 4 b7a60235
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0caee4a5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 f22927eb
+camflag 1 setcam 1
+frame 69 tb=5786837
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=fcea6b47 env=8f45cdf7
+mat 9 8949ec10
+prep 2 0e20e8da
+pass znormal 2 a3130f4e
+pass main 4 f1f87a17
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8f45cdf7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 4d8a916a
+camflag 1 setcam 1
+frame 70 tb=5802747
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=49afb5b3 env=7db1b964
+mat 9 92273d00
+prep 2 eac38d1b
+pass znormal 2 26b8bbef
+pass main 4 bd6397ca
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7db1b964
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 ed69701e
+camflag 1 setcam 1
+frame 71 tb=5805819
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bd54ac07 env=b50b0816
+mat 9 2839ea60
+prep 2 5431d6f2
+pass znormal 2 d6edff96
+pass main 4 f51263bf
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b50b0816
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 04b6a64f
+camflag 1 setcam 1
+frame 72 tb=6277253
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c64e4974 env=77dc6f90
+mat 9 087a9eb0
+prep 2 9b51a3f2
+pass znormal 2 bb978aa6
+pass main 4 5aef7927
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=77dc6f90
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 2cb59cf4
+camflag 1 setcam 1
+frame 73 tb=6291455
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3adf2a75 env=9ab22efe
+mat 9 5bdbfe84
+prep 2 506695b9
+pass znormal 2 d3c2c41d
+pass main 4 e8255478
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9ab22efe
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 36 a3404c8c
+par 12 b7d61498
+camflag 1 setcam 1
+frame 74 tb=6291456
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bd442ade env=3353f003
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3353f003
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 a95b5e93
+camflag 1 setcam 1
+frame 75 tb=6549660
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c5cc9ace env=4e039061
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4e039061
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 d2e7eebf
+camflag 1 setcam 1
+frame 76 tb=6707541
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4bf6bbb2 env=43ec3ea6
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=43ec3ea6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 a3d0a803
+camflag 1 setcam 1
+frame 77 tb=6780721
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8435b269 env=8a0eaff1
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8a0eaff1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 1f6a358c
+camflag 1 setcam 1
+frame 78 tb=6786414
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bd942ee7 env=47777577
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=47777577
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 65ab3fba
+camflag 1 setcam 1
+frame 79 tb=7134187
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bce4852a env=e40a6faf
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e40a6faf
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 7c25dbec
+camflag 1 setcam 1
+frame 80 tb=7340031
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=eaef9432 env=bdde4d78
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=bdde4d78
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 da0120d3
+camflag 1 setcam 1
+frame 81 tb=7340032
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b18a52ef env=2e8f3627
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2e8f3627
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 5b215780
+camflag 1 setcam 1
+frame 82 tb=7459422
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3e99b380 env=c683f0bb
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c683f0bb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 fa3557be
+camflag 1 setcam 1
+frame 83 tb=7695308
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=40729399 env=0cc379e6
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0cc379e6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 06f642df
+camflag 1 setcam 1
+frame 84 tb=7746381
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=02eb5683 env=8ea7317a
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8ea7317a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 34e38636
+camflag 1 setcam 1
+frame 85 tb=7865610
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9f033861 env=84c510d1
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=84c510d1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 6c960217
+camflag 1 setcam 1
+frame 86 tb=7895139
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=de01ef79 env=7e19c4eb
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7e19c4eb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 c0b5cc72
+camflag 1 setcam 1
+frame 87 tb=7931729
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bf3a98f7 env=360430b8
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=360430b8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 fc7365c8
+camflag 1 setcam 1
+frame 88 tb=7989604
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=58d92785 env=afdb3c10
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=afdb3c10
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 12aafe11
+camflag 1 setcam 1
+frame 89 tb=8010837
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=0f0363dd env=2c575b6c
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2c575b6c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 28076062
+camflag 1 setcam 1
+frame 90 tb=8014363
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b4722524 env=cc9c673f
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cc9c673f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 e10116f2
+camflag 1 setcam 1
+frame 91 tb=8363426
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f2c340fd env=92993f64
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=92993f64
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 b4b211d2
+camflag 1 setcam 1
+frame 92 tb=8388607
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=28f2d45d env=ceba4423
+mat 11 da222379
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 4 d392a18e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ceba4423
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 46975e95
+par 14 001c2ec2
+camflag 1 setcam 1
+frame 93 tb=8388608
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=db168475 env=59c0b566
+mat 10 eb283292
+prep 2 7437120d
+pass znormal 2 0ec0cc61
+pass main 5 21ed167f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=59c0b566
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 1c9144ce
+camflag 1 setcam 1
+frame 94 tb=8509855
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4e768459 env=fc03ab3d
+mat 10 a293d86a
+prep 2 76b1bb3e
+pass znormal 2 5e8643e6
+pass main 5 6485b600
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fc03ab3d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 fadb7682
+camflag 1 setcam 1
+frame 95 tb=8543631
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e8eec87b env=dd80b2c5
+mat 10 18f4ec52
+prep 2 e0a1e708
+pass znormal 2 b7530e2c
+pass main 5 820a62a6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=dd80b2c5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 53bf3384
+camflag 1 setcam 1
+frame 96 tb=8654115
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=774e8aa5 env=3b22350b
+mat 10 c05078b2
+prep 2 954fb653
+pass znormal 2 88899a57
+pass main 5 a8451415
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3b22350b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 5299a08a
+camflag 1 setcam 1
+frame 97 tb=8711413
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=39ce6f27 env=6688ae88
+mat 10 92b50b82
+prep 2 fdf38922
+pass znormal 2 af9c48ca
+pass main 5 20333058
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6688ae88
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 536941be
+camflag 1 setcam 1
+frame 98 tb=8718433
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4e008c9c env=da09dc1e
+mat 10 8a86be1e
+prep 2 ca801373
+pass znormal 2 36aca333
+pass main 5 75e1be69
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=da09dc1e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 9b21adf7
+camflag 1 setcam 1
+frame 99 tb=8731241
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=10e3599f env=cc726715
+mat 10 66238016
+prep 2 08701698
+pass znormal 2 ce933aac
+pass main 5 bbce6cfa
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cc726715
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 99b3eca4
+camflag 1 setcam 1
+frame 100 tb=8744885
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a92a07b7 env=cddcaa39
+mat 10 2679f716
+prep 2 b1538c55
+pass znormal 2 bdd7d8a9
+pass main 5 43c54efb
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cddcaa39
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 1758b99c
+camflag 1 setcam 1
+frame 101 tb=8748641
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=240c4360 env=864dc304
+mat 10 576f8436
+prep 2 543b4803
+pass znormal 2 c4a48cbb
+pass main 5 bef646c9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=864dc304
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 e501d8c9
+camflag 1 setcam 1
+frame 102 tb=9181103
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c35ad1e2 env=b066b9d3
+mat 10 7e106172
+prep 2 4187071a
+pass znormal 2 dc2551d2
+pass main 5 8e743d60
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b066b9d3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 3a89df6c
+camflag 1 setcam 1
+frame 103 tb=9211420
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=2b49555d env=8a340c49
+mat 10 c833ff16
+prep 2 582bd22c
+pass znormal 2 c105b7c4
+pass main 5 05c81a02
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8a340c49
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 9ea495f6
+camflag 1 setcam 1
+frame 104 tb=9289686
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ab830511 env=4368bee7
+mat 10 f9452be6
+prep 2 5baaaf83
+pass znormal 2 cc7738f3
+pass main 5 3fea65f5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4368bee7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 afdb1ec1
+camflag 1 setcam 1
+frame 105 tb=9382808
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=91d6e07a env=bd995033
+mat 10 11051af2
+prep 2 79557f7d
+pass znormal 2 59704d55
+pass main 5 cc6d92af
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=bd995033
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 089fb8af
+camflag 1 setcam 1
+frame 106 tb=9437183
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=93c6c87c env=90c5e195
+mat 10 2118ab36
+prep 2 2b1c334f
+pass znormal 2 d63ad017
+pass main 5 76862599
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=90c5e195
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 d566019d
+camflag 1 setcam 1
+frame 107 tb=9437184
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3bb92fdb env=cfe82687
+mat 10 fac83ef2
+prep 2 e147fb95
+pass znormal 2 45842a65
+pass main 5 7c7a8397
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cfe82687
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 c6454371
+camflag 1 setcam 1
+frame 108 tb=9456654
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=05b2780e env=bbd6274b
+mat 10 8dbc94da
+prep 2 5b2a6d2e
+pass znormal 2 b835c64e
+pass main 5 f839bd44
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=bbd6274b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 60a9d8cb
+camflag 1 setcam 1
+frame 109 tb=9746187
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f2d5f296 env=a809afad
+mat 10 a6056286
+prep 2 4be681a4
+pass znormal 2 a150a054
+pass main 5 b1c7a032
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a809afad
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 d88532e7
+camflag 1 setcam 1
+frame 110 tb=10140648
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8c7faafc env=4e8193b3
+mat 10 e54e2426
+prep 2 4f0e1499
+pass znormal 2 936a930d
+pass main 5 ca0e46ff
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4e8193b3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 1a44b738
+camflag 1 setcam 1
+frame 111 tb=10258325
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a458f426 env=394428d9
+mat 10 9634851a
+prep 2 01bd21a6
+pass znormal 2 5aeaeaf2
+pass main 5 ec053c68
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=394428d9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 ba45de0f
+camflag 1 setcam 1
+frame 112 tb=10282096
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=39e988d7 env=17e3b97d
+mat 10 4d07dcf2
+prep 2 894bd1c4
+pass znormal 2 01e08c30
+pass main 5 6018fb02
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=17e3b97d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 7b89949e
+camflag 1 setcam 1
+frame 113 tb=10314482
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=0991a383 env=cdd5a5bb
+mat 10 cd6f01b2
+prep 2 befa5065
+pass znormal 2 f3dcb10d
+pass main 5 191073a7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cdd5a5bb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 3be233ad
+camflag 1 setcam 1
+frame 114 tb=10322739
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=78291028 env=563a5d0a
+mat 10 fdd681aa
+prep 2 05833b4a
+pass znormal 2 f906cf0e
+pass main 5 b031f490
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=563a5d0a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 fbb855f5
+camflag 1 setcam 1
+frame 115 tb=10366693
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=18014fbd env=cc2cc056
+mat 10 9ce6940a
+prep 2 49f120da
+pass znormal 2 2d939992
+pass main 5 1132c470
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cc2cc056
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 3d81413d
+camflag 1 setcam 1
+frame 116 tb=10397757
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=83070c46 env=ede1d558
+mat 10 d2d73bae
+prep 2 2c25234d
+pass znormal 2 727df7a9
+pass main 5 441a0773
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ede1d558
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 39772327
+camflag 1 setcam 1
+frame 117 tb=10481584
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d9fb5f32 env=e67c94d3
+mat 10 92ee0166
+prep 2 5059a86f
+pass znormal 2 533d125f
+pass main 5 6de8a0b1
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e67c94d3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 8ba37d17
+camflag 1 setcam 1
+frame 118 tb=10485759
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=010ce61d env=09fbc977
+mat 10 5c0c05ca
+prep 2 f2e0dbde
+pass znormal 2 24cebe1a
+pass main 5 991b3430
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=09fbc977
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 8abb8dc2
+par 13 5c18aa6c
+camflag 1 setcam 1
+frame 119 tb=10485760
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=62297b3d env=46f8aa72
+mat 10 d218d544
+prep 2 0f4722aa
+pass znormal 2 2a8cceee
+pass main 5 3aee6c15
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=46f8aa72
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 89838bb4
+camflag 1 setcam 1
+frame 120 tb=10556136
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e1a83bb3 env=0b29a033
+mat 10 4f98a85c
+prep 2 500a8be2
+pass znormal 2 fc7b79d2
+pass main 5 aed4c42d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0b29a033
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 5fb08763
+camflag 1 setcam 1
+frame 121 tb=10586497
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=55277acc env=412c0720
+mat 10 f2c18fe4
+prep 2 cff63012
+pass znormal 2 02b3309e
+pass main 5 16cad291
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=412c0720
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 7257bcad
+camflag 1 setcam 1
+frame 122 tb=10682907
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ae44b8e7 env=26093461
+mat 10 08e0a7a0
+prep 2 1db03a7c
+pass znormal 2 94899804
+pass main 5 9d9b7abf
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=26093461
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 68d08aa2
+camflag 1 setcam 1
+frame 123 tb=10922350
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=cf97784d env=0bdcc8d5
+mat 10 1a9d5acc
+prep 2 edd7c06f
+pass znormal 2 3aacb38b
+pass main 5 b98a6d20
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0bdcc8d5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 f533ebdf
+camflag 1 setcam 1
+frame 124 tb=10949968
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8c472d2e env=337fd8b6
+mat 10 e208ea58
+prep 2 e3d9faad
+pass znormal 2 7ec9effd
+pass main 5 0287a19e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=337fd8b6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 144258f3
+camflag 1 setcam 1
+frame 125 tb=10996872
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3fe4aa8d env=bdfca8cc
+mat 10 12c45140
+prep 2 74d542b9
+pass znormal 2 eff58631
+pass main 5 a0718c92
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=bdfca8cc
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 edcb0ea0
+camflag 1 setcam 1
+frame 126 tb=11161717
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8f8c0915 env=6b04bf59
+mat 10 5cca88bc
+prep 2 70edc2f2
+pass znormal 2 f9aea9f6
+pass main 5 6229b7f5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6b04bf59
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 b5587b7a
+camflag 1 setcam 1
+frame 127 tb=11407067
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ed5683ef env=ee9de6b0
+mat 10 4f2cbbcc
+prep 2 adb587b6
+pass znormal 2 6405645e
+pass main 5 fbd22b49
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ee9de6b0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 70cc814a
+camflag 1 setcam 1
+frame 128 tb=11497163
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b2657e2c env=0c26f466
+mat 10 a99f6b44
+prep 2 3cb98b48
+pass znormal 2 0c5411a0
+pass main 5 36ff9977
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0c26f466
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 a9323900
+camflag 1 setcam 1
+frame 129 tb=11499865
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7e1759ca env=5e5d8d0e
+mat 10 edb3d9a4
+prep 2 10c4cb38
+pass znormal 2 591ca09c
+pass main 5 f0dc7833
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5e5d8d0e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 2091c706
+camflag 1 setcam 1
+frame 130 tb=11500671
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1797aebd env=a832bd53
+mat 10 a2003838
+prep 2 0827dc61
+pass znormal 2 6464b31d
+pass main 5 fc25f872
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a832bd53
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 a9f767cb
+camflag 1 setcam 1
+frame 131 tb=11506898
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bd055c05 env=1288782e
+mat 10 754f4e20
+prep 2 469581b0
+pass znormal 2 cda45808
+pass main 5 b42dd003
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1288782e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 cb861e51
+camflag 1 setcam 1
+frame 132 tb=11517044
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=97e65aae env=0901046a
+mat 10 0c8eb298
+prep 2 81342655
+pass znormal 2 daa60545
+pass main 5 a9a643a6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0901046a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 9edfaab6
+camflag 1 setcam 1
+frame 133 tb=11518025
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=676b7702 env=7751d542
+mat 10 ddb5001c
+prep 2 182405ca
+pass znormal 2 96539ab6
+pass main 5 8cb6eed5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7751d542
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 6c34bafa
+camflag 1 setcam 1
+frame 134 tb=11534335
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9bfe5299 env=abdbff3e
+mat 10 d09bf5c0
+prep 2 a765fbc8
+pass znormal 2 761d3464
+pass main 5 7a0ffd6f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=abdbff3e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 1a232d71
+camflag 1 setcam 1
+frame 135 tb=11534336
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d9c2479a env=db52fd7e
+mat 10 b29d76cc
+prep 2 475284fe
+pass znormal 2 75c77bc2
+pass main 5 0ce82d59
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=db52fd7e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 13ba863d
+camflag 1 setcam 1
+frame 136 tb=11611269
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=fb118efa env=21a6d2b8
+mat 10 3c3c07f0
+prep 2 b628f2b3
+pass znormal 2 84f5c9db
+pass main 5 2c9c44ec
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=21a6d2b8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 2eea1d7c
+camflag 1 setcam 1
+frame 137 tb=11644140
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e28ad653 env=3de9b4fa
+mat 10 2d92dd00
+prep 2 d132d970
+pass znormal 2 32c7d610
+pass main 5 a9db7d13
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3de9b4fa
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 7adb9b1a
+camflag 1 setcam 1
+frame 138 tb=11863303
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1e375c90 env=e6c67974
+mat 10 934f8b14
+prep 2 a8ce44d5
+pass znormal 2 d52a17d1
+pass main 5 8e7837c2
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e6c67974
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 dd832a78
+camflag 1 setcam 1
+frame 139 tb=11865788
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9ce05aa5 env=fafac604
+mat 10 623b79ec
+prep 2 2e29495f
+pass znormal 2 7254aeeb
+pass main 5 e83027f8
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fafac604
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 e0036e58
+camflag 1 setcam 1
+frame 140 tb=11937784
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e3eb5fe6 env=6e43a5ca
+mat 10 d39e0534
+prep 2 f13a6d5a
+pass znormal 2 c7567ace
+pass main 5 40fa1c31
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6e43a5ca
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 af8493c8
+camflag 1 setcam 1
+frame 141 tb=11984097
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=cca7ea5b env=4bbbdac3
+mat 10 76f50054
+prep 2 76270d99
+pass znormal 2 f64d2689
+pass main 5 e45cf986
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4bbbdac3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 38f44bdd
+camflag 1 setcam 1
+frame 142 tb=12004210
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c43202fa env=ced2c001
+mat 10 cd89de1c
+prep 2 9f51df9a
+pass znormal 2 2fb501b2
+pass main 5 0775b08d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ced2c001
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 c0e92d2b
+camflag 1 setcam 1
+frame 143 tb=12150299
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7e4b30b9 env=9c1e6373
+mat 10 e9fa94cc
+prep 2 3a9253b6
+pass znormal 2 38f34e56
+pass main 5 d48d1785
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9c1e6373
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 d84cbebd
+camflag 1 setcam 1
+frame 144 tb=12157021
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=34dd0036 env=a7800027
+mat 10 99b36fc0
+prep 2 16ca08a7
+pass znormal 2 2b663ebf
+pass main 5 c79618c8
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a7800027
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 2844bb17
+camflag 1 setcam 1
+frame 145 tb=12184491
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=57ca75cc env=260c9c89
+mat 10 797868ec
+prep 2 2c5b6c3e
+pass znormal 2 c846473e
+pass main 5 3f981689
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=260c9c89
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 9b6e133f
+camflag 1 setcam 1
+frame 146 tb=12231796
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=0da8b55c env=d78aa3a3
+mat 10 b8353964
+prep 2 b3434ca8
+pass znormal 2 232fdc40
+pass main 5 1e34d647
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d78aa3a3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 87032c78
+camflag 1 setcam 1
+frame 147 tb=12255944
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=19aa38ee env=042cb1ed
+mat 10 3e6091b8
+prep 2 dd6c6b61
+pass znormal 2 f68b5e41
+pass main 5 fa1704a2
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=042cb1ed
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 2bca5718
+camflag 1 setcam 1
+frame 148 tb=12400907
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c513e689 env=d543e229
+mat 10 fcd34a3c
+prep 2 d94679f8
+pass znormal 2 fa7923e4
+pass main 5 a73052ab
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d543e229
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 77260fb0
+camflag 1 setcam 1
+frame 149 tb=12483705
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f0150547 env=85361012
+mat 10 ca35fab8
+prep 2 9a707655
+pass znormal 2 b2c06385
+pass main 5 2ed86c36
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=85361012
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 82a4255b
+camflag 1 setcam 1
+frame 150 tb=12582911
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=999be23c env=2f3856a0
+mat 10 0baf63d8
+prep 2 8cc78c0c
+pass znormal 2 df1f7d0c
+pass main 5 715d9337
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2f3856a0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 302785ea
+par 14 c57580a0
+camflag 1 setcam 1
+frame 151 tb=12582912
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8766d75f env=86a3048d
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=86a3048d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 335c8f41
+camflag 1 setcam 1
+frame 152 tb=12596603
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7254d4be env=61134b96
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=61134b96
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 33ab3e90
+camflag 1 setcam 1
+frame 153 tb=12736304
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3889a64a env=fbfafb4b
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fbfafb4b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 cbd7eec6
+camflag 1 setcam 1
+frame 154 tb=13012318
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c5e7ae96 env=49006231
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=49006231
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 137ddff3
+camflag 1 setcam 1
+frame 155 tb=13034473
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9bd3a026 env=3dbc8453
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3dbc8453
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 e724d73f
+camflag 1 setcam 1
+frame 156 tb=13350165
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7bd7eff8 env=5f092f27
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5f092f27
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 c6cb1307
+camflag 1 setcam 1
+frame 157 tb=13390553
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8ea5fcac env=7993e00d
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7993e00d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 b8596f51
+camflag 1 setcam 1
+frame 158 tb=13412305
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=082c2321 env=cdafb67e
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cdafb67e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 88359639
+camflag 1 setcam 1
+frame 159 tb=13424829
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b713f988 env=255c25a1
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=255c25a1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 e63a0d07
+camflag 1 setcam 1
+frame 160 tb=13462589
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a17ffb53 env=dd55a755
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=dd55a755
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 60ef03b6
+camflag 1 setcam 1
+frame 161 tb=13508792
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d240cc4e env=05d6de68
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=05d6de68
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 b004d077
+camflag 1 setcam 1
+frame 162 tb=13529986
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c5174118 env=9f99e250
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9f99e250
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 380a0673
+camflag 1 setcam 1
+frame 163 tb=13620944
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=967c97b2 env=f567b8ec
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f567b8ec
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 fa7a917b
+camflag 1 setcam 1
+frame 164 tb=13631487
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=0544eb81 env=ca6c23cb
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ca6c23cb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 cd918619
+camflag 1 setcam 1
+frame 165 tb=13631488
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b6d217bc env=22658d0a
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=22658d0a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 ecdb55b9
+camflag 1 setcam 1
+frame 166 tb=13671450
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=997126ff env=16dc4e29
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=16dc4e29
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 cbe450b1
+camflag 1 setcam 1
+frame 167 tb=13703995
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f097daf6 env=87456de9
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=87456de9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 0fcc491d
+camflag 1 setcam 1
+frame 168 tb=13718058
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7c93f9c4 env=2538b06a
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2538b06a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 298c6f07
+camflag 1 setcam 1
+frame 169 tb=13890925
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8c6c8cb5 env=7bd077c8
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7bd077c8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 417f008c
+camflag 1 setcam 1
+frame 170 tb=13933640
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=17ac5412 env=f4a7e295
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f4a7e295
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 9d9897ee
+camflag 1 setcam 1
+frame 171 tb=14199496
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=883661d2 env=a3695fad
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a3695fad
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 81eebbe1
+camflag 1 setcam 1
+frame 172 tb=14203715
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=35ef396e env=1525ad64
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1525ad64
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 f8bd4a1b
+camflag 1 setcam 1
+frame 173 tb=14228105
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=57bc9413 env=4ef800a8
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4ef800a8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 98a95be1
+camflag 1 setcam 1
+frame 174 tb=14319192
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=aacfc987 env=9a145d96
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9a145d96
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 a83a3e83
+camflag 1 setcam 1
+frame 175 tb=14387943
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=edb8913e env=eb16845a
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=eb16845a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 03483191
+camflag 1 setcam 1
+frame 176 tb=14630529
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=fe05088c env=17b75e63
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=17b75e63
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 909ec42b
+camflag 1 setcam 1
+frame 177 tb=14680063
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3eb2ab71 env=8c2531ac
+mat 11 ad98b378
+prep 2 cef07b23
+pass znormal 2 40b9feab
+pass main 4 7ef45958
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8c2531ac
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 45ec25d8
+par 14 e3f45c33
+camflag 1 setcam 1
+frame 178 tb=14680064
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=fac1b3eb env=76c409ce
+mat 12 872d8fa7
+prep 2 ad817663
+pass znormal 2 1ba935b3
+pass main 5 4b03382f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=76c409ce
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 07956d03
+camflag 1 setcam 1
+frame 179 tb=14842949
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ddc7e31b env=c22f1557
+mat 12 aae3341b
+prep 2 4338940e
+pass znormal 2 2327b87e
+pass main 5 f40632d2
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c22f1557
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 76a76d4f
+camflag 1 setcam 1
+frame 180 tb=15028350
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e7eaa27a env=30bc1eb3
+mat 12 1943ea93
+prep 2 07e01602
+pass znormal 2 50bd356e
+pass main 5 4b73c1ee
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=30bc1eb3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 d060dac7
+camflag 1 setcam 1
+frame 181 tb=15089468
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5ff04b2d env=0bcd853c
+mat 12 bdc34c17
+prep 2 c2dff810
+pass znormal 2 a930fbe0
+pass main 5 3dac238c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0bcd853c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 360d6eb8
+camflag 1 setcam 1
+frame 182 tb=15259917
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=025e2695 env=a032a56e
+mat 12 dec5404b
+prep 2 6f20387c
+pass znormal 2 195dc030
+pass main 5 a11d65c0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a032a56e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 d1e54cc8
+camflag 1 setcam 1
+frame 183 tb=15421623
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=341dbe40 env=8ca92bc1
+mat 12 bb4bcd0b
+prep 2 bd310292
+pass znormal 2 14420022
+pass main 5 3fb563a2
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8ca92bc1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 b988f9d5
+camflag 1 setcam 1
+frame 184 tb=15537879
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=21620d5e env=c2c57e73
+mat 12 27c039db
+prep 2 c3acc139
+pass znormal 2 96799f8d
+pass main 5 10744749
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c2c57e73
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 2fcfd834
+camflag 1 setcam 1
+frame 185 tb=15594491
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4d2e9977 env=9d9768f0
+mat 12 bfeb2b5b
+prep 2 8b84e7e6
+pass znormal 2 6252a172
+pass main 5 fc50e02e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9d9768f0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 e2f0518d
+camflag 1 setcam 1
+frame 186 tb=15632901
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d576dac4 env=1601ec12
+mat 12 79983763
+prep 2 3dc4beaf
+pass znormal 2 631e0c93
+pass main 5 3276a103
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1601ec12
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 f93c64b1
+camflag 1 setcam 1
+frame 187 tb=15728639
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=dc81543f env=28f673ad
+mat 12 c4cefe57
+prep 2 b46a5e7b
+pass znormal 2 4de74dbb
+pass main 5 83c5ed47
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=28f673ad
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 0ecaeacf
+camflag 1 setcam 1
+frame 188 tb=15728640
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=15e09820 env=aceaaed5
+mat 12 00ab9dbb
+prep 2 e8078d0e
+pass znormal 2 dfbadc0e
+pass main 5 ccc0b86e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=aceaaed5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 bf5f0c4f
+camflag 1 setcam 1
+frame 189 tb=15807119
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=452c92d2 env=9ca8208d
+mat 12 9b05bc73
+prep 2 746d4fc1
+pass znormal 2 2b5eb239
+pass main 5 3ca745b9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9ca8208d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 1cbe4556
+camflag 1 setcam 1
+frame 190 tb=15856212
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1ea455b4 env=c5f74e7d
+mat 12 120598a3
+prep 2 fe08c7f1
+pass znormal 2 0a58bec9
+pass main 5 7b579e39
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c5f74e7d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 fe33081f
+camflag 1 setcam 1
+frame 191 tb=15901992
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9d20867c env=eadda58f
+mat 12 03ebc93f
+prep 2 cc84efa4
+pass znormal 2 f573976c
+pass main 5 4d0d32a0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=eadda58f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 f0b98312
+camflag 1 setcam 1
+frame 192 tb=16262415
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ff3f8b83 env=22bc8ddc
+mat 12 7f37fe2f
+prep 2 60638173
+pass znormal 2 7f117f0b
+pass main 5 77622a8b
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=22bc8ddc
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 31e9f08c
+camflag 1 setcam 1
+frame 193 tb=16287307
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=6e251cbb env=64b062cb
+mat 12 61f20e6b
+prep 2 a9b1589b
+pass znormal 2 03823a87
+pass main 5 75a18b27
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=64b062cb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 31a0a740
+camflag 1 setcam 1
+frame 194 tb=16309663
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=43a32541 env=a8ed95df
+mat 12 3698be4f
+prep 2 0b266dac
+pass znormal 2 fb19554c
+pass main 5 8cf8e428
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a8ed95df
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 0e02f702
+camflag 1 setcam 1
+frame 195 tb=16401447
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1ff3889b env=2ea06887
+mat 12 2b582b0b
+prep 2 9fa5f21a
+pass znormal 2 fb8f7a6a
+pass main 5 72786066
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2ea06887
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 69561d5e
+camflag 1 setcam 1
+frame 196 tb=16558219
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8483d528 env=fdbed0b6
+mat 12 95cf463b
+prep 2 23fbd868
+pass znormal 2 eab12d40
+pass main 5 fcce81a8
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fdbed0b6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 125355ef
+camflag 1 setcam 1
+frame 197 tb=16777215
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8e63e880 env=c3070003
+mat 12 7b980b77
+prep 2 f429f20c
+pass znormal 2 57471b48
+pass main 5 afc176fc
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c3070003
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 c1963ec9
+camflag 1 setcam 1
+frame 198 tb=16777216
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=01156f98 env=354f1728
+mat 12 9f291a3f
+prep 2 94958480
+pass znormal 2 42229944
+pass main 5 774f5a20
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=354f1728
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 55b6cc8d
+camflag 1 setcam 1
+frame 199 tb=16885699
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5c2c0fd1 env=1dfd8a17
+mat 12 5e87daab
+prep 2 0c14edc5
+pass znormal 2 c28f4611
+pass main 5 01ba9ded
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1dfd8a17
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 a6528871
+camflag 1 setcam 1
+frame 200 tb=17047371
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=cbe3cf16 env=d8cbb596
+mat 12 cd2ceb3b
+prep 2 24db0875
+pass znormal 2 4a9d7fa1
+pass main 5 8ec0bf35
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d8cbb596
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 466fc592
+camflag 1 setcam 1
+frame 201 tb=17167206
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f837495d env=ecdeab08
+mat 12 50976de7
+prep 2 71e5810d
+pass znormal 2 fbfda5a9
+pass main 5 022707a9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ecdeab08
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 5365d3cf
+camflag 1 setcam 1
+frame 202 tb=17167900
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c4c7f6ab env=8e1cbacb
+mat 12 56413327
+prep 2 96c5505d
+pass znormal 2 42b79b89
+pass main 5 cefed7f9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8e1cbacb
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 749b802c
+camflag 1 setcam 1
+frame 203 tb=17178353
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7cdda046 env=22eb85e3
+mat 12 8657b643
+prep 2 fe69a182
+pass znormal 2 b8fc1e7e
+pass main 5 916e3f3e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=22eb85e3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 7040c5f3
+camflag 1 setcam 1
+frame 204 tb=17394413
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e555e644 env=12c64e61
+mat 12 ff28d057
+prep 2 acec8e34
+pass znormal 2 5cf9ef9c
+pass main 5 b5764970
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=12c64e61
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 9b69ee3f
+camflag 1 setcam 1
+frame 205 tb=17405583
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c2a00107 env=b3e483b2
+mat 12 972097e7
+prep 2 59baaa7d
+pass znormal 2 7a3be719
+pass main 5 af003f01
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b3e483b2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 ef61bd85
+camflag 1 setcam 1
+frame 206 tb=17443969
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bd50d688 env=eab58216
+mat 12 25e1a63b
+prep 2 6bd2e5de
+pass znormal 2 7c85577a
+pass main 5 6f7f1d3a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=eab58216
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 8a0b15a8
+camflag 1 setcam 1
+frame 207 tb=17496138
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=af869ef9 env=a6e55227
+mat 12 5e7f7bf3
+prep 2 0e3fda67
+pass znormal 2 64b28dbb
+pass main 5 2151a0a3
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a6e55227
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 ca560a55
+camflag 1 setcam 1
+frame 208 tb=17547019
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=624f3213 env=27995787
+mat 12 e3aa2aaf
+prep 2 5809798f
+pass znormal 2 73f962ff
+pass main 5 07977f03
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=27995787
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 386245d2
+camflag 1 setcam 1
+frame 209 tb=17553312
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=be579eaf env=1956a87c
+mat 12 a7e5494f
+prep 2 f6dd9309
+pass znormal 2 777d7201
+pass main 5 72c23485
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1956a87c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 2bef17c2
+camflag 1 setcam 1
+frame 210 tb=17814437
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b9218d26 env=c23cdcff
+mat 12 2364ec07
+prep 2 baae50b1
+pass znormal 2 d77730c5
+pass main 5 e117db55
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c23cdcff
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 8c9cbb82
+camflag 1 setcam 1
+frame 211 tb=17821138
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=0209abb2 env=149f9c32
+mat 12 1d3e401b
+prep 2 d883d543
+pass znormal 2 f942be5f
+pass main 5 f4dcde0f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=149f9c32
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 f27cf896
+camflag 1 setcam 1
+frame 212 tb=17824497
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5d86ae0c env=250f79a1
+mat 12 ea91770b
+prep 2 19e9fc56
+pass znormal 2 3f8df33a
+pass main 5 f2f2e54a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=250f79a1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 84bd7138
+camflag 1 setcam 1
+frame 213 tb=17825791
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=012bca2a env=8713ee16
+mat 12 7ab3475f
+prep 2 162276d1
+pass znormal 2 58c8be21
+pass main 5 17fb715d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8713ee16
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 7296bfe9
+camflag 1 setcam 1
+frame 214 tb=17825792
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=012bca2a env=8713ee16
+mat 12 7ab3475f
+prep 2 162276d1
+pass znormal 2 58c8be21
+pass main 5 17fb715d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8713ee16
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 7296bfe9
+camflag 1 setcam 1
+frame 215 tb=18089127
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=288f0c6a env=3200f962
+mat 12 d5c9a5b3
+prep 2 c20eca7b
+pass znormal 2 68d3e9bf
+pass main 5 7bac0a63
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3200f962
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 785cb36d
+camflag 1 setcam 1
+frame 216 tb=18282452
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=72a506a4 env=20d2030c
+mat 12 0d4532df
+prep 2 da5bf39d
+pass znormal 2 7d01bc71
+pass main 5 3204f389
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=20d2030c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 047bbbd5
+camflag 1 setcam 1
+frame 217 tb=18314051
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=688e493c env=235d5189
+mat 12 c04466c7
+prep 2 b2bbd669
+pass znormal 2 ba3765dd
+pass main 5 955ae7ed
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=235d5189
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 7998f479
+camflag 1 setcam 1
+frame 218 tb=18316519
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a2dc7339 env=45f8eab5
+mat 12 5ddddb1b
+prep 2 7a58388f
+pass znormal 2 850b90f3
+pass main 5 8c771837
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=45f8eab5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 d184904f
+camflag 1 setcam 1
+frame 219 tb=18451382
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=fd9f2157 env=d4f75c7a
+mat 12 8ec1d353
+prep 2 e43f9a33
+pass znormal 2 07590d07
+pass main 5 0c94983b
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d4f75c7a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 b10405ab
+camflag 1 setcam 1
+frame 220 tb=18668020
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ef728a39 env=a5513b06
+mat 12 3982c4eb
+prep 2 3df73ce4
+pass znormal 2 480e6784
+pass main 5 8a03c0a4
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a5513b06
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 9132c2ae
+camflag 1 setcam 1
+frame 221 tb=18811409
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=78446d31 env=7b2579ce
+mat 12 207d7897
+prep 2 97c973f4
+pass znormal 2 8e627c44
+pass main 5 a6d2e340
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7b2579ce
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 7113e8a9
+camflag 1 setcam 1
+frame 222 tb=18874367
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=55759b8a env=a8b676f3
+mat 12 bbde8657
+prep 2 88785bc8
+pass znormal 2 d98a2d70
+pass main 5 f135a65c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a8b676f3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 b2475147
+camflag 1 setcam 1
+frame 223 tb=18874368
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=55759b8a env=a8b676f3
+mat 12 bbde8657
+prep 2 88785bc8
+pass znormal 2 d98a2d70
+pass main 5 f135a65c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a8b676f3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 b2475147
+camflag 1 setcam 1
+frame 224 tb=18883737
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=61d6e03f env=abab2208
+mat 12 550da8b3
+prep 2 c44846ed
+pass znormal 2 356f2175
+pass main 5 66d061a5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=abab2208
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 9205f139
+camflag 1 setcam 1
+frame 225 tb=18906251
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d35e318b env=9a63e7be
+mat 12 ebe61cb7
+prep 2 c11c10e8
+pass znormal 2 f157d404
+pass main 5 05b15ee0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9a63e7be
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 6128cf4f
+camflag 1 setcam 1
+frame 226 tb=18982697
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=371ceb3f env=a47b3153
+mat 12 178edd3b
+prep 2 eeffabf5
+pass znormal 2 063c4e29
+pass main 5 312a5055
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a47b3153
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 0c988699
+camflag 1 setcam 1
+frame 227 tb=19102417
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=2215cfc0 env=49d940e1
+mat 12 6bd6ccaf
+prep 2 a164a723
+pass znormal 2 2279157b
+pass main 5 d0007e7f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=49d940e1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 9b69ed92
+camflag 1 setcam 1
+frame 228 tb=19121101
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b0361b57 env=6d841d0f
+mat 12 c1d1430b
+prep 2 0c18c066
+pass znormal 2 61efade2
+pass main 5 e1796db6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6d841d0f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 238a4da1
+camflag 1 setcam 1
+frame 229 tb=19148630
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7e072e29 env=74e1a9e4
+mat 12 d32277bf
+prep 2 312bf550
+pass znormal 2 1d74e4a0
+pass main 5 6167a7fc
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=74e1a9e4
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 12a0f90a
+camflag 1 setcam 1
+frame 230 tb=19153303
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=33791b90 env=8d305dc5
+mat 12 40fd53c3
+prep 2 2c4a4973
+pass znormal 2 8c2bba97
+pass main 5 a7c963b7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8d305dc5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 da545a2b
+camflag 1 setcam 1
+frame 231 tb=19298400
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=540f5905 env=f5ee72f4
+mat 12 df292cf3
+prep 2 8df29858
+pass znormal 2 330b7858
+pass main 5 e6d2c440
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f5ee72f4
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 9c87897e
+camflag 1 setcam 1
+frame 232 tb=19302649
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=288c5e67 env=1dd84f7b
+mat 12 1b7dac3b
+prep 2 e9353f8e
+pass znormal 2 79d01f22
+pass main 5 a17c50ce
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1dd84f7b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 dc27f7d9
+camflag 1 setcam 1
+frame 233 tb=19432517
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=890dd668 env=caada304
+mat 12 b7f0edef
+prep 2 b3e451fc
+pass znormal 2 7d3d7500
+pass main 5 0bbacb6c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=caada304
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 71523fe9
+camflag 1 setcam 1
+frame 234 tb=19800557
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ae11444b env=e5eb69e7
+mat 12 c8f8df33
+prep 2 f870797a
+pass znormal 2 583c1fd6
+pass main 5 0337323e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e5eb69e7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 ba7028c6
+camflag 1 setcam 1
+frame 235 tb=19857451
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a9218fef env=ef879f2f
+mat 12 0b3af9e3
+prep 2 6481f5b2
+pass znormal 2 e300da8a
+pass main 5 7ed1d1d6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ef879f2f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 5220a303
+camflag 1 setcam 1
+frame 236 tb=19922943
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=2f3687ef env=fb0897b7
+mat 12 1dc9a587
+prep 2 13a9a1f1
+pass znormal 2 5fcd64c9
+pass main 5 efdc12e5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fb0897b7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 41e70c33
+camflag 1 setcam 1
+frame 237 tb=19922944
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=2f3687ef env=fb0897b7
+mat 12 1dc9a587
+prep 2 13a9a1f1
+pass znormal 2 5fcd64c9
+pass main 5 efdc12e5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fb0897b7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 41e70c33
+camflag 1 setcam 1
+frame 238 tb=20007699
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=62632ced env=daa393ef
+mat 12 5a239f1b
+prep 2 6b1563da
+pass znormal 2 130859ae
+pass main 5 fdab9eb6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=daa393ef
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 8a345aab
+camflag 1 setcam 1
+frame 239 tb=20089328
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=da4aba98 env=3dda7638
+mat 12 be6184d7
+prep 2 5227d343
+pass znormal 2 ffdc0d03
+pass main 5 2c726ddb
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3dda7638
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 2aa431cf
+camflag 1 setcam 1
+frame 240 tb=20204004
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=af75068b env=c9633f87
+mat 12 e959e8cf
+prep 2 64791ef7
+pass znormal 2 3ff0ca57
+pass main 5 69f09da7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c9633f87
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 08dff2f1
+camflag 1 setcam 1
+frame 241 tb=20383536
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=667cf747 env=4e40e741
+mat 12 a5f97b53
+prep 2 20b56f41
+pass znormal 2 f7dc1889
+pass main 5 6c07e319
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4e40e741
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 247aa1bd
+camflag 1 setcam 1
+frame 242 tb=20444502
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=07d407ef env=8183d014
+mat 12 d69ff77f
+prep 2 0f0518e1
+pass znormal 2 d207c06d
+pass main 5 b9f9b12d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8183d014
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 41 fa5af53f
+par 17 3a196e48
+camflag 1 setcam 1
+frame 243 tb=20463217
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=7ce694cc env=fcea9ed9
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fcea9ed9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 094028df
+camflag 1 setcam 1
+frame 244 tb=20537969
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=87ea46d7 env=856cbea4
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=856cbea4
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 d5b7a26a
+camflag 1 setcam 1
+frame 245 tb=20702970
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=fb05fba0 env=3007f601
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3007f601
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 1ca0dedc
+camflag 1 setcam 1
+frame 246 tb=20889135
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=19e3c606 env=b2439355
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b2439355
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 72856ec3
+camflag 1 setcam 1
+frame 247 tb=20971519
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=711fe0e4 env=eebfe4c9
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=eebfe4c9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 3c6ad89d
+camflag 1 setcam 1
+frame 248 tb=20971520
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=711fe0e4 env=eebfe4c9
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=eebfe4c9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 3c6ad89d
+camflag 1 setcam 1
+frame 249 tb=21267909
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e9e10095 env=480fd2a9
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=480fd2a9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 b2bb1b2e
+camflag 1 setcam 1
+frame 250 tb=21362661
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=877e51e6 env=9e2ab36c
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9e2ab36c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 4a2bbdb7
+camflag 1 setcam 1
+frame 251 tb=21375352
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=44e5da96 env=8f162643
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8f162643
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 7a4cc7c0
+camflag 1 setcam 1
+frame 252 tb=21442200
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9f024d05 env=99c67fd5
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=99c67fd5
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 b4e6e526
+camflag 1 setcam 1
+frame 253 tb=21557272
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e993727d env=c46c0950
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c46c0950
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 cd1e694a
+camflag 1 setcam 1
+frame 254 tb=21609315
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=36ef2c7c env=a866f8e2
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a866f8e2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 c9672c1d
+camflag 1 setcam 1
+frame 255 tb=21677231
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9f5276f5 env=928b747b
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=928b747b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 513e0ec4
+camflag 1 setcam 1
+frame 256 tb=21683305
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=be8eb63d env=f2c0a8b6
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f2c0a8b6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 4edbb3ff
+camflag 1 setcam 1
+frame 257 tb=21703011
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5f6b836c env=e63326b1
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=e63326b1
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 a5cec66b
+camflag 1 setcam 1
+frame 258 tb=21847377
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=032f9fac env=1e77970b
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1e77970b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 8e1e446a
+camflag 1 setcam 1
+frame 259 tb=21967634
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bc6ad9f6 env=6c5c8e7d
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6c5c8e7d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 5767b3c6
+camflag 1 setcam 1
+frame 260 tb=22020095
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=93068e57 env=a97564b3
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a97564b3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 a6acc41e
+camflag 1 setcam 1
+frame 261 tb=22020096
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=93068e57 env=a97564b3
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a97564b3
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 a6acc41e
+camflag 1 setcam 1
+frame 262 tb=22042126
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=dd905aeb env=fbcde2d9
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fbcde2d9
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 6b030b4d
+camflag 1 setcam 1
+frame 263 tb=22455874
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8d0db3dc env=1a5bfca0
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1a5bfca0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 a2d95af6
+camflag 1 setcam 1
+frame 264 tb=22509568
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=6c8cdcb3 env=c84e37fa
+mat 11 b66a8b11
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 5 9a1a2392
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c84e37fa
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 38 bcce7a6d
+par 14 5111e236
+camflag 1 setcam 1
+frame 265 tb=22558030
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=7aa958b8
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7aa958b8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 f58393f3
+camflag 1 setcam 1
+frame 266 tb=22839648
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=2a6456ae
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2a6456ae
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 c142cad6
+camflag 1 setcam 1
+frame 267 tb=22919051
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=6d375cfe
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6d375cfe
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 15236bb7
+camflag 1 setcam 1
+frame 268 tb=22954546
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=3291206d
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3291206d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 da3e8cc7
+camflag 1 setcam 1
+frame 269 tb=22959707
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=a9c4f955
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a9c4f955
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 3ed6d6c5
+camflag 1 setcam 1
+frame 270 tb=22992731
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=cfe3f7a7
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cfe3f7a7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 3180bc95
+camflag 1 setcam 1
+frame 271 tb=23068671
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=beb5a466
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=beb5a466
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 58d2431e
+camflag 1 setcam 1
+frame 272 tb=23068672
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=beb5a466
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=beb5a466
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 58d2431e
+camflag 1 setcam 1
+frame 273 tb=23104353
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=4a65e62f
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4a65e62f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 97b30f04
+camflag 1 setcam 1
+frame 274 tb=23144320
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=f23f20de
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f23f20de
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 83a8702c
+camflag 1 setcam 1
+frame 275 tb=23205159
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=641ab125
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=641ab125
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 567def7d
+camflag 1 setcam 1
+frame 276 tb=23224360
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=d4cd9568
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d4cd9568
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 fea6c5ea
+camflag 1 setcam 1
+frame 277 tb=23414242
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=6e4cd898
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6e4cd898
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 62041b9b
+camflag 1 setcam 1
+frame 278 tb=23591597
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=a1ca3e51
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a1ca3e51
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 3f2bbf65
+camflag 1 setcam 1
+frame 279 tb=23617886
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=243ece6d
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=243ece6d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 3476d7f0
+camflag 1 setcam 1
+frame 280 tb=23870020
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=1c277f32
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1c277f32
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 18c5e1f4
+camflag 1 setcam 1
+frame 281 tb=23904062
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=89f73dd6
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=89f73dd6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 51d2f61a
+camflag 1 setcam 1
+frame 282 tb=23918591
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=2f38fea6
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2f38fea6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 c49888c1
+camflag 1 setcam 1
+frame 283 tb=23918970
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=ca4cba75
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ca4cba75
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 cdf2917a
+camflag 1 setcam 1
+frame 284 tb=23926026
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=33b0ca30
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=33b0ca30
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 119883f4
+camflag 1 setcam 1
+frame 285 tb=23959745
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=a8cdfaa4
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a8cdfaa4
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 293db5b6
+camflag 1 setcam 1
+frame 286 tb=24113976
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=4064e35e
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4064e35e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 420d42fb
+camflag 1 setcam 1
+frame 287 tb=24117247
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=1e913eee
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1e913eee
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 f8b24579
+camflag 1 setcam 1
+frame 288 tb=24117248
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=1e913eee
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1e913eee
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 f8b24579
+camflag 1 setcam 1
+frame 289 tb=24126746
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=38c56f02
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=38c56f02
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 03441214
+camflag 1 setcam 1
+frame 290 tb=24158125
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=be64d384
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=be64d384
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 fa63f353
+camflag 1 setcam 1
+frame 291 tb=24159365
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=9ca98d4e
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9ca98d4e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 b9cf7747
+camflag 1 setcam 1
+frame 292 tb=24256219
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=2a96e686
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2a96e686
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 1b969d02
+camflag 1 setcam 1
+frame 293 tb=24257582
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=383960b2
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=383960b2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 30d78f85
+camflag 1 setcam 1
+frame 294 tb=24545307
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=84a2007f
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=84a2007f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 7a57a289
+camflag 1 setcam 1
+frame 295 tb=24552644
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=3f507836
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3f507836
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 fcfda58c
+camflag 1 setcam 1
+frame 296 tb=24572115
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d7e43c70 env=d455ed83
+mat 10 1114422c
+prep 2 c2e99b27
+pass znormal 2 98b326c3
+pass main 4 1c6769d5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d455ed83
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 86c5144c
+par 13 5997da3d
+camflag 1 setcam 1
+frame 297 tb=24820584
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=459a40b2 env=9687c795
+mat 7 8b643e35
+prep 1 b63dadac
+pass znormal 1 c27f0f39
+pass main 2 99187939
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=9687c795
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 a53c8bea
+camflag 1 setcam 1
+frame 298 tb=24887918
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bb8dda08 env=787fd0c8
+mat 7 5863b7bd
+prep 1 4f8a45b0
+pass znormal 1 09961235
+pass main 2 a5957205
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=787fd0c8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 0a92c77f
+camflag 1 setcam 1
+frame 299 tb=24965214
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=debce435 env=b2db4655
+mat 7 17b99b89
+prep 1 d30a1b85
+pass znormal 1 2b6b7064
+pass main 2 6cb3b71c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b2db4655
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 2cdc99a9
+camflag 1 setcam 1
+frame 300 tb=25165823
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9c39fed0 env=39a1f3ea
+mat 7 b6a95039
+prep 1 5b98e941
+pass znormal 1 a597c1f8
+pass main 2 364e7584
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=39a1f3ea
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 d3f3c30a
+camflag 1 setcam 1
+frame 301 tb=25165824
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9c39fed0 env=39a1f3ea
+mat 7 b6a95039
+prep 1 5b98e941
+pass znormal 1 a597c1f8
+pass main 2 364e7584
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=39a1f3ea
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 d3f3c30a
+camflag 1 setcam 1
+frame 302 tb=25306361
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c3988fcb env=1a8a7f5c
+mat 7 87926e15
+prep 1 9acf5bec
+pass znormal 1 ba1975c9
+pass main 2 115d35b5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1a8a7f5c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 3bb45191
+camflag 1 setcam 1
+frame 303 tb=25367848
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5a36f0ac env=fad2d2ea
+mat 7 f7bf2481
+prep 1 72bb2dee
+pass znormal 1 51bfaa5b
+pass main 2 ac957807
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fad2d2ea
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 40c2b1b3
+camflag 1 setcam 1
+frame 304 tb=25392857
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4fbe23a5 env=4e3f1aa2
+mat 7 00e6c205
+prep 1 d2100e58
+pass znormal 1 87dfbee9
+pass main 2 500fbe01
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4e3f1aa2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 1f0b6af0
+camflag 1 setcam 1
+frame 305 tb=25419855
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=f31f1b1b env=bec79d8f
+mat 7 d2a7c0cd
+prep 1 c2806318
+pass znormal 1 666b0269
+pass main 2 4a767a99
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=bec79d8f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 35385437
+camflag 1 setcam 1
+frame 306 tb=25428702
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=2919c967 env=cccbb920
+mat 7 574bb975
+prep 1 83ee46e2
+pass znormal 1 51974093
+pass main 2 8c14c113
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cccbb920
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 fded88e1
+camflag 1 setcam 1
+frame 307 tb=25463091
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a9a17ba9 env=df37b344
+mat 7 9b908bad
+prep 1 7573d8c8
+pass znormal 1 2da7146d
+pass main 2 c98333ed
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=df37b344
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 c30ec027
+camflag 1 setcam 1
+frame 308 tb=25555837
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=c22dbba4 env=f191a7e0
+mat 7 8c18c259
+prep 1 f5cd7a59
+pass znormal 1 14ed7200
+pass main 2 d69ab6ac
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f191a7e0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 be83e78c
+camflag 1 setcam 1
+frame 309 tb=25746048
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=410377e1 env=190e6e0a
+mat 7 6e6f738d
+prep 1 a3db3318
+pass znormal 1 80b9d94d
+pass main 2 6d13ed41
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=190e6e0a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 96a7f997
+camflag 1 setcam 1
+frame 310 tb=25989152
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=79b5487f env=6a07ecb6
+mat 7 ac83bec1
+prep 1 9a6f305d
+pass znormal 1 0c9600fc
+pass main 2 5b44df70
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6a07ecb6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 4127172b
+camflag 1 setcam 1
+frame 311 tb=26014705
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=609146db env=f5997f9e
+mat 7 82ae8f51
+prep 1 54d3e999
+pass znormal 1 122e08f8
+pass main 2 bdef28e0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f5997f9e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 4140aa67
+camflag 1 setcam 1
+frame 312 tb=26156344
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=ea11e9bb env=740f09e7
+mat 7 ec088011
+prep 1 827e15df
+pass znormal 1 177529b6
+pass main 2 fc3e679e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=740f09e7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 72974557
+camflag 1 setcam 1
+frame 313 tb=26214399
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1503e5f2 env=a3ccff58
+mat 7 0a8fa82d
+prep 1 0f6202c4
+pass znormal 1 4c5a62c9
+pass main 2 2585c669
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a3ccff58
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 5eb92090
+camflag 1 setcam 1
+frame 314 tb=26214400
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=1503e5f2 env=a3ccff58
+mat 7 0a8fa82d
+prep 1 0f6202c4
+pass znormal 1 4c5a62c9
+pass main 2 2585c669
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a3ccff58
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 5eb92090
+camflag 1 setcam 1
+frame 315 tb=26244344
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e2979121 env=37a82c3d
+mat 7 eb371f15
+prep 1 074dced9
+pass znormal 1 7b61de5c
+pass main 2 2898f890
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=37a82c3d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 1adde5b9
+camflag 1 setcam 1
+frame 316 tb=26259295
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=52fbc5be env=07a1ac1f
+mat 7 e2d1b611
+prep 1 69b3361f
+pass znormal 1 e0613dd6
+pass main 2 6b98a42e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=07a1ac1f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 b7837769
+camflag 1 setcam 1
+frame 317 tb=26381366
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b2660e5f env=08464507
+mat 7 52838675
+prep 1 33df300b
+pass znormal 1 6347897a
+pass main 2 2d8d373e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=08464507
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 53473dab
+camflag 1 setcam 1
+frame 318 tb=26560293
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=03d6d201 env=77bfa618
+mat 7 18c06a89
+prep 1 25021b31
+pass znormal 1 a1173c78
+pass main 2 db45b008
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=77bfa618
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 da0e83c5
+camflag 1 setcam 1
+frame 319 tb=26600989
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=159c65be env=03c91365
+mat 7 77cc9d91
+prep 1 64918a5f
+pass znormal 1 23e040c6
+pass main 2 12f11c86
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=03c91365
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 7de89247
+camflag 1 setcam 1
+frame 320 tb=26655080
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=d5895873 env=cd948eba
+mat 7 d57fb22d
+prep 1 bb3de71f
+pass znormal 1 a58a11de
+pass main 2 0d024d22
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cd948eba
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 d29598e4
+camflag 1 setcam 1
+frame 321 tb=26670132
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=3909029d env=8cece549
+mat 7 dfc0e4d1
+prep 1 43d1cee7
+pass znormal 1 8095340a
+pass main 2 3ba9e56e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8cece549
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 34 3302ef05
+par 11 f4adaae8
+camflag 1 setcam 1
+frame 322 tb=27262975
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=bfbaccd8 env=669a80ac
+mat 6 94ee8ba9
+prep 1 fc2db61d
+pass main 1 edfeef1a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=669a80ac
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 febe51f9
+camflag 1 setcam 1
+frame 323 tb=27262976
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=bfbaccd8 env=669a80ac
+mat 6 94ee8ba9
+prep 1 fc2db61d
+pass main 1 edfeef1a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=669a80ac
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 febe51f9
+camflag 1 setcam 1
+frame 324 tb=27296203
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=142e213c env=574031a7
+mat 6 1361e969
+prep 1 2dcc5312
+pass main 1 660790c5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=574031a7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 47e419b7
+camflag 1 setcam 1
+frame 325 tb=27339406
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=8afcae36 env=91bd6c19
+mat 6 5def4601
+prep 1 5fc05c6a
+pass main 1 a5416a91
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=91bd6c19
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 d6b94dd1
+camflag 1 setcam 1
+frame 326 tb=27439503
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=11c7e2a2 env=f2ffcd4b
+mat 6 8c09c0d1
+prep 1 05dfa29d
+pass main 1 36b8d0ea
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f2ffcd4b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 1d6d0c83
+camflag 1 setcam 1
+frame 327 tb=27623379
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=1b73fe39 env=5b9d4e60
+mat 6 16bbd3fd
+prep 1 35c66b18
+pass main 1 bc94aab3
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5b9d4e60
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 3a4914f4
+camflag 1 setcam 1
+frame 328 tb=28061191
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=b724d795 env=6cff1d83
+mat 6 ce12a39d
+prep 1 ca91a5cb
+pass main 1 3d65f3cc
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6cff1d83
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 99324364
+camflag 1 setcam 1
+frame 329 tb=28106022
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=7e05aa57 env=6f37f3ad
+mat 6 81e10761
+prep 1 d3a2fd11
+pass main 1 981217de
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6f37f3ad
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 5fe902d7
+camflag 1 setcam 1
+frame 330 tb=28279409
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=66bab9df env=6c300e2e
+mat 6 cdc5c835
+prep 1 9f2bd33b
+pass main 1 bf5a813c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6c300e2e
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 ebb85522
+camflag 1 setcam 1
+frame 331 tb=28311551
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=920f12a0 env=05712c8b
+mat 6 17c6aadd
+prep 1 169940a8
+pass main 1 22bc094f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=05712c8b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 c827f157
+camflag 1 setcam 1
+frame 332 tb=28311552
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=920f12a0 env=05712c8b
+mat 6 17c6aadd
+prep 1 169940a8
+pass main 1 22bc094f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=05712c8b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 c827f157
+camflag 1 setcam 1
+frame 333 tb=28406224
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=065b8afb env=865e923d
+mat 6 13d91591
+prep 1 8d3a6c7b
+pass main 1 706dbda0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=865e923d
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 33 a512ac25
+par 10 4f836653
+camflag 1 setcam 1
+frame 334 tb=28919221
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=996a5425 env=98f50dd8
+mat 8 be24dec2
+prep 1 5e0fc4e4
+pass znormal 1 eef43819
+pass main 3 de9c5ded
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=98f50dd8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 6fa3a756
+camflag 1 setcam 1
+frame 335 tb=28920726
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=5da40673 env=d5d42226
+mat 8 c59b1e36
+prep 1 3e4e54dc
+pass znormal 1 0eec2789
+pass main 3 8dfd5799
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=d5d42226
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 dd1f07b1
+camflag 1 setcam 1
+frame 336 tb=28923483
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b967e6b9 env=42190199
+mat 8 7a0d3f36
+prep 1 d525ed10
+pass znormal 1 58a7c1a5
+pass main 3 8089781d
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=42190199
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 04aa7cca
+camflag 1 setcam 1
+frame 337 tb=29000783
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=adca0f1a env=c264fd36
+mat 8 b94e752a
+prep 1 5b3e84f1
+pass znormal 1 aadb076c
+pass main 3 d8ac3abc
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c264fd36
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 fb1a20bf
+camflag 1 setcam 1
+frame 338 tb=29023408
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e5ee43b3 env=1cc4a4e6
+mat 8 07b58896
+prep 1 549e6e89
+pass znormal 1 3f07bb20
+pass main 3 bbbb75f0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1cc4a4e6
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 0665635f
+camflag 1 setcam 1
+frame 339 tb=29051081
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=dd8698f5 env=28f69c91
+mat 8 1fff1fae
+prep 1 992224ae
+pass znormal 1 fefd70ff
+pass main 3 39eeb86f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=28f69c91
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 b50ae2bb
+camflag 1 setcam 1
+frame 340 tb=29141758
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=cb93b5f2 env=bd77e1f8
+mat 8 4f48ecf6
+prep 1 1b3c20e7
+pass znormal 1 5a1cb522
+pass main 3 6f9f533a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=bd77e1f8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 276c4a3f
+camflag 1 setcam 1
+frame 341 tb=29207353
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=00cd2af9 env=b88cda87
+mat 8 8219d6d2
+prep 1 fc6d0648
+pass znormal 1 d5756191
+pass main 3 419cad95
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b88cda87
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 29f7db00
+camflag 1 setcam 1
+frame 342 tb=29209210
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=826e9e76 env=623a455b
+mat 8 3976d12e
+prep 1 283c464e
+pass znormal 1 e31571b3
+pass main 3 ce3903ab
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=623a455b
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 894f42f0
+camflag 1 setcam 1
+frame 343 tb=29212910
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=8bec6ca4 env=2ed39a46
+mat 8 ec13976e
+prep 1 b0f30c86
+pass znormal 1 de60a2df
+pass main 3 c5b13b6f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2ed39a46
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 d284948c
+camflag 1 setcam 1
+frame 344 tb=29360127
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9c283e53 env=42975524
+mat 8 6df7ef4a
+prep 1 827f7703
+pass znormal 1 747f5cba
+pass main 3 004549de
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=42975524
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 8583db89
+camflag 1 setcam 1
+frame 345 tb=29360128
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9c283e53 env=42975524
+mat 8 6df7ef4a
+prep 1 827f7703
+pass znormal 1 747f5cba
+pass main 3 004549de
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=42975524
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 8583db89
+camflag 1 setcam 1
+frame 346 tb=29638223
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=b9b5ec5e env=188068f8
+mat 8 aa38afce
+prep 1 38586754
+pass znormal 1 6a8874d1
+pass main 3 3e586831
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=188068f8
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 eb7ae1bb
+camflag 1 setcam 1
+frame 347 tb=29787652
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=a8b4d697 env=c201867c
+mat 8 49ad81aa
+prep 1 1a0cfcd1
+pass znormal 1 27e97b90
+pass main 3 80df7c34
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c201867c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 a67063ed
+camflag 1 setcam 1
+frame 348 tb=29905588
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=84bdc45b env=ba5ac602
+mat 8 6ed83f16
+prep 1 805b7284
+pass znormal 1 30baed79
+pass main 3 60b93fa1
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ba5ac602
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 c4df68f2
+camflag 1 setcam 1
+frame 349 tb=29945749
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=36fc9687 env=c5bcd70c
+mat 8 050680ae
+prep 1 e37fad18
+pass znormal 1 dffccb59
+pass main 3 7878e9f9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c5bcd70c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 2827cc7d
+camflag 1 setcam 1
+frame 350 tb=30000952
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=586f280a env=370defff
+mat 8 c5b994ee
+prep 1 67662bf6
+pass znormal 1 372f57f7
+pass main 3 cd184823
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=370defff
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 5d162f15
+camflag 1 setcam 1
+frame 351 tb=30084464
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=9df160ab env=0014b1b7
+mat 8 613407c6
+prep 1 5d525adc
+pass znormal 1 a6b841c5
+pass main 3 76357a65
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0014b1b7
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 b5a18d83
+camflag 1 setcam 1
+frame 352 tb=30087544
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=091f4503 env=05171f63
+mat 8 0b45a30e
+prep 1 c666cece
+pass znormal 1 0975d077
+pass main 3 07f07bff
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=05171f63
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 817d2a6f
+camflag 1 setcam 1
+frame 353 tb=30112265
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=83d634fb env=ec15ff5f
+mat 8 10444f22
+prep 1 23d08604
+pass znormal 1 dcba2485
+pass main 3 6d7b5f19
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=ec15ff5f
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 2697fbe1
+camflag 1 setcam 1
+frame 354 tb=30123880
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e8bb5c65 env=26795634
+mat 8 c6325b66
+prep 1 1346eb45
+pass znormal 1 c0dbac64
+pass main 3 d0c5082c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=26795634
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 02bec2af
+camflag 1 setcam 1
+frame 355 tb=30215818
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=75262184 env=44300144
+mat 8 b7efc64e
+prep 1 66fa859e
+pass znormal 1 fc675a73
+pass main 3 e57949f7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=44300144
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 f7f5e702
+camflag 1 setcam 1
+frame 356 tb=30387655
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4cfa7f09 env=5ec7a364
+mat 8 90943b32
+prep 1 de9878bd
+pass znormal 1 b403a560
+pass main 3 aad05db0
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5ec7a364
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 f5faa6dc
+camflag 1 setcam 1
+frame 357 tb=30408703
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=658416fa env=15eaf416
+mat 8 94a6029e
+prep 1 211cffdf
+pass znormal 1 1e0748e2
+pass main 3 1dde68f6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=15eaf416
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 a4211e84
+camflag 1 setcam 1
+frame 358 tb=30408704
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=658416fa env=15eaf416
+mat 8 94a6029e
+prep 1 211cffdf
+pass znormal 1 1e0748e2
+pass main 3 1dde68f6
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=15eaf416
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 a4211e84
+camflag 1 setcam 1
+frame 359 tb=30558166
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=574656b1 env=40c07c62
+mat 8 046e3822
+prep 1 391a0a6d
+pass znormal 1 7bdd0304
+pass main 3 b44bbb50
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=40c07c62
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 7fb0e9af
+camflag 1 setcam 1
+frame 360 tb=30570681
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=bfa3b915 env=994d28d0
+mat 8 9659c46a
+prep 1 de6fff21
+pass znormal 1 5369f2a0
+pass main 3 8e648f8c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=994d28d0
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 8c2e612f
+camflag 1 setcam 1
+frame 361 tb=30666989
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=e087b0fa env=c10b5797
+mat 8 e6733ed6
+prep 1 0cc2efa7
+pass znormal 1 11a3086a
+pass main 3 ebe2204e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c10b5797
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 9380acee
+camflag 1 setcam 1
+frame 362 tb=30727313
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=681719e9 env=62e0a62c
+mat 8 7c3af8f2
+prep 1 f6822b2d
+pass znormal 1 7de8b3a4
+pass main 3 d4e9e475
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=62e0a62c
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 20b9cdd3
+camflag 1 setcam 1
+frame 363 tb=30744028
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=15ddf624 env=4308d0f2
+mat 8 56085c96
+prep 1 97d6e132
+pass znormal 1 764cedaf
+pass main 3 e0bfb244
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4308d0f2
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 47195aa9
+camflag 1 setcam 1
+frame 364 tb=30846811
+ctl 0 z=0 clr=23 col=ff000000 rf=e view=4e93ed7a env=2c4508df
+mat 8 37121e36
+prep 1 c5025bb2
+pass znormal 1 e4d5cb2f
+pass main 3 0d14d6c7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=2c4508df
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 35 a6e03422
+par 12 7e26c977
+camflag 1 setcam 1
+frame 365 tb=31052412
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=c9d017dd
+mat 9 cc4f37fc
+prep 2 2b3f7a95
+pass main 3 15c948a7
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c9d017dd
+mat 3 ead48fa5
+prep 1 90dd8eb8
+pass main 1 6b2ed576
+end 1
+sim 38 e24add4b
+par 16 e9791d27
+camflag 1 setcam 1
+frame 366 tb=31138229
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=1b7b6d7a
+mat 9 9214b58c
+prep 2 79868439
+pass main 3 c2b3c5bb
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=1b7b6d7a
+mat 5 b1c8ca5f
+prep 2 84815594
+pass main 2 1373bcdc
+end 1
+sim 39 df5f3825
+par 18 d62546b6
+camflag 1 setcam 1
+frame 367 tb=31256317
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=734fe44c
+mat 9 af466618
+prep 2 4fc5fab0
+pass main 3 c1970812
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=734fe44c
+mat 7 e4ef29ee
+prep 3 1f1e79a0
+pass main 3 8a999b93
+end 1
+sim 40 181e063e
+par 20 88008a29
+camflag 1 setcam 1
+frame 368 tb=31300917
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=0f11ead8
+mat 9 ff9ff3ec
+prep 2 aa2f5d44
+pass main 3 f1b5ddb2
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0f11ead8
+mat 7 e4ef29ee
+prep 3 180bfad4
+pass main 3 8a999b93
+end 1
+sim 40 181e063e
+par 20 9625fcff
+camflag 1 setcam 1
+frame 369 tb=31394428
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=6340a477
+mat 9 2ff88508
+prep 2 f9bff7b4
+pass main 3 e74d936e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6340a477
+mat 9 08a7e963
+prep 4 dc356091
+pass main 4 322c837a
+end 1
+sim 41 0adcf2e7
+par 22 83522dcc
+camflag 1 setcam 1
+frame 370 tb=31436267
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=54a83552
+mat 9 63f5c504
+prep 2 059969cd
+pass main 3 cb41d017
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=54a83552
+mat 9 08a7e963
+prep 4 c3af5257
+pass main 4 322c837a
+end 1
+sim 41 0adcf2e7
+par 22 14f5b633
+camflag 1 setcam 1
+frame 371 tb=31457279
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=f25684e6
+mat 9 6f303620
+prep 2 3b8bd0ea
+pass main 3 e71a286c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f25684e6
+mat 11 0734507b
+prep 5 4a0356f0
+pass main 5 25b0ed10
+end 1
+sim 42 0a3e80e5
+par 24 6506b959
+camflag 1 setcam 1
+frame 372 tb=31457280
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=f25684e6
+mat 9 6f303620
+prep 2 3b8bd0ea
+pass main 3 e71a286c
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f25684e6
+mat 11 0734507b
+prep 5 4a0356f0
+pass main 5 25b0ed10
+end 1
+sim 42 0a3e80e5
+par 24 6506b959
+camflag 1 setcam 1
+frame 373 tb=31513937
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=8a079ff0
+mat 9 a4e27a1c
+prep 2 56c67f99
+pass main 3 5c33be93
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8a079ff0
+mat 11 0734507b
+prep 5 bbaa4b9f
+pass main 5 25b0ed10
+end 1
+sim 42 0a3e80e5
+par 24 41b99880
+camflag 1 setcam 1
+frame 374 tb=31520683
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=8fce3635
+mat 9 ca624a6c
+prep 2 ff847cd6
+pass main 3 b30e8ce4
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=8fce3635
+mat 11 0734507b
+prep 5 9ff9bb75
+pass main 5 25b0ed10
+end 1
+sim 42 0a3e80e5
+par 24 f8659a0c
+camflag 1 setcam 1
+frame 375 tb=31570826
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=6b46a307
+mat 9 01cea7c4
+prep 2 94ecc1b5
+pass main 3 54f7518f
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=6b46a307
+mat 11 0734507b
+prep 5 c1acfee3
+pass main 5 25b0ed10
+end 1
+sim 42 0a3e80e5
+par 24 f371a782
+camflag 1 setcam 1
+frame 376 tb=31587659
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=3602477f
+mat 9 00f5c98c
+prep 2 fcf18761
+pass main 3 2d0e94fb
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=3602477f
+mat 11 0734507b
+prep 5 dd040b28
+pass main 5 25b0ed10
+end 1
+sim 42 0a3e80e5
+par 24 c73bf33c
+camflag 1 setcam 1
+frame 377 tb=31739604
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=fec8e34d
+mat 9 45c8a75c
+prep 2 7dd6f2f1
+pass main 3 0cd5db43
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=fec8e34d
+mat 13 1890d162
+prep 6 f045b2ee
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 1cb7410f
+camflag 1 setcam 1
+frame 378 tb=31742462
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=a8e939ae
+mat 9 92688bb8
+prep 2 dc82b76f
+pass main 3 55b9c9f5
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=a8e939ae
+mat 13 1890d162
+prep 6 50a4de2b
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 a56d8879
+camflag 1 setcam 1
+frame 379 tb=31932584
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=0726b5aa
+mat 9 ce52cb84
+prep 2 bff8ebaf
+pass main 3 aaa6f46e
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0726b5aa
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 7aed495a
+camflag 1 setcam 1
+frame 380 tb=31950379
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=0a00184e
+mat 9 34ebbaa0
+prep 2 2d82c46a
+pass main 3 422629bc
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=0a00184e
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 7ac29444
+camflag 1 setcam 1
+frame 381 tb=32048382
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=c9a892a7
+mat 9 c265a60c
+prep 2 08087ea2
+pass main 3 a478c0df
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=c9a892a7
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 016f0a13
+camflag 1 setcam 1
+frame 382 tb=32250940
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=cb08cde3
+mat 9 c87264b4
+prep 2 4b8bfbdb
+pass main 3 b5d21ef2
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cb08cde3
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 9560b745
+camflag 1 setcam 1
+frame 383 tb=32351858
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=4a333116
+mat 9 d08d5a2c
+prep 2 96f75a0f
+pass main 3 c3fb6ef3
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4a333116
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 849c5f34
+camflag 1 setcam 1
+frame 384 tb=32354837
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=cacf06a3
+mat 9 57f9a2d4
+prep 2 11bf535e
+pass main 3 b6cbee89
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cacf06a3
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 744597e6
+camflag 1 setcam 1
+frame 385 tb=32403326
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=4a0564ed
+mat 9 e3806d84
+prep 2 a83f9040
+pass main 3 9cb7ca80
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=4a0564ed
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 4c121bda
+camflag 1 setcam 1
+frame 386 tb=32479282
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=821926d4
+mat 9 c93b5c90
+prep 2 0a5026d5
+pass main 3 1290c1cc
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=821926d4
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 8c7492a7
+camflag 1 setcam 1
+frame 387 tb=32505855
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=b77d5c7b
+mat 9 e68b92a0
+prep 2 b38ab2fe
+pass main 3 e7494d1a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b77d5c7b
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 9fb5ebd3
+camflag 1 setcam 1
+frame 388 tb=32505856
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=b77d5c7b
+mat 9 e68b92a0
+prep 2 b38ab2fe
+pass main 3 e7494d1a
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=b77d5c7b
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 9fb5ebd3
+camflag 1 setcam 1
+frame 389 tb=32510111
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=934ef4e0
+mat 9 a0644d3c
+prep 2 d8b0e484
+pass main 3 457e9193
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=934ef4e0
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 b32287c7
+camflag 1 setcam 1
+frame 390 tb=32568902
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=cefbb826
+mat 9 1dc40580
+prep 2 0a690cc9
+pass main 3 f2b209a9
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=cefbb826
+mat 13 1890d162
+prep 6 ad9947c5
+pass main 6 6098d509
+end 1
+sim 43 69ab73c0
+par 26 792e6708
+camflag 1 setcam 1
+frame 391 tb=32824061
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=f505e180
+mat 9 8f49483c
+prep 2 e25941b1
+pass main 3 d1b29f14
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=f505e180
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 3e03e0a8
+par 14 9baddb6e
+camflag 1 setcam 1
+frame 392 tb=32976921
+ctl 0 z=0 clr=23 col=ff000000 rf=2 view=3617663e env=5f49393a
+mat 9 b769dc14
+prep 2 f6647280
+pass main 3 c2ce468b
+end 0
+ctl 1 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=5f49393a
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 1
+sim 37 3e03e0a8
+par 14 dd7d8e32
+camflag 1 setcam 1
+frame 393 tb=33030143
+ctl 0 z=0 clr=20 col=ff000000 rf=2 view=c803af79 env=7a2ea645
+mat 1 0da2a94b
+prep 0 811c9dc5
+pass main 0 811c9dc5
+end 0
+sim 27 8713ef89
+par 4 8345ad35
+camflag 1 setcam 1

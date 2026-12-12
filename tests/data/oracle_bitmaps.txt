@@ -1,0 +1,54 @@
+# Ground truth from the ORIGINAL code (tools/oracle -bitmaps): every bitmap/texture operator reachable from root, executed by the original
+# (Doc->IsPlayer off so that Texture2D::Cache keeps the converted data); then the MakeTexture2 conversions the builder inserts, run with defaults.
+# fnv = FNV-1a over the raw bytes (the 64-bit pixels of a bitmap, the data of a texture); mipfnv = per mip level. Timing removed.
+# The oracle's float functions are the Windows build's (sCrtModel, tools/oracle/patches/types.cpp.diff).
+# Regenerate: (cd build/oracle && ./oracle <doc> -bitmaps <dir with the .wz4tex files unpacked from the pak>) | grep -v "^loa" with " ms=N" removed
+conversion src=1.11 srcclass=Cell srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=1.46 srcclass=Cell srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=2.18 srcclass=Import srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=2.19 srcclass=Import srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.8 srcclass=RotateMul srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.22 srcclass=Bricks srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.55 srcclass=Perlin srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.80 srcclass=Perlin srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.87 srcclass=Perlin srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.130 srcclass=Cell srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.154 srcclass=Cell srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=3.179 srcclass=Cell srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=8.0 srcclass=Flat srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=8.3 srcclass=Text srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=8.6 srcclass=Text srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=8.38 srcclass=Text srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=8.41 srcclass=Text srctype=GenBitmap class=MakeTexture2 words=00000000 root=0
+conversion src=8.44 srcclass=Flat srctype=GenBitmap class=MakeTexture2 words=00000000 root=1
+conversion src=8.79 srcclass=Cell srctype=GenBitmap class=MakeTexture2 words=00000000 root=1
+conversion src=10.11 srcclass=Perlin srctype=GenBitmap class=MakeTexture2 words=00000000 root=1
+conversion src=10.44 srcclass=Perlin srctype=GenBitmap class=MakeTexture2 words=00000000 root=1
+convresult src=8.44 srcclass=Flat result=texture format=1001 size=256x256 mips=9 bytes=349524 fnv=0bf50838 mipfnv=5b849dc5,f7b69dc5,1ec31dc5,ec863dc5,0c3705c5,92e737c5,35598445,2ea37165,dc954658 atlas=0
+convresult src=8.79 srcclass=Cell result=texture format=1001 size=256x256 mips=9 bytes=349524 fnv=f76e2392 mipfnv=22cf2e98,77b34bad,ecccbc92,4addff7e,4f232123,5fefab66,210fdfd7,d48bad08,871aba31 atlas=0
+convresult src=10.11 srcclass=Perlin result=texture format=1001 size=256x256 mips=9 bytes=349524 fnv=4a927ec6 mipfnv=dd807fec,5eca0f9b,e19883d9,44f43f8e,b40dd508,0d0a1b69,6a250dd9,1d9d0bf1,eb4a0607 atlas=0
+convresult src=10.44 srcclass=Perlin result=texture format=1001 size=256x256 mips=9 bytes=349524 fnv=4a927ec6 mipfnv=dd807fec,5eca0f9b,e19883d9,44f43f8e,b40dd508,0d0a1b69,6a250dd9,1d9d0bf1,eb4a0607 atlas=0
+bitmapop 7.0 class=Cell words=00000a0a,ffffffff,ffffffff,000000ff,3e000000,00000001,3f800000,3f000000,00000000,00000007,ff000000,00000000 inputs= result=bitmap size=1024x1024 fnv=d9252b41 first=7fff4cc34cc34cc3 last=7fff4dab4dab4dab
+bitmapop 7.2 class=Rotate words=00000909,3f000000,3f000000,00000000,3f800000,3f800000,3f000000,3f000000,00000000 inputs=7.4 result=bitmap size=256x256 fnv=b9adcb9d first=7fff4cc34cc34cc3 last=7fff505f505f505f
+bitmapop 7.5 class=MakeTexture words=00000002,00000000 inputs=7.1 result=texture format=100c size=1024x1024 mips=11 bytes=1398101 fnv=88ba5723 mipfnv=dcda64bb,d7d12187,e3e5515b,d5377c34,cfa97c04,247a0a58,ce12a297,825561d1,8d146eb6,901b7108,fa0c4bce atlas=0
+bitmapop 7.7 class=MakeTexture words=00000002,00000000 inputs=7.3 result=texture format=100c size=256x256 mips=9 bytes=87381 fnv=0c760845 mipfnv=32bffbd0,bb106ad3,ef573454,15efd994,eafbf72d,9f1f880c,11e4f52f,901b7108,fa0c4bce atlas=0
+bitmapop 8.44 class=Flat words=00000808,ff000000 inputs= result=bitmap size=256x256 fnv=13e49dc5 first=7fff000000000000 last=7fff000000000000
+bitmapop 8.79 class=Cell words=00000808,ffffffff,ffffffff,000000ff,3e000000,00000001,3f800000,3f000000,00000000,00000007,ff000000,00000000 inputs= result=bitmap size=256x256 fnv=b9adcb9d first=7fff4cc34cc34cc3 last=7fff505f505f505f
+bitmapop 10.0 class=Perlin words=00000808,00000003,00000003,3f2147ae,00000001,00000000,3f800000,3f800000,ff000000,ffffffff inputs= result=bitmap size=256x256 fnv=0c270add first=7fff400040004000 last=7fff387a387a387a
+bitmapop 10.2 class=MakeTexture2 words=00000009 inputs=10.0 result=texture format=1005 size=256x256 mips=1 bytes=262144 fnv=f73ccebf mipfnv=f73ccebf atlas=0
+bitmapop 10.11 class=Perlin words=00000808,00000001,00000002,3f800000,00000001,00000000,3f800000,3f800000,ff000000,ffffffff inputs= result=bitmap size=256x256 fnv=24d16205 first=7fff400040004000 last=7fff3e7c3e7c3e7c
+bitmapop 10.33 class=Perlin words=00000808,00000003,00000003,3f2147ae,00000001,00000000,3f800000,3f800000,ff000000,ffffffff inputs= result=bitmap size=256x256 fnv=0c270add first=7fff400040004000 last=7fff387a387a387a
+bitmapop 10.35 class=MakeTexture2 words=00000009 inputs=10.33 result=texture format=1005 size=256x256 mips=1 bytes=262144 fnv=f73ccebf mipfnv=f73ccebf atlas=0
+bitmapop 10.44 class=Perlin words=00000808,00000001,00000002,3f800000,00000001,00000000,3f800000,3f800000,ff000000,ffffffff inputs= result=bitmap size=256x256 fnv=24d16205 first=7fff400040004000 last=7fff3e7c3e7c3e7c
+bitmapop 11.32 class=Perlin words=00000808,00000001,00000002,3f800000,00000001,00000000,3f800000,3f800000,ff000000,ffffffff inputs= result=bitmap size=256x256 fnv=24d16205 first=7fff400040004000 last=7fff3e7c3e7c3e7c
+bitmapop 11.33 class=MakeTexture2 words=00000009 inputs=11.32 result=texture format=1005 size=256x256 mips=1 bytes=262144 fnv=129afd89 mipfnv=129afd89 atlas=0
+bitmapop 12.31 class=MakeTexture2 words=00000009 inputs=12.33 result=texture format=1005 size=256x256 mips=1 bytes=262144 fnv=f73ccebf mipfnv=f73ccebf atlas=0
+bitmapop 12.33 class=Perlin words=00000808,00000003,00000003,3f2147ae,00000001,00000000,3f800000,3f800000,ff000000,ffffffff inputs= result=bitmap size=256x256 fnv=0c270add first=7fff400040004000 last=7fff387a387a387a
+bitmapop 15.3 class=Import words= file=txt_fr.wz4tex inputs= result=texture format=100c size=1024x256 mips=9 bytes=349524 fnv=e36f94dc mipfnv=1e45f34d,8c6c17b6,10625023,55e06965,315cb162,848467fd,d944c5d4,b462715f,bf1623c1 atlas=0
+bitmapop 15.4 class=Import words= file=txt_cr_4.wz4tex inputs= result=texture format=100c size=512x256 mips=9 bytes=174762 fnv=d52f5e78 mipfnv=37c46bf9,d635ef87,00ad3f6e,3391ce1d,6414876f,b3fe7a98,d58a45d3,37a8c692,84f4c9eb atlas=0
+bitmapop 15.7 class=Import words= file=txt_062.wz4tex inputs= result=texture format=100c size=2048x256 mips=9 bytes=699048 fnv=cc64c024 mipfnv=975db5eb,70b1c71b,11fcc9e2,721bdbb8,ab434e0e,59983e43,889ff31e,888c327b,6ff77a4e atlas=0
+bitmapop 15.11 class=Import words= file=txt_cr_1.wz4tex inputs= result=texture format=100c size=256x256 mips=9 bytes=87381 fnv=45669bcd mipfnv=d9d613f2,45dcbfa1,0424569c,e8269fbf,423c2ad5,a730e913,ea664b1f,7c1fc534,3e0cb6da atlas=0
+bitmapop 15.15 class=Import words= file=txt_cr_2.wz4tex inputs= result=texture format=100c size=512x256 mips=9 bytes=174762 fnv=ee056b1c mipfnv=2109f2af,a3a61616,ef5ad585,5c0f75df,6faa6977,f8ca2164,bad77274,0c35dcd4,add82b34 atlas=0
+bitmapop 15.19 class=Import words= file=txt_cr_0.wz4tex inputs= result=texture format=100c size=512x256 mips=9 bytes=174762 fnv=b84efb05 mipfnv=f828f015,f1e8f656,7063833d,e50a049c,2ddf5921,b93ca2cf,9e65efc2,f7e66a81,a8f7412e atlas=0
+bitmapop 15.23 class=Import words= file=txt_cr_3.wz4tex inputs= result=texture format=100c size=256x256 mips=9 bytes=87381 fnv=2492629c mipfnv=104a2263,2baa1172,e29c6455,c055adea,e1a57a46,b01c3acd,98b58a3f,d853d35b,350ca8af atlas=0
+bitmapop 15.57 class=Import words= file=txt_cr_5.wz4tex inputs= result=texture format=100c size=1024x128 mips=8 bytes=174760 fnv=f3ebafda mipfnv=3c809b86,c33fd16a,e5355c18,ab16eced,c3dc62d4,3f14dab8,4239618f,5c938b35 atlas=0

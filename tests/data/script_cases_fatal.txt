@@ -1,0 +1,17 @@
+@@ scripts that make the ORIGINAL call sFatal (an opcode with no implementation): script.h must report an error instead; asserted by tests/suites/script.c
+@@
+x = !x;
+@@
+x = n > 2 ? 1.5 : 2.5;
+@@
+x = (n>2) ? v[0] : v[1];
+@@
+v = n ? [1,2,3] : [4,5,6];
+@@
+x = n > 100 ? 1 : n > 5 ? 2 : 3;
+@@
+x = ?x;
+@@
+w = !w;
+@@
+col = !col;

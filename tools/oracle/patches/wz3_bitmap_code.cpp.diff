@@ -1,0 +1,30 @@
+--- a/wz4/wz4frlib/wz3_bitmap_code.cpp
++++ b//tmp/wz3_bitmap_code.cpp
+@@ -2739,14 +2739,15 @@
+         cells[j][3] = dy;
+       }
+ 
+-      // render tile
++      // render tile (oracle patch: clipped to the bitmap; the original writes 16x16 pixels whatever the size, past the end of a smaller bitmap)
+       tile = Data + by*XSize + bx;
++      sInt tileW = sMin(tileSize,XSize-bx), tileH = sMin(tileSize,YSize-by);
+ 
+-      for(sInt ty=0;ty<tileSize;ty++)
++      for(sInt ty=0;ty<tileH;ty++)
+       {
+         py = (by+ty) << shifty;
+ 
+-        for(sInt tx=0;tx<tileSize;tx++)
++        for(sInt tx=0;tx<tileW;tx++)
+         {
+           px = (bx+tx) << shiftx;
+           
+@@ -2804,7 +2805,7 @@
+           tile++;
+         }
+ 
+-        tile += XSize-tileSize;
++        tile += XSize-tileW;
+       }
+     }
+   }

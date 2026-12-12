@@ -1,0 +1,28 @@
+--- a/a/graphics_blank.cpp
++++ b/b/graphics_blank.cpp
+@@ -31,6 +31,9 @@
+ #include "base/math.hpp"
+ #include "base/graphics.hpp"
+ #include "base/windows.hpp"
++// oracle: what the post effects ask the renderer for (tools/oracle/oracle_ipp.inc); weak: the tools that link this file do not have them
++extern void IppRecSet(sMaterial *,sCBufferBase **,sInt) __attribute__((weak));
++extern void IppRecDraw() __attribute__((weak));
+ 
+ void sInitGfxCommon();
+ void sExitGfxCommon();
+@@ -185,6 +188,7 @@
+ 
+ void sGeometry::Draw()
+ {
++  if(IppRecDraw) IppRecDraw();
+ }
+ 
+ void sGeometry::Draw(const sGeometryDrawInfo &di)
+@@ -386,6 +390,7 @@
+ 
+ void sMaterial::Set(sCBufferBase **cbuffers,sInt cbcount,sBool additive)
+ {
++  if(IppRecSet) IppRecSet(this,cbuffers,cbcount);
+ }
+ 
+ void sMaterial::Prepare(sVertexFormatHandle *)

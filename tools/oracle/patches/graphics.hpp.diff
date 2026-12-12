@@ -1,0 +1,10 @@
+--- a/a/graphics.hpp
++++ b/b/graphics.hpp
+@@ -1048,6 +1048,7 @@
+   {
+     typedef sInt check0[(Type::RegStart&3)?-1:1];    // compile time check for register alignment
+     typedef sInt check1[((sU32)Type::RegCount<(sizeof(Type)+15)/16)?-1:1];    // compile time check for data size / register count
++    sSetMem(&Storage,0,sizeof(Type));
+     Mask = CBMask<Type::RegStart,Type::RegCount>::Mask;
+     void *D = (void*)&Data;
+     RegStart=Type::RegStart; 

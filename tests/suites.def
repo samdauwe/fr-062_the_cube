@@ -1,0 +1,33 @@
+/* The test suites, in the order they are started.
+ *
+ *   SUITE(<name>, <function>, <time limit in seconds>, <SUITE_* flags or 0>, <arguments...>, NULL)
+ *
+ * The function is `int <function>(int argc, char **argv)` and finds its arguments in argv[1...]; ASSETS is the directory with
+ * the shipped data (assets/), DATA the reference fixtures (tests/data/). The limits are generous: a sanitizer build multiplies
+ * them through CUBE_TEST_TIMEOUT_SCALE. */
+
+/* the libraries */
+SUITE("linkage", suite_linkage, 60, 0, NULL)
+SUITE("player_args", suite_player_args, 60, 0, NULL)
+SUITE("player_view", suite_player_view, 60, 0, NULL)
+SUITE("player_credits", suite_player_credits, 60, 0, NULL)
+SUITE("gfxmath", suite_gfxmath, 120, 0, DATA, NULL)
+SUITE("script", suite_script, 600, 0, ASSETS, DATA, NULL)
+SUITE("bitmap", suite_bitmap, 600, 0, ASSETS, DATA, NULL)
+SUITE("mesh", suite_mesh, 900, 0, ASSETS, DATA, NULL)
+SUITE("mesh_limits", suite_mesh_limits, 60, 0, NULL)
+SUITE("frames", suite_frames, 900, 0, ASSETS, DATA, NULL)
+SUITE("matgen", suite_matgen, 900, 0, ASSETS, DATA, NULL)
+SUITE("draw", suite_draw, 900, 0, ASSETS, DATA, NULL)
+SUITE("pak", suite_pak, 120, 0, ASSETS, NULL)
+SUITE("cca", suite_cca, 300, 0, ASSETS, DATA, NULL)
+SUITE("wz4", suite_wz4, 600, 0, ASSETS, DATA, NULL)
+SUITE("wz4_synthetic", suite_wz4_synthetic, 300, 0, NULL)
+SUITE("fx", suite_fx, 120, 0, NULL)
+SUITE("glr", suite_glr, 60, 0, NULL)
+SUITE("audio", suite_audio, 300, 0, ASSETS, DATA, NULL)
+SUITE("load", suite_load, 600, 0, ASSETS, NULL)
+
+/* the player executable: the command line without a driver, then headless with one */
+SUITE("player_cli_basic", suite_player_cli, 120, 0, "basic", ASSETS, NULL)
+SUITE("player_cli_gl", suite_player_cli, 240, 0, "gl", ASSETS, NULL)

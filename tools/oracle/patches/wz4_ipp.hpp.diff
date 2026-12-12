@@ -1,0 +1,26 @@
+--- a/a/wz4_ipp.hpp
++++ b/b/wz4_ipp.hpp
+@@ -20,6 +20,7 @@
+ 
+ class IppHelper2
+ {
++public:
+   sGeometry *GeoDouble;
+   sMaterial *MtrlCopy;
+   sMaterial *MtrlSampleLine9;
+@@ -121,6 +122,7 @@
+ 
+ class RNDof2 : public Wz4RenderNode
+ {
++public:
+   sMaterial *MtrlDown;
+   sMaterial *MtrlCoC;
+   sMaterial *MtrlDof;
+@@ -141,6 +143,7 @@
+ 
+ class RNSSAO : public Wz4RenderNode
+ {
++public:
+   sTexture2D *TexRandom;
+   sMaterial *MtrlSSAO;
+   sMaterial *MtrlFinish;

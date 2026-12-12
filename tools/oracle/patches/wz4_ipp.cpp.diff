@@ -1,0 +1,40 @@
+--- a/a/wz4_ipp.cpp
++++ b/b/wz4_ipp.cpp
+@@ -9,6 +9,10 @@
+ #include "util/ipp.hpp"
+ #include "base/graphics.hpp"
+ #include "wz4frlib/wz4_ipp_shader.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
++extern sInt gIppRec;
++void FrameRecEffect(Wz4RenderNode *,Wz4RenderContext *);
+ 
+ /****************************************************************************/
+ 
+@@ -738,6 +742,7 @@
+ void RNDof2::Render(Wz4RenderContext *ctx)
+ {
+   RenderChilds(ctx);
++  if(gFrameRec) { if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN) FrameRecEffect(this,ctx); if(!gIppRec) return; }
+ 
+   if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN)
+   {
+@@ -904,6 +909,7 @@
+ void RNSSAO::Render(Wz4RenderContext *ctx)
+ {
+   RenderChilds(ctx);
++  if(gFrameRec) { if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN) FrameRecEffect(this,ctx); if(!gIppRec) return; }
+ 
+   if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN)
+   {
+@@ -1652,8 +1658,8 @@
+   Mtrl->Prepare(sVertexFormatBasic);
+ }
+ 
+-#include "shadercomp\shadercomp.hpp"
+-#include "shadercomp\shaderdis.hpp"
++#include "shadercomp/shadercomp.hpp"
++#include "shadercomp/shaderdis.hpp"
+ sShader *RNCustomIPP::CompileShader(sInt shadertype, const sChar *source)
+ {
+   sString<16> profile;

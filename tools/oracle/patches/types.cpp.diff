@@ -1,0 +1,130 @@
+--- a/altona/main/base/types.cpp
++++ b/build/oracle/altona/main/base/types.cpp
+@@ -7838,7 +7838,7 @@
+ #endif
+ 
+ #ifndef sHASINTRINSIC_LOG
+-sF32 sLog(sF32 f)         { return logf(f); }
++sF32 sLog(sF32 f)         { return sCrtModel ? (sF32)log((double)f) : logf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_LOG2
+@@ -7850,37 +7850,37 @@
+ #endif
+ 
+ #ifndef sHASINTRINSIC_EXP
+-sF32 sExp(sF32 f)         { return expf(f); }
++sF32 sExp(sF32 f)         { return sCrtModel ? (sF32)exp((double)f) : expf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_POW
+-sF32 sPow(sF32 a,sF32 b)  { return powf(a,b); }
++sF32 sPow(sF32 a,sF32 b)  { return sCrtModel ? (sF32)pow((double)a,(double)b) : powf(a,b); }
+ #endif
+ 
+ 
+ #ifndef sHASINTRINSIC_SIN
+-sF32 sSin(sF32 f)         { return sinf(f); }
++sF32 sSin(sF32 f)         { return sCrtModel ? (sF32)sin((double)f) : sinf(f); }
+ 
+ #endif
+ 
+ #ifndef sHASINTRINSIC_COS
+-sF32 sCos(sF32 f)         { return cosf(f); }
++sF32 sCos(sF32 f)         { return sCrtModel ? (sF32)cos((double)f) : cosf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_TAN
+-sF32 sTan(sF32 f)         { return tanf(f); }
++sF32 sTan(sF32 f)         { return sCrtModel ? (sF32)tan((double)f) : tanf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_SINCOS
+-void sSinCos(sF32 f,sF32 &s,sF32 &c)  { s=sinf(f); c=cosf(f); }
++void sSinCos(sF32 f,sF32 &s,sF32 &c)  { if(sCrtModel) { s=(sF32)sin((double)f); c=(sF32)cos((double)f); } else { s=sinf(f); c=cosf(f); } }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_ASIN
+-sF32 sASin(sF32 f)        { return asinf(f); }
++sF32 sASin(sF32 f)        { return sCrtModel ? (sF32)asin((double)f) : asinf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_ACOS
+-sF32 sACos(sF32 f)        { return acosf(f); }
++sF32 sACos(sF32 f)        { return sCrtModel ? (sF32)acos((double)f) : acosf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_ATAN
+@@ -7892,6 +7892,8 @@
+ #endif
+ 
+ // non-trivial float, fast
++// (oracle patch) sCrtModel=1 makes these the functions of the Windows build (types.hpp, the Windows block): the double function, rounded to float
++int sCrtModel = 0;
+ 
+ #ifndef sHASINTRINSIC_FSQRT
+ sF32 sFSqrt(sF32 f)       { return sqrtf(f); }
+@@ -7902,7 +7904,7 @@
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FLOG
+-sF32 sFLog(sF32 f)        { return logf(f); }
++sF32 sFLog(sF32 f)        { return sCrtModel ? (sF32)log((double)f) : logf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FLOG2
+@@ -7914,44 +7916,44 @@
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FEXP
+-sF32 sFExp(sF32 f)        { return expf(f); }
++sF32 sFExp(sF32 f)        { return sCrtModel ? (sF32)exp((double)f) : expf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FPOW
+-sF32 sFPow(sF32 a,sF32 b) { return powf(a,b); }
++sF32 sFPow(sF32 a,sF32 b) { return sCrtModel ? (sF32)pow((double)a,(double)b) : powf(a,b); }
+ #endif
+ 
+ 
+ #ifndef sHASINTRINSIC_FSIN
+-sF32 sFSin(sF32 f)        { return sinf(f); }
++sF32 sFSin(sF32 f)        { return sCrtModel ? (sF32)sin((double)f) : sinf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FCOS
+-sF32 sFCos(sF32 f)        { return cosf(f); }
++sF32 sFCos(sF32 f)        { return sCrtModel ? (sF32)cos((double)f) : cosf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FTAN
+-sF32 sFTan(sF32 f)        { return tanf(f); }
++sF32 sFTan(sF32 f)        { return sCrtModel ? (sF32)tan((double)f) : tanf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FSINCOS
+-void sFSinCos(sF32 f,sF32 &s,sF32 &c)  { s=sinf(f); c=cosf(f); }
++void sFSinCos(sF32 f,sF32 &s,sF32 &c)  { if(sCrtModel) { s=(sF32)sin((double)f); c=(sF32)cos((double)f); } else { s=sinf(f); c=cosf(f); } }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FASIN
+-sF32 sFASin(sF32 f)       { return asinf(f); }
++sF32 sFASin(sF32 f)       { return sCrtModel ? (sF32)asin((double)f) : asinf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FACOS
+-sF32 sFACos(sF32 f)       { return acosf(f); }
++sF32 sFACos(sF32 f)       { return sCrtModel ? (sF32)acos((double)f) : acosf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FATAN
+-sF32 sFATan(sF32 f)       { return atanf(f); }
++sF32 sFATan(sF32 f)       { return sCrtModel ? (sF32)atan((double)f) : atanf(f); }
+ #endif
+ 
+ #ifndef sHASINTRINSIC_FATAN2
+-sF32 sFATan2(sF32 a,sF32 b){ return atan2f(a,b); }
++sF32 sFATan2(sF32 a,sF32 b){ return sCrtModel ? (sF32)atan2((double)a,(double)b) : atan2f(a,b); }
+ #endif
+ #endif
+ /****************************************************************************/

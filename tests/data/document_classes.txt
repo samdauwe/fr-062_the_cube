@@ -1,0 +1,91 @@
+size 222280 parsed to 221904 docver 11
+{'project_path': 'c:/_rove', 'project_name': 'rove', 'texture_quality': 0, 'lod': 2, 'bps': 152917, 'music': 'c:/svn/farbrausch/fr-062/sopho (edited).ogg', 'beat_start': 0, 'beats': 504, 'screen': (640, 360), 'page_name': 'krams', 'packfiles': '', 'hidden': []}
+page test                     ops=   0 tree=0
+page v0.143 more slicer       ops=  58 tree=0
+page v0.142 lissajoux         ops=  29 tree=0
+page v0.141 slicer            ops= 203 tree=0
+page demo                     ops=   0 tree=0
+page timeline                 ops=  23 tree=0
+page meshes                   ops=  50 tree=0
+page textures                 ops=   9 tree=0
+page intro_cube               ops=  86 tree=0
+page regular grid & metablob  ops=  67 tree=0
+page wabergrid                ops=  66 tree=0
+page slicecube                ops=  58 tree=0
+page cave                     ops=  79 tree=0
+page krams                    ops=  58 tree=0
+page trans                    ops=  37 tree=0
+page text                     ops=  60 tree=0
+72 distinct (class,type); total ops 883
+   67  Load                         AnyType
+   50  SetMaterial                  Wz4Mesh
+   49  ModMaterial                  ModMtrl
+   48  Transform                    Wz4Render
+   46  ModLight                     Wz4Render
+   39  SSAO                         Wz4Render
+   39  Bloom                        Wz4Render
+   33  Camera                       Wz4Render
+   33  Render                       Wz4Render
+   32  ModLightEnv                  Wz4Render
+   30  ModSlice                     Wz4Render
+   29  SphereSlicer                 ModShader
+   26  Clip                         Wz4Render
+   23  Cube                         Wz4Mesh
+   21  Phong                        ModShader
+   19  Flat                         ModShader
+   19  Invert                       Wz4Mesh
+   18  Tex2DSurround                ModShaderSampler
+   17  Perlin                       GenBitmap
+   17  Subdivide                    Wz4Mesh
+   16  Store                        AnyType
+   15  Lambert                      ModShader
+   14  Layer2D                      Wz4Render
+   14  Text                         GenBitmap
+   12  MakeTexture                  Texture2D
+   10  Tex2D                        ModShaderSampler
+   10  Transform                    Wz4Mesh
+   10  Export                       Texture2D
+   10  Import                       Texture2D
+    8  Cell                         GenBitmap
+    8  ModMisc                      Wz4Render
+    8  Diffuse                      ModShader
+    8  Spline                       Wz4Render
+    7  MakeTexture2                 Texture2D
+    7  Multiply                     Wz4Mesh
+    6  Grid                         Wz4Mesh
+    6  Flat                         GenBitmap
+    5  Displace                     ModShader
+    5  Nop                          AnyType
+    5  DepthOfField2                Wz4Render
+    4  Add                          Wz4Mesh
+    3  Import                       Wz4Mesh
+    2  Wobble                       Wz4Particles
+    2  Import                       GenBitmap
+    2  SimpleMaterial               SimpleMtrl
+    2  Export                       Wz4Mesh
+    2  Dots                         GenBitmap
+    2  Blur                         GenBitmap
+    2  Const                        ModShaderSampler
+    1  Lissajous                    Wz4Particles
+    1  Ballistic                    Wz4Particles
+    1  SingleForceField             Wz4Particles
+    1  SimpleMtrlEnv                Wz4Render
+    1  Chunks                       Wz4Render
+    1  Trails                       Wz4Render
+    1  RenderMesh                   Wz4Render
+    1  BakeAnim                     Wz4Mesh
+    1  Comment                      AnyType
+    1  Normals                      GenBitmap
+    1  RotateMul                    GenBitmap
+    1  Distort                      GenBitmap
+    1  Bricks                       GenBitmap
+    1  Beat                         Wz4Render
+    1  Noise                        Wz4Mesh
+    1  BSPToMesh                    Wz4Mesh
+    1  SliceAndDice                 Wz4BSP
+    1  FromMesh                     Wz4BSP
+    1  TransformEx                  Wz4Mesh
+    1  Rotate                       GenBitmap
+    1  Alpha                        ModShader
+    1  DepthOfField                 Wz4Render
+    1  Group                        AnyType

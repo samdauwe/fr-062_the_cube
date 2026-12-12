@@ -1,0 +1,10 @@
+--- a/a/tron.hpp
++++ b/b/tron.hpp
+@@ -256,6 +256,7 @@
+ 
+ class RNBloom : public Wz4RenderNode
+ {  
++public:
+   tBloomMaskMat   *MtrlMask;
+   tBloomCompMat   *MtrlComp;  
+ 

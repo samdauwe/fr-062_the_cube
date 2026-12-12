@@ -1,0 +1,20 @@
+--- a/a/wz4_modmtrl.cpp
++++ b/b/wz4_modmtrl.cpp
+@@ -12,6 +12,8 @@
+ #include "base/graphics.hpp"
+ #include "shadercomp/shadercomp.hpp"
+ #include "shadercomp/shaderdis.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
+ 
+ /****************************************************************************/
+ /***                                                                      ***/
+@@ -1797,7 +1799,7 @@
+ 
+   // done
+ 
+-  if(!vs || !ps || !vf || cm->VSPara.GetError() || cm->PSPara.GetError() || InputPara.GetError())
++  if((!gFrameRec && (!vs || !ps)) || !vf || cm->VSPara.GetError() || cm->PSPara.GetError() || InputPara.GetError())
+     Error = 1;
+ 
+   cm->Code.Print(ShaderLog.Get()+ShaderLogEnd);

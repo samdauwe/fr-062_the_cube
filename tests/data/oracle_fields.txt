@@ -1,0 +1,100 @@
+# The parameter layout of the classes in include/cube/core/wz4/classes.inc, from the structs Altona's wz4ops generated
+# (tools/ops_schema.py; every class is checked to add up to ParaWords). fields <class> <type> name:kind:words:count ...
+# kind: i int, u unsigned, f float; words: per element (a vector has 2-4); count: elements. Regenerate: tools/gen_classes.py --oracle build/oracle
+# anim <class> <type> symbol:kind:count:word ...: what the class binds for its script (kind i int, f float, c colour; word = first parameter word)
+fields Comment AnyType Color:i:1:1
+fields Group AnyType 
+fields Load AnyType 
+fields Nop AnyType 
+fields Store AnyType 
+fields Blur GenBitmap Passes:i:1:1 Blur:f:1:2 Amplify:f:1:1
+fields Bricks GenBitmap Size:i:1:1 Color0:u:1:1 Color1:u:1:1 Joints:u:1:1 SizeJoints:f:1:2 Count:i:1:2 Seed:i:1:1 SingleWidthStones:i:1:1 Flags:i:1:1 Side:f:1:1 ColorBalance:f:1:1
+fields Cell GenBitmap Size:i:1:1 Color0:u:1:1 Color1:u:1:1 Max:i:1:1 MinDistance:f:1:1 Seed:i:1:1 Amplify:f:1:1 Gamma:f:1:1 Aspect:f:1:1 Mode:i:1:1 Color2:u:1:1 Percentage:i:1:1
+fields Distort GenBitmap Strength:f:1:1 Flags:i:1:1
+fields Dots GenBitmap Color0:u:1:1 Color1:u:1:1 Count:i:1:1 Seed:i:1:1
+fields Flat GenBitmap Size:i:1:1 Color:u:1:1
+fields Import GenBitmap 
+fields MakeWz3Bitmap GenBitmap 
+fields Normals GenBitmap Strength:f:1:1 Mode:i:1:1
+fields Perlin GenBitmap Size:i:1:1 Frequency:i:1:1 Octaves:i:1:1 FadeOff:f:1:1 Seed:i:1:1 Mode:i:1:1 Amplify:f:1:1 Gamma:f:1:1 Color0:u:1:1 Color1:u:1:1
+fields Rotate GenBitmap Size:i:1:1 Center:f:1:2 Angle:f:1:1 Scale:f:1:2 Offset:f:1:2 Flags:i:1:1
+fields RotateMul GenBitmap Angle:f:1:1 Scale:f:1:2 Offset:f:1:2 Flags:i:1:1 PreAdjust:u:1:1 Mode:i:1:1 Count:i:1:1 Fade:u:1:1
+fields Text GenBitmap Position:f:1:2 Height:f:1:1 Leading:f:1:1 Stretch:f:1:1 Color:u:1:1 Flags:i:1:1
+fields ModMaterial ModMtrl Flags:i:1:1 Blend:i:1:1 AlphaTest:i:1:1 AlphaRef:i:1:1 dummy0:i:1:2 AllowLight:i:1:1 AllowShadow:i:1:1 AllowFeatures:i:1:1 FeatureFlags:i:1:1
+fields Alpha ModShader Op:i:1:1 Channel:i:1:1
+fields Diffuse ModShader Op:i:1:1 Aux:i:1:1
+fields Displace ModShader Channel:i:1:1 Scale:f:1:1
+fields Flat ModShader Color:u:1:1
+fields Lambert ModShader Light:i:1:1
+fields Phong ModShader Specular:f:1:1 Light:i:1:1 SpecularityMap:i:1:1 UseTexture:i:1:1 TransparencyMap:i:1:1 Transparency:f:1:1
+fields SphereSlicer ModShader Sphere0:f:4:1 Sphere1:f:4:1 Sphere2:f:4:1 Sphere3:f:4:1 Amp:f:1:1 Flags:i:1:1 ClipMin:f:1:1 ClipMax:f:1:1 ColMin:f:1:1 ColMax:f:1:1 Color:u:1:1 Bias:f:1:1 TexAmp:f:1:1
+fields Const ModShaderSampler Source:i:1:1 Color:u:1:1 Amp:f:1:1
+fields Tex2D ModShaderSampler Flags:i:1:1 UV:i:1:1 Transform:i:1:1 Aux:i:1:1 SimpleScale:f:1:1 Scale:f:3:1 Rot:f:3:1 Trans:f:3:1
+fields Tex2DSurround ModShaderSampler Aux:i:1:1 Transform:i:1:1 SimpleScale:f:1:1 Scale:f:3:1 Rot:f:3:1 Trans:f:3:1 Flags:i:1:1 CoordinateSystem:i:1:1 MajorAxis:f:3:1
+fields ConvertSceneNode Scene 
+fields SimpleMaterial SimpleMtrl Flags:i:1:1 Blend:i:1:1 Texture0:i:1:1 Texture1:i:1:1 AlphaTest:i:1:1 AlphaRef:i:1:1 Extras:i:1:1 UVTrans:i:1:1 SimpleScale:f:1:1 Scale:f:3:1 Rot:f:3:1 Trans:f:3:1 Texture2:i:1:1 VertexScale:f:1:1
+fields Export Texture2D 
+fields Import Texture2D 
+fields MakeTexture Texture2D Format:i:1:1 Flags:i:1:1
+fields MakeTexture2 Texture2D Format:i:1:1
+fields MakeCubeTex TextureCube Format:i:1:1
+fields FromMesh Wz4BSP PlaneThickness:i:1:1
+fields SliceAndDice Wz4BSP MinSize:f:1:1 MaxSize:f:1:1 RandomPlanesAtMin:f:1:1 RandomSeed:i:1:1 MaxSplits:i:1:1
+fields Add Wz4Mesh 
+fields BSPToMesh Wz4Mesh Explode:f:1:1
+fields BakeAnim Wz4Mesh Time:f:1:1
+fields ConvertFromChaosMesh Wz4Mesh 
+fields Cube Wz4Mesh Tesselate:i:1:3 Scale:f:3:1
+fields Export Wz4Mesh Flags:i:1:1 FormatType:i:1:1
+fields Grid Wz4Mesh Tesselate:i:1:2 Sides:i:1:1 Size:f:1:1
+fields Import Wz4Mesh Flags:i:1:1
+fields Invert Wz4Mesh Selection:i:1:1
+fields Multiply Wz4Mesh Scale:f:3:1 Rot:f:3:1 Trans:f:3:1 Count:i:1:1 Flags:i:1:1
+fields Noise Wz4Mesh Seed:i:1:1 Freq:f:1:3 Amplify:f:1:3 Selection:i:1:1 Octaves:i:1:1 Falloff:f:1:1
+fields SetMaterial Wz4Mesh Selection:i:1:1 Cluster:i:1:1
+fields Subdivide Wz4Mesh Selection:i:1:1 Levels:i:1:1 Smooth:f:1:1
+fields Transform Wz4Mesh Scale:f:3:1 Rot:f:3:1 Trans:f:3:1 Selection:i:1:1
+fields TransformEx Wz4Mesh Scale:f:3:1 Rot:f:3:1 Trans:f:3:1 Flags:i:1:1 Selection:i:1:1
+fields Ballistic Wz4Particles Count:i:1:1 Seed:i:1:1 CreateFlags:i:1:1 Gravity:f:3:1 PosStart:f:3:1 PosRand:f:3:1 SpeedStart:f:3:1 SpeedRand:f:3:1 BurstPercent:f:1:1 TimeFlags:i:1:1 LifeTime:f:1:1 Delay:f:1:1
+fields Lissajous Wz4Particles Count:i:1:1 Lifetime:f:1:1 Spread:f:1:1 Scale:f:3:1 Flags:i:1:1 Tweak:f:3:1 LinearTwirl:f:1:1 LinearStretch:f:3:1 Seed:i:1:1 MasterPhase:f:1:1 TubeRandom:f:1:1 MasterScale:f:1:1 SpeedSpread:f:1:1 LinearTwist:f:1:1 Randomness:f:1:1 Translate:f:3:1
+fields SingleForceField Wz4Particles FieldType:i:1:1 ForceType:i:1:1 Position:f:3:1 Scale:f:1:1 Size:f:3:1 Rotation:f:3:1 Distance:f:1:1
+fields Wobble Wz4Particles Source:i:1:1 Function:i:1:1 Freq:f:3:1 Amp:f:3:1 Seed:i:1:1 Phase:f:3:1 Spread:f:1:1 TimeFactor:f:1:1 DeltaFactor:f:1:1
+fields Beat Wz4Render Level0:f:1:1 Att0:f:1:1 Rel0:f:1:1 Level1:f:1:1 Att1:f:1:1 Rel1:f:1:1 Level2:f:1:1 Att2:f:1:1 Rel2:f:1:1 Level3:f:1:1 Att3:f:1:1 Rel3:f:1:1 Level4:f:1:1 Att4:f:1:1 Rel4:f:1:1 Level5:f:1:1 Att5:f:1:1 Rel5:f:1:1 Level6:f:1:1 Att6:f:1:1 Rel6:f:1:1 Level7:f:1:1 Att7:f:1:1 Rel7:f:1:1 Level8:f:1:1 Att8:f:1:1 Rel8:f:1:1 Level9:f:1:1 Att9:f:1:1 Rel9:f:1:1 Level10:f:1:1 Att10:f:1:1 Rel10:f:1:1 Level11:f:1:1 Att11:f:1:1 Rel11:f:1:1 Level12:f:1:1 Att12:f:1:1 Rel12:f:1:1 Level13:f:1:1 Att13:f:1:1 Rel13:f:1:1 Level14:f:1:1 Att14:f:1:1 Rel14:f:1:1 Level15:f:1:1 Att15:f:1:1 Rel15:f:1:1 Tempo:i:1:1 _pad49:i:1:1 Mode:i:1:1 Attack:f:1:1 Release:f:1:1 Amp:f:1:1 Bias:f:1:1 Timeshift:f:1:1 SplineFlags:i:1:1 _pad57:i:1:2 Levels:i:1:1
+fields Bloom Wz4Render CalcMaskFromScreen:i:1:1 HighlightCol:u:1:1 MaskCol:u:1:1 MaskAmp:f:1:1 MaskBias:f:1:1 UseAlpha:i:1:1 AlphaAmp:f:1:1 AlphaBias:f:1:1 UseZBuf:i:1:1 ZBufAmp:f:1:1 ZBufBias:f:1:1 MultiplyScreenCol:i:1:1 BlendFactor:f:4:1 GrayMaskCol:u:1:1 GrayMaskAmp:f:1:1 GrayMaskBias:f:1:1 BlurRadius:f:1:1 BlurAmp:f:1:1 CompBloomCol:u:1:1 CompBloomAmp:f:1:1 CompScreenCol:u:1:1 CompScreenAmp:f:1:1 CompFormula:i:1:1 DebugShow:i:1:1 PreBlurMode:i:1:1 PreBlurSize:f:1:1
+fields Camera Wz4Render Target:f:3:1 Position:f:3:1 Tilt:f:1:1 Zoom:f:1:1 ClipNear:f:1:1 ClipFar:f:1:1 Distance:f:1:1 ClearColor:u:1:1 Renderpass:i:1:1 Mode:i:1:1 Rot:f:3:1 Clear:i:1:1 SplineTime:f:1:1
+fields Chunks Wz4Render Trans:f:3:1 Scale:f:1:1 Direction:i:1:1 Seed:i:1:1 LookAhead:f:1:1 RotStart:f:3:1 RotSpeed:f:3:1 RotRand:f:3:1 UpVector:i:1:1 SpiralRand:f:1:1 SpiralSpeed:f:1:1 SpiralRandSpeed:f:1:1 Renderpass:i:1:1 LightEnv:i:1:1 AnimRand:f:1:1 AnimSpeed:f:1:1 AnimSpeedRand:f:1:1 AnimDifferent:i:1:1 ScaleRand:f:1:1
+fields Clip Wz4Render StartTime:f:1:1 Length:f:1:1 Line:i:1:1 Flags:i:1:1 Renderpass:i:1:1 Time0:f:1:1 Time1:f:1:1 Enable:i:1:1 LocalOffset:f:1:1 Color:i:1:1
+fields DepthOfField Wz4Render Renderpass:i:1:1 Depth:f:1:3 Blur:f:1:3 CenterSize:f:1:1 BlurRadius:f:1:2 Debug:i:1:1
+fields DepthOfField2 Wz4Render Renderpass:i:1:1 FocalDepth:f:1:1 FocusRange:f:1:1 UnfocusRange:f:1:1 MediumBlur:f:1:1 LargeBlur:f:1:1 Debug:i:1:1
+fields Layer2D Wz4Render Renderpass:i:1:1 Center:f:1:2 Size:f:1:2 ScaleUV:f:1:2 ScrollUV:f:1:2 Color:u:1:1 Aspect:i:1:1 Blend:i:1:1 Align:i:1:1 Filter:i:1:1 Mix:i:1:1 ScaleUV2:f:1:2 ScrollUV2:f:1:2
+fields ModLight Wz4Render Index:i:1:1 Renderpass:i:1:1 Ambient:u:1:1 Mode0:i:1:1 Front0:u:1:1 FrontAmp0:f:1:1 Middle0:u:1:1 MiddleAmp0:f:1:1 Back0:u:1:1 BackAmp0:f:1:1 Pos0:f:3:1 Dir0:f:3:1 Range0:f:1:1 Inner0:f:1:1 Outer0:f:1:1 Falloff0:f:1:1 ShadowSize0:i:1:1 ShadowBaseBias0:f:1:1 ShadowFilter0:f:1:1 ShadowSlopeBias0:f:1:1 dummya0:f:1:3 dummyb0:f:1:4 Mode1:i:1:1 Front1:u:1:1 FrontAmp1:f:1:1 Middle1:u:1:1 MiddleAmp1:f:1:1 Back1:u:1:1 BackAmp1:f:1:1 Pos1:f:3:1 Dir1:f:3:1 Range1:f:1:1 Inner1:f:1:1 Outer1:f:1:1 Falloff1:f:1:1 ShadowSize1:i:1:1 ShadowBaseBias1:f:1:1 ShadowFilter1:f:1:1 ShadowSlopeBias1:f:1:1 dummya1:f:1:3 dummyb1:f:1:4 Mode2:i:1:1 Front2:u:1:1 FrontAmp2:f:1:1 Middle2:u:1:1 MiddleAmp2:f:1:1 Back2:u:1:1 BackAmp2:f:1:1 Pos2:f:3:1 Dir2:f:3:1 Range2:f:1:1 Inner2:f:1:1 Outer2:f:1:1 Falloff2:f:1:1 ShadowSize2:i:1:1 ShadowBaseBias2:f:1:1 ShadowFilter2:f:1:1 ShadowSlopeBias2:f:1:1 dummya2:f:1:3 dummyb2:f:1:4 Mode3:i:1:1 Front3:u:1:1 FrontAmp3:f:1:1 Middle3:u:1:1 MiddleAmp3:f:1:1 Back3:u:1:1 BackAmp3:f:1:1 Pos3:f:3:1 Dir3:f:3:1 Range3:f:1:1 Inner3:f:1:1 Outer3:f:1:1 Falloff3:f:1:1 ShadowSize3:i:1:1 ShadowBaseBias3:f:1:1 ShadowFilter3:f:1:1 ShadowSlopeBias3:f:1:1 dummya3:f:1:3 dummyb3:f:1:4 Mode4:i:1:1 Front4:u:1:1 FrontAmp4:f:1:1 Middle4:u:1:1 MiddleAmp4:f:1:1 Back4:u:1:1 BackAmp4:f:1:1 Pos4:f:3:1 Dir4:f:3:1 Range4:f:1:1 Inner4:f:1:1 Outer4:f:1:1 Falloff4:f:1:1 ShadowSize4:i:1:1 ShadowBaseBias4:f:1:1 ShadowFilter4:f:1:1 ShadowSlopeBias4:f:1:1 dummya4:f:1:3 dummyb4:f:1:4 Mode5:i:1:1 Front5:u:1:1 FrontAmp5:f:1:1 Middle5:u:1:1 MiddleAmp5:f:1:1 Back5:u:1:1 BackAmp5:f:1:1 Pos5:f:3:1 Dir5:f:3:1 Range5:f:1:1 Inner5:f:1:1 Outer5:f:1:1 Falloff5:f:1:1 ShadowSize5:i:1:1 ShadowBaseBias5:f:1:1 ShadowFilter5:f:1:1 ShadowSlopeBias5:f:1:1 dummya5:f:1:3 dummyb5:f:1:4 Mode6:i:1:1 Front6:u:1:1 FrontAmp6:f:1:1 Middle6:u:1:1 MiddleAmp6:f:1:1 Back6:u:1:1 BackAmp6:f:1:1 Pos6:f:3:1 Dir6:f:3:1 Range6:f:1:1 Inner6:f:1:1 Outer6:f:1:1 Falloff6:f:1:1 ShadowSize6:i:1:1 ShadowBaseBias6:f:1:1 ShadowFilter6:f:1:1 ShadowSlopeBias6:f:1:1 dummya6:f:1:3 dummyb6:f:1:4 Mode7:i:1:1 Front7:u:1:1 FrontAmp7:f:1:1 Middle7:u:1:1 MiddleAmp7:f:1:1 Back7:u:1:1 BackAmp7:f:1:1 Pos7:f:3:1 Dir7:f:3:1 Range7:f:1:1 Inner7:f:1:1 Outer7:f:1:1 Falloff7:f:1:1 ShadowSize7:i:1:1 ShadowBaseBias7:f:1:1 ShadowFilter7:f:1:1 ShadowSlopeBias7:f:1:1 dummya7:f:1:3 dummyb7:f:1:4 LimitShadows:i:1:1 LimitCenter:f:3:1 LimitRadius:f:3:1 TransformEnable:i:1:1 Scale:f:3:1 Rot:f:3:1 Trans:f:3:1
+fields ModLightEnv Wz4Render Index:i:1:1 Renderpass:i:1:1 Features:i:1:1 FogNear:f:1:1 FogFar:f:1:1 FogDensity:f:1:1 FogColor:u:1:1 dummya:i:1:2 GroundFogNear:f:1:1 GroundFogFar:f:1:1 GroundFogDensity:f:1:1 GroundFogColor:u:1:1 GroundFogPlane:f:4:1 dummyb:i:1:2 ClipEnable:i:1:1 Clip0:f:4:1 Clip1:f:4:1 Clip2:f:4:1 Clip3:f:4:1
+fields ModMisc Wz4Render Index:i:1:1 Renderpass:i:1:1 Color0:u:1:1 Amp0:f:1:1 Color1:u:1:1 Amp1:f:1:1 Color2:u:1:1 Amp2:f:1:1 Color3:u:1:1 Amp3:f:1:1 Color4:u:1:1 Amp4:f:1:1 Color5:u:1:1 Amp5:f:1:1 Color6:u:1:1 Amp6:f:1:1 Color7:u:1:1 Amp7:f:1:1 Vector0:f:3:1 Vector1:f:3:1 Vector2:f:3:1 Vector3:f:3:1 Vector4:f:3:1 Vector5:f:3:1 Vector6:f:3:1 Vector7:f:3:1 Scale0:f:3:1 Rot0:f:3:1 Trans0:f:3:1 Scale1:f:3:1 Rot1:f:3:1 Trans1:f:3:1 Scale2:f:3:1 Rot2:f:3:1 Trans2:f:3:1 Scale3:f:3:1 Rot3:f:3:1 Trans3:f:3:1
+fields ModSlice Wz4Render Index:i:1:1 Renderpass:i:1:1 Pos0:f:3:1 Size0:f:1:1 Pos1:f:3:1 Size1:f:1:1 Pos2:f:3:1 Size2:f:1:1 Pos3:f:3:1 Size3:f:1:1 Amp:f:1:1 ClipPhase:f:1:1 ClipSize:f:1:1 ColPhase:f:1:1 ColSize:f:1:1 Color:u:1:1 Bias:f:1:1 TexAmp:f:1:1
+fields Render Wz4Render 
+fields RenderMesh Wz4Render LightEnv:i:1:1 BoneTime:f:1:1 Renderpass:i:1:1 Instances:i:1:1
+fields SSAO Wz4Render Renderpass:i:1:1 MinOcclude:f:1:1 MaxOcclude:f:1:1 SampleRadius:f:1:1 NormalThreshold:f:1:1 Output:i:1:1 Color:u:1:1 Quality:i:1:1 Intensity:f:1:1 Fog:i:1:1 FogNear:f:1:1 FogFar:f:1:1 FogCenter:f:3:1 FogDensity:f:1:1
+fields SimpleMtrlEnv Wz4Render Index:i:1:1 Ambient:u:1:1 Color0:u:1:1 Dir0:f:3:1 Color1:u:1:1 Dir1:f:3:1 Color2:u:1:1 Dir2:f:3:1 Color3:u:1:1 Dir3:f:3:1 FogNear:f:1:1 FogFar:f:1:1 FogColor:u:1:1 _pad21:i:1:1 Headlights:i:1:1 Renderpass:i:1:1 ClipPlanes:i:1:1 Plane0Dir:f:3:1 Plane0Dist:f:1:1 Plane1Dir:f:3:1 Plane1Dist:f:1:1 Plane2Dir:f:3:1 Plane2Dist:f:1:1 Plane3Dir:f:3:1 Plane3Dist:f:1:1 Color0Amp:f:1:1 Color1Amp:f:1:1 Color2Amp:f:1:1 Color3Amp:f:1:1 TexScale:f:3:1 TexRot:f:3:1 TexTrans:f:3:1
+fields Spline Wz4Render Dimensions:i:1:1 Spline:i:1:1 MaxTime:f:1:1 Flags:i:1:1 GrabCamMode:i:1:1
+fields Trails Wz4Render Count:i:1:1 Delta:f:1:1 Width:f:1:1 LightEnv:i:1:1 _pad4:i:1:1 Orientation:i:1:1 Renderpass:i:1:1 Tweak:f:3:1 TrailStep:i:1:1
+fields Transform Wz4Render Scale:f:3:1 Rot:f:3:1 Trans:f:3:1 Renderpass:i:1:1
+anim Ballistic Wz4Particles gravity:f:3:3 posstart:f:3:6 posrand:f:3:9 speedstart:f:3:12 speedrand:f:3:15 burstpercent:f:1:18 lifetime:f:1:20 delay:f:1:21
+anim Lissajous Wz4Particles lifetime:f:1:1 spread:f:1:2 tweak:f:3:7 lineartwirl:f:1:10 linearstretch:f:3:11 masterphase:f:1:15 tuberandom:f:1:16 masterscale:f:1:17 speedspread:f:1:18 lineartwist:f:1:19 randomness:f:1:20 translate:f:3:21
+anim SingleForceField Wz4Particles position:f:3:2 scale:f:1:5 size:f:3:6 rotation:f:3:9 distance:f:1:12
+anim Wobble Wz4Particles freq:f:3:2 amp:f:3:5 phase:f:3:9 spread:f:1:12 timefactor:f:1:13 deltafactor:f:1:14
+anim Bloom Wz4Render highlightcol:c:1:1 maskcol:c:1:2 maskamp:f:1:3 maskbias:f:1:4 alphaamp:f:1:6 alphabias:f:1:7 zbufamp:f:1:9 zbufbias:f:1:10 blendfactor:f:4:12 graymaskcol:c:1:16 graymaskamp:f:1:17 graymaskbias:f:1:18 blurradius:f:1:19 bluramp:f:1:20 compbloomcol:c:1:21 compbloomamp:f:1:22 compscreencol:c:1:23 compscreenamp:f:1:24 preblursize:f:1:28
+anim Camera Wz4Render splinetime:f:1:18 position:f:3:3 target:f:3:0 rot:f:3:14 distance:f:1:10 tilt:f:1:6 zoom:f:1:7 clipnear:f:1:8 clipfar:f:1:9 clearcolor:c:1:11
+anim Chunks Wz4Render trans:f:3:0 scale:f:1:3 lookahead:f:1:6 rotstart:f:3:7 rotspeed:f:3:10 rotrand:f:3:13 spiralrand:f:1:17 spiralspeed:f:1:18 spiralrandspeed:f:1:19 animrand:f:1:22 animspeed:f:1:23 animspeedrand:f:1:24 animdifferent:i:1:25 scalerand:f:1:26
+anim Clip Wz4Render enable:i:1:7
+anim DepthOfField Wz4Render depth:f:3:1 blur:f:3:4 centersize:f:1:7 blurradius:f:2:8
+anim DepthOfField2 Wz4Render focaldepth:f:1:1 focusrange:f:1:2 unfocusrange:f:1:3 mediumblur:f:1:4 largeblur:f:1:5
+anim Layer2D Wz4Render center:f:2:1 size:f:2:3 scaleuv:f:2:5 scrolluv:f:2:7 color_:c:1:9 scaleuv2:f:2:15 scrolluv2:f:2:17
+anim ModLight Wz4Render front0:c:1:4 frontamp0:f:1:5 middle0:c:1:6 middleamp0:f:1:7 back0:c:1:8 backamp0:f:1:9 pos0:f:3:10 dir0:f:3:13 range0:f:1:16 inner0:f:1:17 outer0:f:1:18 falloff0:f:1:19 shadowsize0:i:1:20 shadowbasebias0:f:1:21 shadowfilter0:f:1:22 shadowslopebias0:f:1:23 front1:c:1:32 frontamp1:f:1:33 middle1:c:1:34 middleamp1:f:1:35 back1:c:1:36 backamp1:f:1:37 pos1:f:3:38 dir1:f:3:41 range1:f:1:44 inner1:f:1:45 outer1:f:1:46 falloff1:f:1:47 shadowsize1:i:1:48 shadowbasebias1:f:1:49 shadowfilter1:f:1:50 shadowslopebias1:f:1:51 front2:c:1:60 frontamp2:f:1:61 middle2:c:1:62 middleamp2:f:1:63 back2:c:1:64 backamp2:f:1:65 pos2:f:3:66 dir2:f:3:69 range2:f:1:72 inner2:f:1:73 outer2:f:1:74 falloff2:f:1:75 shadowsize2:i:1:76 shadowbasebias2:f:1:77 shadowfilter2:f:1:78 shadowslopebias2:f:1:79 front3:c:1:88 frontamp3:f:1:89 middle3:c:1:90 middleamp3:f:1:91 back3:c:1:92 backamp3:f:1:93 pos3:f:3:94 dir3:f:3:97 range3:f:1:100 inner3:f:1:101 outer3:f:1:102 falloff3:f:1:103 shadowsize3:i:1:104 shadowbasebias3:f:1:105 shadowfilter3:f:1:106 shadowslopebias3:f:1:107 front4:c:1:116 frontamp4:f:1:117 middle4:c:1:118 middleamp4:f:1:119 back4:c:1:120 backamp4:f:1:121 pos4:f:3:122 dir4:f:3:125 range4:f:1:128 inner4:f:1:129 outer4:f:1:130 falloff4:f:1:131 shadowsize4:i:1:132 shadowbasebias4:f:1:133 shadowfilter4:f:1:134 shadowslopebias4:f:1:135 front5:c:1:144 frontamp5:f:1:145 middle5:c:1:146 middleamp5:f:1:147 back5:c:1:148 backamp5:f:1:149 pos5:f:3:150 dir5:f:3:153 range5:f:1:156 inner5:f:1:157 outer5:f:1:158 falloff5:f:1:159 shadowsize5:i:1:160 shadowbasebias5:f:1:161 shadowfilter5:f:1:162 shadowslopebias5:f:1:163 front6:c:1:172 frontamp6:f:1:173 middle6:c:1:174 middleamp6:f:1:175 back6:c:1:176 backamp6:f:1:177 pos6:f:3:178 dir6:f:3:181 range6:f:1:184 inner6:f:1:185 outer6:f:1:186 falloff6:f:1:187 shadowsize6:i:1:188 shadowbasebias6:f:1:189 shadowfilter6:f:1:190 shadowslopebias6:f:1:191 front7:c:1:200 frontamp7:f:1:201 middle7:c:1:202 middleamp7:f:1:203 back7:c:1:204 backamp7:f:1:205 pos7:f:3:206 dir7:f:3:209 range7:f:1:212 inner7:f:1:213 outer7:f:1:214 falloff7:f:1:215 shadowsize7:i:1:216 shadowbasebias7:f:1:217 shadowfilter7:f:1:218 shadowslopebias7:f:1:219 limitcenter:f:3:228 limitradius:f:3:231 scale:f:3:235 rot:f:3:238 trans:f:3:241
+anim ModLightEnv Wz4Render fognear:f:1:3 fogfar:f:1:4 fogdensity:f:1:5 fogcolor:c:1:6 groundfognear:f:1:9 groundfogfar:f:1:10 groundfogdensity:f:1:11 groundfogcolor:c:1:12 groundfogplane:f:4:13 clip0:f:4:20 clip1:f:4:24 clip2:f:4:28 clip3:f:4:32
+anim ModMisc Wz4Render color0:c:1:2 color1:c:1:4 color2:c:1:6 color3:c:1:8 color4:c:1:10 color5:c:1:12 color6:c:1:14 color7:c:1:16 vector0:f:3:18 vector1:f:3:21 vector2:f:3:24 vector3:f:3:27 vector4:f:3:30 vector5:f:3:33 vector6:f:3:36 vector7:f:3:39 scale0:f:3:42 rot0:f:3:45 trans0:f:3:48 scale1:f:3:51 rot1:f:3:54 trans1:f:3:57 scale2:f:3:60 rot2:f:3:63 trans2:f:3:66 scale3:f:3:69 rot3:f:3:72 trans3:f:3:75
+anim ModSlice Wz4Render pos0:f:3:2 size0:f:1:5 pos1:f:3:6 size1:f:1:9 pos2:f:3:10 size2:f:1:13 pos3:f:3:14 size3:f:1:17 amp:f:1:18 clipphase:f:1:19 clipsize:f:1:20 colphase:f:1:21 colsize:f:1:22 color_:c:1:23 bias:f:1:24 texamp:f:1:25
+anim RenderMesh Wz4Render lightenv:i:1:0 bonetime:f:1:1
+anim SSAO Wz4Render minocclude:f:1:1 maxocclude:f:1:2 sampleradius:f:1:3 normalthreshold:f:1:4 color_:c:1:6 intensity:f:1:8 fognear:f:1:10 fogfar:f:1:11 fogdensity:f:1:15
+anim SimpleMtrlEnv Wz4Render ambient:c:1:1 color0:c:1:2 color0amp:f:1:41 dir0:f:3:3 color1:c:1:6 color1amp:f:1:42 dir1:f:3:7 color2:c:1:10 color2amp:f:1:43 dir2:f:3:11 color3:c:1:14 color3amp:f:1:44 dir3:f:3:15 fognear:f:1:18 fogfar:f:1:19 fogcolor:c:1:20 plane0dir:f:3:25 plane0dist:f:1:28 plane1dir:f:3:29 plane1dist:f:1:32 plane2dir:f:3:33 plane2dist:f:1:36 plane3dir:f:3:37 plane3dist:f:1:40 texscale:f:3:45 texrot:f:3:48 textrans:f:3:51
+anim Trails Wz4Render delta:f:1:1 width:f:1:2 lightenv:i:1:3 tweak:f:3:7 trailstep:i:1:10
+anim Transform Wz4Render scale:f:3:0 rot:f:3:3 trans:f:3:6

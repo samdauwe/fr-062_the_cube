@@ -1,0 +1,10 @@
+--- a/a/wz4_modmtrlmod.cpp
++++ b/b/wz4_modmtrlmod.cpp
+@@ -558,6 +558,7 @@
+     sInt cando = 0;
+     sGraphicsCaps caps;
+     sGetGraphicsCaps(caps);
++    caps.Texture2D = ~0ULL; caps.VertexTex2D = ~0ULL;   // oracle: the reference GPU showed every texture
+     sc->FragBegin(Name);
+ 
+     switch(UV)

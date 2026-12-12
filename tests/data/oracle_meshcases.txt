@@ -1,0 +1,2192 @@
+case 0 grid result=mesh faces=32 verts=50 clusters=1 vfnv=d1e72215 ffnv=e8067215 cl=32 mt=0
+case 1 transformex result=mesh faces=32 verts=50 clusters=1 vfnv=e7b338e5 ffnv=e8067215 cl=32 mt=0
+case 2 cube result=mesh faces=6 verts=24 clusters=1 vfnv=0d6a78f5 ffnv=707b0ba5 cl=6 mt=0
+case 3 bspfrom result=bsp
+case 4 bslice result=bsp
+case 5 bsp2mesh result=mesh faces=33128 verts=78244 clusters=41 vfnv=2da346b2 ffnv=7ceaa4e6 cl=716,821,868,808,779,807,829,751,837,794,937,883,802,708,814,828,790,952,776,844,872,849,856,825,774,824,795,789,872,836,855,800,901,844,798,787,814,864,775,756,298 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 6 grid result=mesh faces=18 verts=28 clusters=1 vfnv=62a36bc3 ffnv=ef69158d cl=18 mt=0
+case 7 transform result=mesh faces=18 verts=28 clusters=1 vfnv=62a36bc3 ffnv=ef69158d cl=18 mt=0
+case 8 grid result=mesh faces=21 verts=32 clusters=1 vfnv=8c65b039 ffnv=59286851 cl=21 mt=0
+case 9 invert result=mesh faces=21 verts=32 clusters=1 vfnv=b12d9639 ffnv=1b5846d1 cl=21 mt=0
+case 10 transform result=mesh faces=21 verts=32 clusters=1 vfnv=bf9dabb9 ffnv=1b5846d1 cl=21 mt=0
+case 11 transform result=mesh faces=21 verts=32 clusters=1 vfnv=bf9dabb9 ffnv=1b5846d1 cl=21 mt=0
+case 12 cube result=mesh faces=184 verts=258 clusters=1 vfnv=35678c39 ffnv=43239002 cl=184 mt=0
+case 13 selrand result=mesh faces=184 verts=258 clusters=1 vfnv=087fc848 ffnv=e1c0ba01 cl=184 mt=0
+case 14 setmat result=mesh faces=184 verts=258 clusters=2 vfnv=087fc848 ffnv=ca5fe35d cl=36,148 mt=0,2
+case 15 selrand result=mesh faces=184 verts=258 clusters=2 vfnv=e998a4ed ffnv=e924f0d4 cl=36,148 mt=0,2
+case 16 grid result=mesh faces=12 verts=20 clusters=1 vfnv=5676cea1 ffnv=e15defe5 cl=12 mt=0
+case 17 transformex result=mesh faces=12 verts=20 clusters=1 vfnv=5676cea1 ffnv=e15defe5 cl=12 mt=0
+case 18 transformex result=mesh faces=12 verts=20 clusters=1 vfnv=5ee8d7e3 ffnv=e15defe5 cl=12 mt=0
+case 19 transform result=mesh faces=12 verts=20 clusters=1 vfnv=12b194e3 ffnv=e15defe5 cl=12 mt=0
+case 20 invert result=mesh faces=12 verts=20 clusters=1 vfnv=25c556e3 ffnv=f3979925 cl=12 mt=0
+case 21 selrand result=mesh faces=12 verts=20 clusters=1 vfnv=7f34296c ffnv=0dfdf244 cl=12 mt=0
+case 22 transformex result=mesh faces=12 verts=20 clusters=1 vfnv=9b8f204d ffnv=0dfdf244 cl=12 mt=0
+case 23 grid result=mesh faces=18 verts=30 clusters=1 vfnv=1f15067b ffnv=92a1e0e1 cl=18 mt=0
+case 24 selrand result=mesh faces=18 verts=30 clusters=1 vfnv=5c996cf7 ffnv=c52d6be0 cl=18 mt=0
+case 25 transform result=mesh faces=18 verts=30 clusters=1 vfnv=efabb497 ffnv=c52d6be0 cl=18 mt=0
+case 26 setmat result=mesh faces=18 verts=30 clusters=2 vfnv=efabb497 ffnv=96592f01 cl=3,15 mt=0,3
+case 27 transform result=mesh faces=18 verts=30 clusters=2 vfnv=efabb497 ffnv=96592f01 cl=3,15 mt=0,3
+case 28 invert result=mesh faces=18 verts=30 clusters=2 vfnv=20c00797 ffnv=15da7861 cl=3,15 mt=0,3
+case 29 invert result=mesh faces=18 verts=30 clusters=2 vfnv=efabb497 ffnv=96592f01 cl=3,15 mt=0,3
+case 30 grid result=mesh faces=44 verts=60 clusters=1 vfnv=3e7d0669 ffnv=90378d8d cl=44 mt=0
+case 31 invert result=mesh faces=44 verts=60 clusters=1 vfnv=3e7d0669 ffnv=90378d8d cl=44 mt=0
+case 32 transform result=mesh faces=44 verts=60 clusters=1 vfnv=0ac856b7 ffnv=90378d8d cl=44 mt=0
+case 33 grid result=mesh faces=10 verts=18 clusters=1 vfnv=d6193a81 ffnv=db77b879 cl=10 mt=0
+case 34 transform result=mesh faces=10 verts=18 clusters=1 vfnv=86db191e ffnv=e813c2d9 cl=10 mt=0
+case 35 invert result=mesh faces=10 verts=18 clusters=1 vfnv=d4dab91e ffnv=db77b879 cl=10 mt=0
+case 36 multiply result=mesh faces=30 verts=54 clusters=1 vfnv=3c8c7464 ffnv=8efdda79 cl=30 mt=0
+case 37 multiply result=mesh faces=120 verts=216 clusters=1 vfnv=12ed7527 ffnv=8f0c8d55 cl=120 mt=0
+case 38 selrand result=mesh faces=120 verts=216 clusters=1 vfnv=a326b5a5 ffnv=096ec995 cl=120 mt=0
+case 39 grid result=mesh faces=28 verts=60 clusters=1 vfnv=419d9b95 ffnv=dcccc0dd cl=28 mt=0
+case 40 transformex result=mesh faces=28 verts=60 clusters=1 vfnv=5abf9e15 ffnv=dcccc0dd cl=28 mt=0
+case 41 cube result=mesh faces=10 verts=32 clusters=1 vfnv=96d5f2b5 ffnv=a95847c5 cl=10 mt=0
+case 42 invert result=mesh faces=10 verts=32 clusters=1 vfnv=96d5f2b5 ffnv=a95847c5 cl=10 mt=0
+case 43 multiply result=mesh faces=10 verts=32 clusters=1 vfnv=96d5f2b5 ffnv=a95847c5 cl=10 mt=0
+case 44 transform result=mesh faces=10 verts=32 clusters=1 vfnv=04e198bd ffnv=cb45fe05 cl=10 mt=0
+case 45 invert result=mesh faces=10 verts=32 clusters=1 vfnv=04e198bd ffnv=cb45fe05 cl=10 mt=0
+case 46 invert result=mesh faces=10 verts=32 clusters=1 vfnv=8d9edfbd ffnv=a95847c5 cl=10 mt=0
+case 47 grid result=mesh faces=24 verts=39 clusters=1 vfnv=9d79325f ffnv=402c7865 cl=24 mt=0
+case 48 transform result=mesh faces=24 verts=39 clusters=1 vfnv=32ef44df ffnv=bc9594a5 cl=24 mt=0
+case 49 save result=mesh faces=24 verts=39 clusters=1 vfnv=32ef44df ffnv=bc9594a5 cl=24 mt=0
+case 50 save result=mesh faces=24 verts=39 clusters=1 vfnv=32ef44df ffnv=bc9594a5 cl=24 mt=0
+case 51 transformex result=mesh faces=24 verts=39 clusters=1 vfnv=ef99920a ffnv=bc9594a5 cl=24 mt=0
+case 52 transform result=mesh faces=24 verts=39 clusters=1 vfnv=36d4ed12 ffnv=bc9594a5 cl=24 mt=0
+case 53 add result=mesh faces=24 verts=39 clusters=1 vfnv=32ef44df ffnv=bc9594a5 cl=24 mt=0
+case 54 cube result=mesh faces=118 verts=180 clusters=1 vfnv=1873fac9 ffnv=74e69925 cl=118 mt=0
+case 55 selrand result=mesh faces=118 verts=180 clusters=1 vfnv=fe3d105c ffnv=30456a84 cl=118 mt=0
+case 56 selrand result=mesh faces=118 verts=180 clusters=1 vfnv=35595617 ffnv=a10a7cdb cl=118 mt=0
+case 57 transformex result=mesh faces=118 verts=180 clusters=1 vfnv=9ac8638c ffnv=a10a7cdb cl=118 mt=0
+case 58 transformex result=mesh faces=118 verts=180 clusters=1 vfnv=ba32eeff ffnv=a10a7cdb cl=118 mt=0
+case 59 cube result=mesh faces=178 verts=256 clusters=1 vfnv=4e5cde21 ffnv=65a8d035 cl=178 mt=0
+case 60 save result=mesh faces=178 verts=256 clusters=1 vfnv=4e5cde21 ffnv=65a8d035 cl=178 mt=0
+case 61 selrand result=mesh faces=178 verts=256 clusters=1 vfnv=8f7531aa ffnv=0287af0b cl=178 mt=0
+case 62 cube result=mesh faces=212 verts=294 clusters=1 vfnv=66fce007 ffnv=53dc23fd cl=212 mt=0
+case 63 transform result=mesh faces=212 verts=294 clusters=1 vfnv=086507af ffnv=53dc23fd cl=212 mt=0
+case 64 multiply result=mesh faces=212 verts=294 clusters=1 vfnv=794708cb ffnv=53dc23fd cl=212 mt=0
+case 65 cube result=mesh faces=310 verts=404 clusters=1 vfnv=64238349 ffnv=00c1e0b9 cl=310 mt=0
+case 66 transform result=mesh faces=310 verts=404 clusters=1 vfnv=64238349 ffnv=00c1e0b9 cl=310 mt=0
+case 67 save result=mesh faces=310 verts=404 clusters=1 vfnv=64238349 ffnv=00c1e0b9 cl=310 mt=0
+case 68 invert result=mesh faces=310 verts=404 clusters=1 vfnv=64238349 ffnv=00c1e0b9 cl=310 mt=0
+case 69 transform result=mesh faces=310 verts=404 clusters=1 vfnv=0eb96261 ffnv=00c1e0b9 cl=310 mt=0
+case 70 multiply result=mesh faces=310 verts=404 clusters=1 vfnv=0eb96261 ffnv=00c1e0b9 cl=310 mt=0
+case 71 add result=mesh faces=310 verts=404 clusters=1 vfnv=64238349 ffnv=00c1e0b9 cl=310 mt=0
+case 72 grid result=mesh faces=4 verts=9 clusters=1 vfnv=891cb368 ffnv=ac5f5649 cl=4 mt=0
+case 73 multiply result=mesh faces=12 verts=27 clusters=1 vfnv=fdb79a8f ffnv=3f120cf1 cl=12 mt=0
+case 74 transform result=mesh faces=12 verts=27 clusters=1 vfnv=fdb79a8f ffnv=3f120cf1 cl=12 mt=0
+case 75 setmat result=mesh faces=12 verts=27 clusters=2 vfnv=fdb79a8f ffnv=3f120cf1 cl=12,0 mt=0,3
+case 76 cube result=mesh faces=100 verts=158 clusters=1 vfnv=fd0a3815 ffnv=bf875d6d cl=100 mt=0
+case 77 transform result=mesh faces=100 verts=158 clusters=1 vfnv=d770e4c8 ffnv=bf875d6d cl=100 mt=0
+case 78 cube result=mesh faces=376 verts=478 clusters=1 vfnv=b32ca8c6 ffnv=66ea954d cl=376 mt=0
+case 79 invert result=mesh faces=376 verts=478 clusters=1 vfnv=0c16f5c6 ffnv=626a5eb1 cl=376 mt=0
+case 80 invert result=mesh faces=376 verts=478 clusters=1 vfnv=0c16f5c6 ffnv=626a5eb1 cl=376 mt=0
+case 81 multiply result=mesh faces=1128 verts=1434 clusters=1 vfnv=f9412bb3 ffnv=ac5703e1 cl=1128 mt=0
+case 82 multiply result=mesh faces=1128 verts=1434 clusters=1 vfnv=f9412bb3 ffnv=ac5703e1 cl=1128 mt=0
+case 83 transform result=mesh faces=1128 verts=1434 clusters=1 vfnv=11c968ee ffnv=b449050d cl=1128 mt=0
+case 84 cube result=mesh faces=382 verts=484 clusters=1 vfnv=05afdda1 ffnv=58b3d01e cl=382 mt=0
+case 85 selrand result=mesh faces=382 verts=484 clusters=1 vfnv=df775a52 ffnv=b4242699 cl=382 mt=0
+case 86 transformex result=mesh faces=382 verts=484 clusters=1 vfnv=f42253ee ffnv=b4242699 cl=382 mt=0
+case 87 transform result=mesh faces=382 verts=484 clusters=1 vfnv=b6817871 ffnv=b4242699 cl=382 mt=0
+case 88 grid result=mesh faces=39 verts=56 clusters=1 vfnv=d9e13949 ffnv=d389ee71 cl=39 mt=0
+case 89 setmat result=mesh faces=39 verts=56 clusters=2 vfnv=d9e13949 ffnv=d389ee71 cl=39,0 mt=0,3
+case 90 invert result=mesh faces=39 verts=56 clusters=2 vfnv=d9e13949 ffnv=d389ee71 cl=39,0 mt=0,3
+case 91 selrand result=mesh faces=39 verts=56 clusters=2 vfnv=4a98ba42 ffnv=59f7ea90 cl=39,0 mt=0,3
+case 92 transformex result=mesh faces=39 verts=56 clusters=2 vfnv=5ca184b6 ffnv=59f7ea90 cl=39,0 mt=0,3
+case 93 cube result=mesh faces=214 verts=292 clusters=1 vfnv=fdade3ba ffnv=85cb3256 cl=214 mt=0
+case 94 selrand result=mesh faces=214 verts=292 clusters=1 vfnv=340dcdba ffnv=b0ed6e28 cl=214 mt=0
+case 95 transform result=mesh faces=214 verts=292 clusters=1 vfnv=fc070821 ffnv=b0ed6e28 cl=214 mt=0
+case 96 grid result=mesh faces=56 verts=72 clusters=1 vfnv=ada58cca ffnv=d1714045 cl=56 mt=0
+case 97 transform result=mesh faces=56 verts=72 clusters=1 vfnv=ada58cca ffnv=d1714045 cl=56 mt=0
+case 98 transformex result=mesh faces=56 verts=72 clusters=1 vfnv=ada58cca ffnv=d1714045 cl=56 mt=0
+case 99 multiply result=mesh faces=168 verts=216 clusters=1 vfnv=7c78d891 ffnv=393ce1c5 cl=168 mt=0
+case 100 selrand result=mesh faces=168 verts=216 clusters=1 vfnv=340d5372 ffnv=f5d37e45 cl=168 mt=0
+case 101 cube result=mesh faces=472 verts=586 clusters=1 vfnv=99602856 ffnv=f2eacb6d cl=472 mt=0
+case 102 transform result=mesh faces=472 verts=586 clusters=1 vfnv=7d6550ae ffnv=f2eacb6d cl=472 mt=0
+case 103 transformex result=mesh faces=472 verts=586 clusters=1 vfnv=ae77018a ffnv=f2eacb6d cl=472 mt=0
+case 104 setmat result=mesh faces=472 verts=586 clusters=2 vfnv=ae77018a ffnv=f2eacb6d cl=472,0 mt=0,1
+case 105 save result=mesh faces=472 verts=586 clusters=2 vfnv=ae77018a ffnv=f2eacb6d cl=472,0 mt=0,1
+case 106 grid result=mesh faces=160 verts=187 clusters=1 vfnv=63659074 ffnv=638f16e5 cl=160 mt=0
+case 107 multiply result=mesh faces=160 verts=187 clusters=1 vfnv=63659074 ffnv=638f16e5 cl=160 mt=0
+case 108 invert result=mesh faces=160 verts=187 clusters=1 vfnv=63659074 ffnv=638f16e5 cl=160 mt=0
+case 109 transformex result=mesh faces=160 verts=187 clusters=1 vfnv=63659074 ffnv=638f16e5 cl=160 mt=0
+case 110 grid result=mesh faces=16 verts=25 clusters=1 vfnv=76565e58 ffnv=318203ad cl=16 mt=0
+case 111 transform result=mesh faces=16 verts=25 clusters=1 vfnv=2e18b3e8 ffnv=318203ad cl=16 mt=0
+case 112 transform result=mesh faces=16 verts=25 clusters=1 vfnv=9a03f20b ffnv=318203ad cl=16 mt=0
+case 113 multiply result=mesh faces=32 verts=50 clusters=1 vfnv=07895974 ffnv=e8067215 cl=32 mt=0
+case 114 cube result=mesh faces=144 verts=210 clusters=1 vfnv=556eaf15 ffnv=88b61925 cl=144 mt=0
+case 115 transformex result=mesh faces=144 verts=210 clusters=1 vfnv=556eaf15 ffnv=88b61925 cl=144 mt=0
+case 116 transformex result=mesh faces=144 verts=210 clusters=1 vfnv=556eaf15 ffnv=88b61925 cl=144 mt=0
+case 117 setmat result=mesh faces=144 verts=210 clusters=1 vfnv=556eaf15 ffnv=88b61925 cl=144 mt=3
+case 118 setmat result=mesh faces=144 verts=210 clusters=2 vfnv=556eaf15 ffnv=88b61925 cl=144,0 mt=3,2
+case 119 invert result=mesh faces=144 verts=210 clusters=2 vfnv=01d37c15 ffnv=7aa02ea5 cl=144,0 mt=3,2
+case 120 cube result=mesh faces=190 verts=268 clusters=1 vfnv=49d7a961 ffnv=e78e16f9 cl=190 mt=0
+case 121 setmat result=mesh faces=190 verts=268 clusters=1 vfnv=49d7a961 ffnv=e78e16f9 cl=190 mt=0
+case 122 multiply result=mesh faces=190 verts=268 clusters=1 vfnv=009bc665 ffnv=e78e16f9 cl=190 mt=0
+case 123 transformex result=mesh faces=190 verts=268 clusters=1 vfnv=aa9b6e95 ffnv=e78e16f9 cl=190 mt=0
+case 124 grid result=mesh faces=50 verts=66 clusters=1 vfnv=6afde1c9 ffnv=7664b11d cl=50 mt=0
+case 125 save result=mesh faces=50 verts=66 clusters=1 vfnv=6afde1c9 ffnv=7664b11d cl=50 mt=0
+case 126 add result=mesh faces=150 verts=198 clusters=1 vfnv=c0d418f9 ffnv=123d452d cl=150 mt=0
+case 127 selrand result=mesh faces=150 verts=198 clusters=1 vfnv=bbb847fb ffnv=d99a2a2c cl=150 mt=0
+case 128 invert result=mesh faces=150 verts=198 clusters=1 vfnv=bbb847fb ffnv=d99a2a2c cl=150 mt=0
+case 129 add result=mesh faces=100 verts=132 clusters=1 vfnv=61b31c55 ffnv=f24f08a5 cl=100 mt=0
+case 130 grid result=mesh faces=8 verts=20 clusters=1 vfnv=e17edd05 ffnv=bf306205 cl=8 mt=0
+case 131 transform result=mesh faces=8 verts=20 clusters=1 vfnv=b89ee585 ffnv=6f7ac685 cl=8 mt=0
+case 132 save result=mesh faces=8 verts=20 clusters=1 vfnv=b89ee585 ffnv=6f7ac685 cl=8 mt=0
+case 133 selrand result=mesh faces=8 verts=20 clusters=1 vfnv=61504bbb ffnv=6d10d985 cl=8 mt=0
+case 134 setmat result=mesh faces=8 verts=20 clusters=2 vfnv=61504bbb ffnv=154a6e24 cl=7,1 mt=0,2
+case 135 add result=mesh faces=24 verts=60 clusters=1 vfnv=e077f605 ffnv=3c904aa5 cl=24 mt=0
+case 136 transform result=mesh faces=24 verts=60 clusters=1 vfnv=e077f605 ffnv=4d8a84e5 cl=24 mt=0
+case 137 transform result=mesh faces=24 verts=60 clusters=1 vfnv=7ba868a5 ffnv=4d8a84e5 cl=24 mt=0
+case 138 grid result=mesh faces=105 verts=128 clusters=1 vfnv=c6ae3341 ffnv=a1824751 cl=105 mt=0
+case 139 selrand result=mesh faces=105 verts=128 clusters=1 vfnv=14c68db0 ffnv=d24bc54e cl=105 mt=0
+case 140 transformex result=mesh faces=105 verts=128 clusters=1 vfnv=1a2fb889 ffnv=d24bc54e cl=105 mt=0
+case 141 multiply result=mesh faces=210 verts=256 clusters=1 vfnv=5310b621 ffnv=80d33c45 cl=210 mt=0
+case 142 invert result=mesh faces=210 verts=256 clusters=1 vfnv=85649621 ffnv=063f7f05 cl=210 mt=0
+case 143 cube result=mesh faces=286 verts=376 clusters=1 vfnv=874e98c1 ffnv=2bb4be65 cl=286 mt=0
+case 144 save result=mesh faces=286 verts=376 clusters=1 vfnv=874e98c1 ffnv=2bb4be65 cl=286 mt=0
+case 145 add result=mesh faces=572 verts=752 clusters=1 vfnv=891ef7fd ffnv=59ca7e69 cl=572 mt=0
+case 146 add result=mesh faces=286 verts=376 clusters=1 vfnv=874e98c1 ffnv=2bb4be65 cl=286 mt=0
+case 147 multiply result=mesh faces=572 verts=752 clusters=1 vfnv=d621cae9 ffnv=59ca7e69 cl=572 mt=0
+case 148 setmat result=mesh faces=572 verts=752 clusters=2 vfnv=d621cae9 ffnv=59ca7e69 cl=572,0 mt=0,3
+case 149 transformex result=mesh faces=572 verts=752 clusters=2 vfnv=d416a2e9 ffnv=59ca7e69 cl=572,0 mt=0,3
+case 150 load result=mesh faces=286 verts=376 clusters=1 vfnv=874e98c1 ffnv=2bb4be65 cl=286 mt=0
+case 151 add result=mesh faces=286 verts=376 clusters=1 vfnv=874e98c1 ffnv=2bb4be65 cl=286 mt=0
+case 152 cube result=mesh faces=226 verts=312 clusters=1 vfnv=01eca281 ffnv=ad61c4ad cl=226 mt=0
+case 153 selrand result=mesh faces=226 verts=312 clusters=1 vfnv=b46b08f6 ffnv=bc1deba5 cl=226 mt=0
+case 154 invert result=mesh faces=226 verts=312 clusters=1 vfnv=d2b99af6 ffnv=1f5556bd cl=226 mt=0
+case 155 cube result=mesh faces=216 verts=298 clusters=1 vfnv=6e31f92b ffnv=f78a2b96 cl=216 mt=0
+case 156 save result=mesh faces=216 verts=298 clusters=1 vfnv=6e31f92b ffnv=f78a2b96 cl=216 mt=0
+case 157 add result=mesh faces=216 verts=298 clusters=1 vfnv=6e31f92b ffnv=f78a2b96 cl=216 mt=0
+case 158 selrand result=mesh faces=216 verts=298 clusters=1 vfnv=c3bb5f40 ffnv=e92c08b9 cl=216 mt=0
+case 159 transformex result=mesh faces=216 verts=298 clusters=1 vfnv=5147ab31 ffnv=e92c08b9 cl=216 mt=0
+case 160 transform result=mesh faces=216 verts=298 clusters=1 vfnv=837150fa ffnv=e92c08b9 cl=216 mt=0
+case 161 cube result=mesh faces=210 verts=288 clusters=1 vfnv=d7f29ba1 ffnv=3c5dcf45 cl=210 mt=0
+case 162 invert result=mesh faces=210 verts=288 clusters=1 vfnv=a7b64aa1 ffnv=5e1a0359 cl=210 mt=0
+case 163 invert result=mesh faces=210 verts=288 clusters=1 vfnv=a7b64aa1 ffnv=5e1a0359 cl=210 mt=0
+case 164 grid result=mesh faces=77 verts=96 clusters=1 vfnv=db85b91d ffnv=e80ca1d1 cl=77 mt=0
+case 165 invert result=mesh faces=77 verts=96 clusters=1 vfnv=aff7f51d ffnv=66ec3b51 cl=77 mt=0
+case 166 transform result=mesh faces=77 verts=96 clusters=1 vfnv=32075f1d ffnv=66ec3b51 cl=77 mt=0
+case 167 transform result=mesh faces=77 verts=96 clusters=1 vfnv=badb6d21 ffnv=66ec3b51 cl=77 mt=0
+case 168 save result=mesh faces=77 verts=96 clusters=1 vfnv=badb6d21 ffnv=66ec3b51 cl=77 mt=0
+case 169 multiply result=mesh faces=308 verts=384 clusters=1 vfnv=5e5ae122 ffnv=7df9b305 cl=308 mt=0
+case 170 selrand result=mesh faces=308 verts=384 clusters=1 vfnv=8dabf1c9 ffnv=8947a464 cl=308 mt=0
+case 171 add result=mesh faces=77 verts=96 clusters=1 vfnv=badb6d21 ffnv=66ec3b51 cl=77 mt=0
+case 172 transform result=mesh faces=77 verts=96 clusters=1 vfnv=1c7cceb8 ffnv=66ec3b51 cl=77 mt=0
+case 173 grid result=mesh faces=84 verts=112 clusters=1 vfnv=51b1858d ffnv=d363ebe5 cl=84 mt=0
+case 174 setmat result=mesh faces=84 verts=112 clusters=1 vfnv=51b1858d ffnv=d363ebe5 cl=84 mt=1
+case 175 selrand result=mesh faces=84 verts=112 clusters=1 vfnv=7010947b ffnv=1f74afe4 cl=84 mt=1
+case 176 cube result=mesh faces=598 verts=724 clusters=1 vfnv=d7c8edb9 ffnv=47057e5e cl=598 mt=0
+case 177 transform result=mesh faces=598 verts=724 clusters=1 vfnv=d7c8edb9 ffnv=47057e5e cl=598 mt=0
+case 178 selrand result=mesh faces=598 verts=724 clusters=1 vfnv=7cd748ff ffnv=07fa2dac cl=598 mt=0
+case 179 selrand result=mesh faces=598 verts=724 clusters=1 vfnv=95dfe4d5 ffnv=2ac9f2c8 cl=598 mt=0
+case 180 grid result=mesh faces=32 verts=45 clusters=1 vfnv=1f3e6737 ffnv=a29250c5 cl=32 mt=0
+case 181 selrand result=mesh faces=32 verts=45 clusters=1 vfnv=8f3c2d7e ffnv=46d7dce5 cl=32 mt=0
+case 182 transform result=mesh faces=32 verts=45 clusters=1 vfnv=b744a1e5 ffnv=46d7dce5 cl=32 mt=0
+case 183 selrand result=mesh faces=32 verts=45 clusters=1 vfnv=5efde6f9 ffnv=aa367b45 cl=32 mt=0
+case 184 invert result=mesh faces=32 verts=45 clusters=1 vfnv=79d6d679 ffnv=f45d29a5 cl=32 mt=0
+case 185 grid result=mesh faces=200 verts=242 clusters=1 vfnv=28d089ad ffnv=a2516c55 cl=200 mt=0
+case 186 selrand result=mesh faces=200 verts=242 clusters=1 vfnv=3925e804 ffnv=9b84030b cl=200 mt=0
+case 187 multiply result=mesh faces=200 verts=242 clusters=1 vfnv=3925e804 ffnv=9b84030b cl=200 mt=0
+case 188 transform result=mesh faces=200 verts=242 clusters=1 vfnv=b007a66c ffnv=9b84030b cl=200 mt=0
+case 189 save result=mesh faces=200 verts=242 clusters=1 vfnv=b007a66c ffnv=9b84030b cl=200 mt=0
+case 190 transformex result=mesh faces=200 verts=242 clusters=1 vfnv=ba5f7923 ffnv=9b84030b cl=200 mt=0
+case 191 selrand result=mesh faces=200 verts=242 clusters=1 vfnv=58b62c2d ffnv=0cf9bf75 cl=200 mt=0
+case 192 grid result=mesh faces=169 verts=196 clusters=1 vfnv=88157149 ffnv=d0eaa989 cl=169 mt=0
+case 193 transform result=mesh faces=169 verts=196 clusters=1 vfnv=88157149 ffnv=d0eaa989 cl=169 mt=0
+case 194 transform result=mesh faces=169 verts=196 clusters=1 vfnv=08f0cdb4 ffnv=e42c6e49 cl=169 mt=0
+case 195 grid result=mesh faces=33 verts=48 clusters=1 vfnv=1d7521b9 ffnv=005d26f1 cl=33 mt=0
+case 196 transform result=mesh faces=33 verts=48 clusters=1 vfnv=60650fb9 ffnv=804ab7f1 cl=33 mt=0
+case 197 transform result=mesh faces=33 verts=48 clusters=1 vfnv=41d769f1 ffnv=005d26f1 cl=33 mt=0
+case 198 cube result=mesh faces=118 verts=184 clusters=1 vfnv=3f0069fd ffnv=03e49c15 cl=118 mt=0
+case 199 transformex result=mesh faces=118 verts=184 clusters=1 vfnv=f0d0019b ffnv=03e49c15 cl=118 mt=0
+case 200 transform result=mesh faces=118 verts=184 clusters=1 vfnv=f0d0019b ffnv=03e49c15 cl=118 mt=0
+case 201 selrand result=mesh faces=118 verts=184 clusters=1 vfnv=3710c83e ffnv=9444ff34 cl=118 mt=0
+case 202 grid result=mesh faces=36 verts=49 clusters=1 vfnv=d517678b ffnv=da7d6479 cl=36 mt=0
+case 203 selrand result=mesh faces=36 verts=49 clusters=1 vfnv=d33b526b ffnv=9a02a658 cl=36 mt=0
+case 204 invert result=mesh faces=36 verts=49 clusters=1 vfnv=2148a6eb ffnv=a17a3cd8 cl=36 mt=0
+case 205 cube result=mesh faces=122 verts=192 clusters=1 vfnv=a69dbbed ffnv=9e2e9f45 cl=122 mt=0
+case 206 transform result=mesh faces=122 verts=192 clusters=1 vfnv=ad37bbed ffnv=6905e145 cl=122 mt=0
+case 207 selrand result=mesh faces=122 verts=192 clusters=1 vfnv=a231cdf3 ffnv=343f957b cl=122 mt=0
+case 208 transformex result=mesh faces=122 verts=192 clusters=1 vfnv=8ce8c628 ffnv=343f957b cl=122 mt=0
+case 209 transform result=mesh faces=122 verts=192 clusters=1 vfnv=8ce8c628 ffnv=343f957b cl=122 mt=0
+case 210 transform result=mesh faces=122 verts=192 clusters=1 vfnv=47f96d90 ffnv=3b694b9b cl=122 mt=0
+case 211 cube result=mesh faces=320 verts=414 clusters=1 vfnv=9d0e6b39 ffnv=d62ad5a5 cl=320 mt=0
+case 212 selrand result=mesh faces=320 verts=414 clusters=1 vfnv=098d1636 ffnv=df2aafcc cl=320 mt=0
+case 213 grid result=mesh faces=99 verts=120 clusters=1 vfnv=a71048e1 ffnv=bc85c501 cl=99 mt=0
+case 214 transform result=mesh faces=99 verts=120 clusters=1 vfnv=97fc52a4 ffnv=bc85c501 cl=99 mt=0
+case 215 selrand result=mesh faces=99 verts=120 clusters=1 vfnv=3ab9a61d ffnv=8a6da6a0 cl=99 mt=0
+case 216 grid result=mesh faces=84 verts=120 clusters=1 vfnv=fc2af449 ffnv=01e663e5 cl=84 mt=0
+case 217 selrand result=mesh faces=84 verts=120 clusters=1 vfnv=a97fa342 ffnv=7fe4feba cl=84 mt=0
+case 218 transform result=mesh faces=84 verts=120 clusters=1 vfnv=a97fa342 ffnv=7fe4feba cl=84 mt=0
+case 219 transform result=mesh faces=84 verts=120 clusters=1 vfnv=bcbd20a8 ffnv=7fe4feba cl=84 mt=0
+case 220 cube result=mesh faces=540 verts=662 clusters=1 vfnv=60e58561 ffnv=d5011bad cl=540 mt=0
+case 221 selrand result=mesh faces=540 verts=662 clusters=1 vfnv=2bcb7a73 ffnv=da242bd3 cl=540 mt=0
+case 222 setmat result=mesh faces=540 verts=662 clusters=1 vfnv=2bcb7a73 ffnv=da242bd3 cl=540 mt=2
+case 223 save result=mesh faces=540 verts=662 clusters=1 vfnv=2bcb7a73 ffnv=da242bd3 cl=540 mt=2
+case 224 transformex result=mesh faces=540 verts=662 clusters=1 vfnv=1dbf7dfc ffnv=da242bd3 cl=540 mt=2
+case 225 save result=mesh faces=540 verts=662 clusters=1 vfnv=1dbf7dfc ffnv=da242bd3 cl=540 mt=2
+case 226 add result=mesh faces=1080 verts=1324 clusters=1 vfnv=46ac8ff2 ffnv=97d0a171 cl=1080 mt=2
+case 227 transform result=mesh faces=1080 verts=1324 clusters=1 vfnv=57a4567a ffnv=97d0a171 cl=1080 mt=2
+case 228 grid result=mesh faces=154 verts=180 clusters=1 vfnv=cccd5c11 ffnv=b5a16cf5 cl=154 mt=0
+case 229 selrand result=mesh faces=154 verts=180 clusters=1 vfnv=7d3fa1f2 ffnv=fc168db4 cl=154 mt=0
+case 230 grid result=mesh faces=120 verts=144 clusters=1 vfnv=2fca617c ffnv=b1390dc5 cl=120 mt=0
+case 231 invert result=mesh faces=120 verts=144 clusters=1 vfnv=2fca617c ffnv=b1390dc5 cl=120 mt=0
+case 232 grid result=mesh faces=36 verts=50 clusters=1 vfnv=81709a85 ffnv=b0d9c95d cl=36 mt=0
+case 233 selrand result=mesh faces=36 verts=50 clusters=1 vfnv=754686f9 ffnv=d5c2935c cl=36 mt=0
+case 234 setmat result=mesh faces=36 verts=50 clusters=2 vfnv=754686f9 ffnv=80280b3c cl=24,12 mt=0,1
+case 235 setmat result=mesh faces=36 verts=50 clusters=2 vfnv=754686f9 ffnv=cb54b33c cl=0,36 mt=0,1
+case 236 selrand result=mesh faces=36 verts=50 clusters=2 vfnv=c03e0a5c ffnv=fe7673dd cl=0,36 mt=0,1
+case 237 setmat result=mesh faces=36 verts=50 clusters=3 vfnv=c03e0a5c ffnv=b99665fd cl=0,14,22 mt=0,1,2
+case 238 save result=mesh faces=36 verts=50 clusters=3 vfnv=c03e0a5c ffnv=b99665fd cl=0,14,22 mt=0,1,2
+case 239 cube result=mesh faces=70 verts=124 clusters=1 vfnv=90d37459 ffnv=2a996965 cl=70 mt=0
+case 240 setmat result=mesh faces=70 verts=124 clusters=2 vfnv=90d37459 ffnv=2a996965 cl=70,0 mt=0,3
+case 241 save result=mesh faces=70 verts=124 clusters=2 vfnv=90d37459 ffnv=2a996965 cl=70,0 mt=0,3
+case 242 cube result=mesh faces=216 verts=302 clusters=1 vfnv=64ea1c93 ffnv=9853a9d1 cl=216 mt=0
+case 243 selrand result=mesh faces=216 verts=302 clusters=1 vfnv=0bcc5dbf ffnv=5c7ac517 cl=216 mt=0
+case 244 multiply result=mesh faces=216 verts=302 clusters=1 vfnv=0bcc5dbf ffnv=5c7ac517 cl=216 mt=0
+case 245 multiply result=mesh faces=864 verts=1208 clusters=1 vfnv=937ffe2b ffnv=6f9a58ed cl=864 mt=0
+case 246 invert result=mesh faces=864 verts=1208 clusters=1 vfnv=e3cbf32b ffnv=c973a17d cl=864 mt=0
+case 247 grid result=mesh faces=240 verts=272 clusters=1 vfnv=f4428415 ffnv=0bcc204e cl=240 mt=0
+case 248 multiply result=mesh faces=960 verts=1088 clusters=1 vfnv=2e91c2fd ffnv=0df2cf3a cl=960 mt=0
+case 249 setmat result=mesh faces=960 verts=1088 clusters=1 vfnv=2e91c2fd ffnv=0df2cf3a cl=960 mt=1
+case 250 transformex result=mesh faces=960 verts=1088 clusters=1 vfnv=29669629 ffnv=0df2cf3a cl=960 mt=1
+case 251 transform result=mesh faces=960 verts=1088 clusters=1 vfnv=2824be9b ffnv=803db44e cl=960 mt=1
+case 252 selrand result=mesh faces=960 verts=1088 clusters=1 vfnv=db9f8da4 ffnv=52af5e85 cl=960 mt=1
+case 253 grid result=mesh faces=72 verts=104 clusters=1 vfnv=c9b91215 ffnv=17e99da5 cl=72 mt=0
+case 254 setmat result=mesh faces=72 verts=104 clusters=2 vfnv=c9b91215 ffnv=eb365385 cl=0,72 mt=0,3
+case 255 transformex result=mesh faces=72 verts=104 clusters=2 vfnv=c1ef8f95 ffnv=eb365385 cl=0,72 mt=0,3
+case 256 setmat result=mesh faces=72 verts=104 clusters=1 vfnv=c1ef8f95 ffnv=17e99da5 cl=72 mt=1
+case 257 cube result=mesh faces=88 verts=150 clusters=1 vfnv=7b66c280 ffnv=ee6a33f5 cl=88 mt=0
+case 258 invert result=mesh faces=88 verts=150 clusters=1 vfnv=7b66c280 ffnv=ee6a33f5 cl=88 mt=0
+case 259 cube result=mesh faces=238 verts=328 clusters=1 vfnv=d20b2bfd ffnv=3256b7e5 cl=238 mt=0
+case 260 transform result=mesh faces=238 verts=328 clusters=1 vfnv=d20b2bfd ffnv=3256b7e5 cl=238 mt=0
+case 261 invert result=mesh faces=238 verts=328 clusters=1 vfnv=ae0688fd ffnv=19591441 cl=238 mt=0
+case 262 save result=mesh faces=238 verts=328 clusters=1 vfnv=ae0688fd ffnv=19591441 cl=238 mt=0
+case 263 transformex result=mesh faces=238 verts=328 clusters=1 vfnv=ae0688fd ffnv=19591441 cl=238 mt=0
+case 264 transformex result=mesh faces=238 verts=328 clusters=1 vfnv=ae0688fd ffnv=19591441 cl=238 mt=0
+case 265 transformex result=mesh faces=238 verts=328 clusters=1 vfnv=766e261e ffnv=19591441 cl=238 mt=0
+case 266 add result=mesh faces=238 verts=328 clusters=1 vfnv=ae0688fd ffnv=19591441 cl=238 mt=0
+case 267 cube result=mesh faces=162 verts=232 clusters=1 vfnv=089899a8 ffnv=518df9e5 cl=162 mt=0
+case 268 multiply result=mesh faces=648 verts=928 clusters=1 vfnv=ff518702 ffnv=4a12a529 cl=648 mt=0
+case 269 invert result=mesh faces=648 verts=928 clusters=1 vfnv=ff518702 ffnv=4a12a529 cl=648 mt=0
+case 270 invert result=mesh faces=648 verts=928 clusters=1 vfnv=ff518702 ffnv=4a12a529 cl=648 mt=0
+case 271 grid result=mesh faces=27 verts=40 clusters=1 vfnv=68874359 ffnv=14317b31 cl=27 mt=0
+case 272 transformex result=mesh faces=27 verts=40 clusters=1 vfnv=50bbcdb9 ffnv=14317b31 cl=27 mt=0
+case 273 selrand result=mesh faces=27 verts=40 clusters=1 vfnv=7661fc22 ffnv=137f4a0f cl=27 mt=0
+case 274 grid result=mesh faces=36 verts=52 clusters=1 vfnv=c23a0157 ffnv=483b71e5 cl=36 mt=0
+case 275 multiply result=mesh faces=36 verts=52 clusters=1 vfnv=0c641d87 ffnv=483b71e5 cl=36 mt=0
+case 276 multiply result=mesh faces=36 verts=52 clusters=1 vfnv=0c641d87 ffnv=483b71e5 cl=36 mt=0
+case 277 selrand result=mesh faces=36 verts=52 clusters=1 vfnv=79dc3b75 ffnv=00e38f05 cl=36 mt=0
+case 278 cube result=mesh faces=192 verts=274 clusters=1 vfnv=e70710b1 ffnv=c6092ea5 cl=192 mt=0
+case 279 selrand result=mesh faces=192 verts=274 clusters=1 vfnv=c4160eb8 ffnv=196a710e cl=192 mt=0
+case 280 transformex result=mesh faces=192 verts=274 clusters=1 vfnv=60b59c80 ffnv=196a710e cl=192 mt=0
+case 281 cube result=mesh faces=330 verts=432 clusters=1 vfnv=3ab45d3d ffnv=7768872d cl=330 mt=0
+case 282 selrand result=mesh faces=330 verts=432 clusters=1 vfnv=f4241b2a ffnv=f5ec576e cl=330 mt=0
+case 283 grid result=mesh faces=80 verts=99 clusters=1 vfnv=b7139736 ffnv=38a8f6b5 cl=80 mt=0
+case 284 transformex result=mesh faces=80 verts=99 clusters=1 vfnv=0fdd1f9f ffnv=38a8f6b5 cl=80 mt=0
+case 285 transformex result=mesh faces=80 verts=99 clusters=1 vfnv=0fdd1f9f ffnv=38a8f6b5 cl=80 mt=0
+case 286 invert result=mesh faces=80 verts=99 clusters=1 vfnv=efc7911f ffnv=5cd5d215 cl=80 mt=0
+case 287 invert result=mesh faces=80 verts=99 clusters=1 vfnv=efc7911f ffnv=5cd5d215 cl=80 mt=0
+case 288 transform result=mesh faces=80 verts=99 clusters=1 vfnv=5e9c7a01 ffnv=5cd5d215 cl=80 mt=0
+case 289 cube result=mesh faces=88 verts=146 clusters=1 vfnv=6791de8c ffnv=ce12e635 cl=88 mt=0
+case 290 multiply result=mesh faces=176 verts=292 clusters=1 vfnv=b6c780d3 ffnv=d2686e3d cl=176 mt=0
+case 291 transformex result=mesh faces=176 verts=292 clusters=1 vfnv=cf47160b ffnv=d2686e3d cl=176 mt=0
+case 292 cube result=mesh faces=416 verts=526 clusters=1 vfnv=abf32d1f ffnv=adf62d36 cl=416 mt=0
+case 293 transformex result=mesh faces=416 verts=526 clusters=1 vfnv=abf32d1f ffnv=adf62d36 cl=416 mt=0
+case 294 invert result=mesh faces=416 verts=526 clusters=1 vfnv=511e801f ffnv=e6124366 cl=416 mt=0
+case 295 transform result=mesh faces=416 verts=526 clusters=1 vfnv=52bf841f ffnv=e6124366 cl=416 mt=0
+case 296 grid result=mesh faces=6 verts=14 clusters=1 vfnv=01891adc ffnv=ff1cc149 cl=6 mt=0
+case 297 transform result=mesh faces=6 verts=14 clusters=1 vfnv=b52a7770 ffnv=ff1cc149 cl=6 mt=0
+case 298 save result=mesh faces=6 verts=14 clusters=1 vfnv=b52a7770 ffnv=ff1cc149 cl=6 mt=0
+case 299 transform result=mesh faces=6 verts=14 clusters=1 vfnv=b52a7770 ffnv=ff1cc149 cl=6 mt=0
+case 300 transform result=mesh faces=6 verts=14 clusters=1 vfnv=b52a7770 ffnv=ff1cc149 cl=6 mt=0
+case 301 grid result=mesh faces=4 verts=10 clusters=1 vfnv=a1e8bcf8 ffnv=6c59490d cl=4 mt=0
+case 302 save result=mesh faces=4 verts=10 clusters=1 vfnv=a1e8bcf8 ffnv=6c59490d cl=4 mt=0
+case 303 add result=mesh faces=4 verts=10 clusters=1 vfnv=a1e8bcf8 ffnv=6c59490d cl=4 mt=0
+case 304 transform result=mesh faces=4 verts=10 clusters=1 vfnv=d70daa90 ffnv=6c59490d cl=4 mt=0
+case 305 grid result=mesh faces=14 verts=32 clusters=1 vfnv=785faf1d ffnv=f5c3bfc5 cl=14 mt=0
+case 306 save result=mesh faces=14 verts=32 clusters=1 vfnv=785faf1d ffnv=f5c3bfc5 cl=14 mt=0
+case 307 transform result=mesh faces=14 verts=32 clusters=1 vfnv=8865b2e5 ffnv=f5c3bfc5 cl=14 mt=0
+case 308 invert result=mesh faces=14 verts=32 clusters=1 vfnv=8b7b1de5 ffnv=44faab85 cl=14 mt=0
+case 309 cube result=mesh faces=118 verts=184 clusters=1 vfnv=d3095ad5 ffnv=d0ab2145 cl=118 mt=0
+case 310 setmat result=mesh faces=118 verts=184 clusters=2 vfnv=d3095ad5 ffnv=d0ab2145 cl=118,0 mt=0,1
+case 311 selrand result=mesh faces=118 verts=184 clusters=2 vfnv=ef69ef0d ffnv=4b069ac4 cl=118,0 mt=0,1
+case 312 transformex result=mesh faces=118 verts=184 clusters=2 vfnv=b7770221 ffnv=4b069ac4 cl=118,0 mt=0,1
+case 313 setmat result=mesh faces=118 verts=184 clusters=2 vfnv=b7770221 ffnv=4b069ac4 cl=118,0 mt=2,1
+case 314 grid result=mesh faces=66 verts=84 clusters=1 vfnv=f0c2e83d ffnv=8b749edd cl=66 mt=0
+case 315 transform result=mesh faces=66 verts=84 clusters=1 vfnv=50667a56 ffnv=33b2777d cl=66 mt=0
+case 316 save result=mesh faces=66 verts=84 clusters=1 vfnv=50667a56 ffnv=33b2777d cl=66 mt=0
+case 317 multiply result=mesh faces=132 verts=168 clusters=1 vfnv=9be729f7 ffnv=60a91bd5 cl=132 mt=0
+case 318 save result=mesh faces=132 verts=168 clusters=1 vfnv=9be729f7 ffnv=60a91bd5 cl=132 mt=0
+case 319 transformex result=mesh faces=132 verts=168 clusters=1 vfnv=9be729f7 ffnv=60a91bd5 cl=132 mt=0
+case 320 invert result=mesh faces=132 verts=168 clusters=1 vfnv=fdad24f7 ffnv=5f6c1375 cl=132 mt=0
+case 321 add result=mesh faces=198 verts=252 clusters=1 vfnv=b0e270a0 ffnv=3fb12c7d cl=198 mt=0
+case 322 transform result=mesh faces=198 verts=252 clusters=1 vfnv=62d3e832 ffnv=3fb12c7d cl=198 mt=0
+case 323 grid result=mesh faces=182 verts=210 clusters=1 vfnv=fd44d3ff ffnv=46636ebd cl=182 mt=0
+case 324 transform result=mesh faces=182 verts=210 clusters=1 vfnv=33d096a9 ffnv=46636ebd cl=182 mt=0
+case 325 transformex result=mesh faces=182 verts=210 clusters=1 vfnv=ebb2b40d ffnv=46636ebd cl=182 mt=0
+case 326 transformex result=mesh faces=182 verts=210 clusters=1 vfnv=ebb2b40d ffnv=46636ebd cl=182 mt=0
+case 327 cube result=mesh faces=446 verts=556 clusters=1 vfnv=bf688f75 ffnv=892ab2f1 cl=446 mt=0
+case 328 setmat result=mesh faces=446 verts=556 clusters=2 vfnv=bf688f75 ffnv=8ac63e39 cl=0,446 mt=0,3
+case 329 save result=mesh faces=446 verts=556 clusters=2 vfnv=bf688f75 ffnv=8ac63e39 cl=0,446 mt=0,3
+case 330 grid result=mesh faces=104 verts=140 clusters=1 vfnv=198c59a5 ffnv=4ff60d45 cl=104 mt=0
+case 331 save result=mesh faces=104 verts=140 clusters=1 vfnv=198c59a5 ffnv=4ff60d45 cl=104 mt=0
+case 332 save result=mesh faces=104 verts=140 clusters=1 vfnv=198c59a5 ffnv=4ff60d45 cl=104 mt=0
+case 333 transform result=mesh faces=104 verts=140 clusters=1 vfnv=b125d86e ffnv=3fbf5745 cl=104 mt=0
+case 334 transform result=mesh faces=104 verts=140 clusters=1 vfnv=02f83913 ffnv=3fbf5745 cl=104 mt=0
+case 335 cube result=mesh faces=42 verts=96 clusters=1 vfnv=f1228c59 ffnv=617bd905 cl=42 mt=0
+case 336 transform result=mesh faces=42 verts=96 clusters=1 vfnv=6372f159 ffnv=a72c9585 cl=42 mt=0
+case 337 transformex result=mesh faces=42 verts=96 clusters=1 vfnv=38b4dcc3 ffnv=a72c9585 cl=42 mt=0
+case 338 cube result=mesh faces=244 verts=334 clusters=1 vfnv=c34c6ce1 ffnv=e58d91c9 cl=244 mt=0
+case 339 multiply result=mesh faces=732 verts=1002 clusters=1 vfnv=dc0103fe ffnv=973e6c24 cl=732 mt=0
+case 340 transform result=mesh faces=732 verts=1002 clusters=1 vfnv=f7e85adb ffnv=973e6c24 cl=732 mt=0
+case 341 save result=mesh faces=732 verts=1002 clusters=1 vfnv=f7e85adb ffnv=973e6c24 cl=732 mt=0
+case 342 transform result=mesh faces=732 verts=1002 clusters=1 vfnv=f7e85adb ffnv=973e6c24 cl=732 mt=0
+case 343 transform result=mesh faces=732 verts=1002 clusters=1 vfnv=ea2f65e2 ffnv=973e6c24 cl=732 mt=0
+case 344 selrand result=mesh faces=732 verts=1002 clusters=1 vfnv=7b006ec8 ffnv=2094b531 cl=732 mt=0
+case 345 add result=mesh faces=732 verts=1002 clusters=1 vfnv=f7e85adb ffnv=973e6c24 cl=732 mt=0
+case 346 cube result=mesh faces=318 verts=412 clusters=1 vfnv=704db590 ffnv=7f85dfed cl=318 mt=0
+case 347 selrand result=mesh faces=318 verts=412 clusters=1 vfnv=86b6186e ffnv=2033cb03 cl=318 mt=0
+case 348 cube result=mesh faces=136 verts=206 clusters=1 vfnv=7c56c4de ffnv=00832465 cl=136 mt=0
+case 349 setmat result=mesh faces=136 verts=206 clusters=2 vfnv=7c56c4de ffnv=00832465 cl=136,0 mt=0,3
+case 350 multiply result=mesh faces=544 verts=824 clusters=1 vfnv=172faf73 ffnv=4fc73159 cl=544 mt=0
+case 351 grid result=mesh faces=108 verts=140 clusters=1 vfnv=1d42b559 ffnv=2700aad5 cl=108 mt=0
+case 352 invert result=mesh faces=108 verts=140 clusters=1 vfnv=bddb0559 ffnv=06191d55 cl=108 mt=0
+case 353 selrand result=mesh faces=108 verts=140 clusters=1 vfnv=aedb14b5 ffnv=07c4deaa cl=108 mt=0
+case 354 setmat result=mesh faces=108 verts=140 clusters=2 vfnv=aedb14b5 ffnv=1526174b cl=85,23 mt=0,3
+case 355 multiply result=mesh faces=108 verts=140 clusters=2 vfnv=aedb14b5 ffnv=1526174b cl=85,23 mt=0,3
+case 356 cube result=mesh faces=136 verts=202 clusters=1 vfnv=5be542d3 ffnv=d125bcf5 cl=136 mt=0
+case 357 multiply result=mesh faces=136 verts=202 clusters=1 vfnv=5be542d3 ffnv=d125bcf5 cl=136 mt=0
+case 358 setmat result=mesh faces=136 verts=202 clusters=1 vfnv=5be542d3 ffnv=d125bcf5 cl=136 mt=2
+case 359 setmat result=mesh faces=136 verts=202 clusters=1 vfnv=5be542d3 ffnv=d125bcf5 cl=136 mt=2
+case 360 save result=mesh faces=136 verts=202 clusters=1 vfnv=5be542d3 ffnv=d125bcf5 cl=136 mt=2
+case 361 add result=mesh faces=136 verts=202 clusters=1 vfnv=5be542d3 ffnv=d125bcf5 cl=136 mt=2
+case 362 cube result=mesh faces=336 verts=442 clusters=1 vfnv=391e577d ffnv=c1ee2b19 cl=336 mt=0
+case 363 setmat result=mesh faces=336 verts=442 clusters=2 vfnv=391e577d ffnv=a26736c9 cl=0,336 mt=0,1
+case 364 transform result=mesh faces=336 verts=442 clusters=2 vfnv=f027ba09 ffnv=a26736c9 cl=0,336 mt=0,1
+case 365 transform result=mesh faces=336 verts=442 clusters=2 vfnv=959c0189 ffnv=d9e57371 cl=0,336 mt=0,1
+case 366 setmat result=mesh faces=336 verts=442 clusters=2 vfnv=959c0189 ffnv=d9e57371 cl=0,336 mt=0,1
+case 367 cube result=mesh faces=34 verts=72 clusters=1 vfnv=691f8c36 ffnv=4738528d cl=34 mt=0
+case 368 invert result=mesh faces=34 verts=72 clusters=1 vfnv=691f8c36 ffnv=4738528d cl=34 mt=0
+case 369 grid result=mesh faces=63 verts=80 clusters=1 vfnv=0d0a0ec9 ffnv=6c194731 cl=63 mt=0
+case 370 selrand result=mesh faces=63 verts=80 clusters=1 vfnv=6958024f ffnv=d8e168d0 cl=63 mt=0
+case 371 setmat result=mesh faces=63 verts=80 clusters=2 vfnv=6958024f ffnv=d8e168d0 cl=63,0 mt=0,2
+case 372 grid result=mesh faces=384 verts=442 clusters=1 vfnv=087349a9 ffnv=fda12551 cl=384 mt=0
+case 373 selrand result=mesh faces=384 verts=442 clusters=1 vfnv=46302cae ffnv=4d68b2dc cl=384 mt=0
+case 374 save result=mesh faces=384 verts=442 clusters=1 vfnv=46302cae ffnv=4d68b2dc cl=384 mt=0
+case 375 add result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 376 cube result=mesh faces=136 verts=206 clusters=1 vfnv=61fc3217 ffnv=0273f065 cl=136 mt=0
+case 377 setmat result=mesh faces=136 verts=206 clusters=1 vfnv=61fc3217 ffnv=0273f065 cl=136 mt=2
+case 378 save result=mesh faces=136 verts=206 clusters=1 vfnv=61fc3217 ffnv=0273f065 cl=136 mt=2
+case 379 add result=mesh faces=272 verts=412 clusters=1 vfnv=6e55c529 ffnv=f4c2cbd5 cl=272 mt=2
+case 380 add result=mesh faces=136 verts=206 clusters=1 vfnv=61fc3217 ffnv=0273f065 cl=136 mt=2
+case 381 transform result=mesh faces=136 verts=206 clusters=1 vfnv=bcf398a7 ffnv=0273f065 cl=136 mt=2
+case 382 cube result=mesh faces=58 verts=104 clusters=1 vfnv=45ef197e ffnv=cb51b835 cl=58 mt=0
+case 383 invert result=mesh faces=58 verts=104 clusters=1 vfnv=ea9f8b7e ffnv=6e462d95 cl=58 mt=0
+case 384 setmat result=mesh faces=58 verts=104 clusters=2 vfnv=ea9f8b7e ffnv=6e462d95 cl=58,0 mt=0,3
+case 385 selrand result=mesh faces=58 verts=104 clusters=2 vfnv=c69207e3 ffnv=ce119d6a cl=58,0 mt=0,3
+case 386 save result=mesh faces=58 verts=104 clusters=2 vfnv=c69207e3 ffnv=ce119d6a cl=58,0 mt=0,3
+case 387 transform result=mesh faces=58 verts=104 clusters=2 vfnv=3313dd43 ffnv=ce119d6a cl=58,0 mt=0,3
+case 388 add result=mesh faces=58 verts=104 clusters=1 vfnv=c69207e3 ffnv=ce119d6a cl=58 mt=0
+case 389 cube result=mesh faces=88 verts=142 clusters=1 vfnv=2dbf40c1 ffnv=8dd7c20d cl=88 mt=0
+case 390 multiply result=mesh faces=264 verts=426 clusters=1 vfnv=c7cba4b1 ffnv=245670dd cl=264 mt=0
+case 391 transform result=mesh faces=264 verts=426 clusters=1 vfnv=c7cba4b1 ffnv=245670dd cl=264 mt=0
+case 392 setmat result=mesh faces=264 verts=426 clusters=2 vfnv=c7cba4b1 ffnv=245670dd cl=264,0 mt=0,2
+case 393 grid result=mesh faces=88 verts=108 clusters=1 vfnv=db6e253d ffnv=4c619cc5 cl=88 mt=0
+case 394 invert result=mesh faces=88 verts=108 clusters=1 vfnv=dca62f3d ffnv=8245d145 cl=88 mt=0
+case 395 invert result=mesh faces=88 verts=108 clusters=1 vfnv=dca62f3d ffnv=8245d145 cl=88 mt=0
+case 396 transformex result=mesh faces=88 verts=108 clusters=1 vfnv=d621dca2 ffnv=8245d145 cl=88 mt=0
+case 397 grid result=mesh faces=13 verts=28 clusters=1 vfnv=2c9649b5 ffnv=f0d4e149 cl=13 mt=0
+case 398 transform result=mesh faces=13 verts=28 clusters=1 vfnv=59468047 ffnv=38334709 cl=13 mt=0
+case 399 selrand result=mesh faces=13 verts=28 clusters=1 vfnv=e6b42df9 ffnv=8778e0b7 cl=13 mt=0
+case 400 setmat result=mesh faces=13 verts=28 clusters=2 vfnv=e6b42df9 ffnv=e0312316 cl=2,11 mt=0,1
+case 401 grid result=mesh faces=27 verts=40 clusters=1 vfnv=a7619331 ffnv=d12e8821 cl=27 mt=0
+case 402 transform result=mesh faces=27 verts=40 clusters=1 vfnv=75049925 ffnv=d12e8821 cl=27 mt=0
+case 403 transformex result=mesh faces=27 verts=40 clusters=1 vfnv=75049925 ffnv=d12e8821 cl=27 mt=0
+case 404 setmat result=mesh faces=27 verts=40 clusters=2 vfnv=75049925 ffnv=2ef47ee0 cl=0,27 mt=0,2
+case 405 multiply result=mesh faces=27 verts=40 clusters=1 vfnv=75049925 ffnv=d12e8821 cl=27 mt=2
+case 406 setmat result=mesh faces=27 verts=40 clusters=2 vfnv=75049925 ffnv=2ef47ee0 cl=0,27 mt=2,1
+case 407 setmat result=mesh faces=27 verts=40 clusters=2 vfnv=75049925 ffnv=2ef47ee0 cl=0,27 mt=2,1
+case 408 transform result=mesh faces=27 verts=40 clusters=2 vfnv=eca9b36d ffnv=e6315380 cl=0,27 mt=2,1
+case 409 cube result=mesh faces=126 verts=188 clusters=1 vfnv=1eab1015 ffnv=cb9f7aad cl=126 mt=0
+case 410 invert result=mesh faces=126 verts=188 clusters=1 vfnv=02ab1215 ffnv=6eafbd6d cl=126 mt=0
+case 411 grid result=mesh faces=24 verts=35 clusters=1 vfnv=c03fc65f ffnv=902bec5d cl=24 mt=0
+case 412 transform result=mesh faces=24 verts=35 clusters=1 vfnv=c03fc65f ffnv=902bec5d cl=24 mt=0
+case 413 cube result=mesh faces=94 verts=160 clusters=1 vfnv=f2205075 ffnv=98d88f25 cl=94 mt=0
+case 414 setmat result=mesh faces=94 verts=160 clusters=2 vfnv=f2205075 ffnv=98d88f25 cl=94,0 mt=0,3
+case 415 transformex result=mesh faces=94 verts=160 clusters=2 vfnv=5bf0ebd4 ffnv=98d88f25 cl=94,0 mt=0,3
+case 416 transform result=mesh faces=94 verts=160 clusters=2 vfnv=5d1fa1c4 ffnv=3e5e21a5 cl=94,0 mt=0,3
+case 417 cube result=mesh faces=144 verts=210 clusters=1 vfnv=1cb1cd5a ffnv=83864445 cl=144 mt=0
+case 418 transform result=mesh faces=144 verts=210 clusters=1 vfnv=1cb1cd5a ffnv=83864445 cl=144 mt=0
+case 419 setmat result=mesh faces=144 verts=210 clusters=1 vfnv=1cb1cd5a ffnv=83864445 cl=144 mt=2
+case 420 grid result=mesh faces=117 verts=140 clusters=1 vfnv=abc7cf39 ffnv=ffc62ed1 cl=117 mt=0
+case 421 selrand result=mesh faces=117 verts=140 clusters=1 vfnv=430d7308 ffnv=c6900e90 cl=117 mt=0
+case 422 cube result=mesh faces=370 verts=472 clusters=1 vfnv=c54daf79 ffnv=a19302f5 cl=370 mt=0
+case 423 multiply result=mesh faces=370 verts=472 clusters=1 vfnv=9f923cd9 ffnv=a19302f5 cl=370 mt=0
+case 424 transform result=mesh faces=370 verts=472 clusters=1 vfnv=6880cdad ffnv=a9109dd9 cl=370 mt=0
+case 425 transform result=mesh faces=370 verts=472 clusters=1 vfnv=6880cdad ffnv=a9109dd9 cl=370 mt=0
+case 426 save result=mesh faces=370 verts=472 clusters=1 vfnv=6880cdad ffnv=a9109dd9 cl=370 mt=0
+case 427 transformex result=mesh faces=370 verts=472 clusters=1 vfnv=856697c1 ffnv=a9109dd9 cl=370 mt=0
+case 428 add result=mesh faces=370 verts=472 clusters=1 vfnv=6880cdad ffnv=a9109dd9 cl=370 mt=0
+case 429 grid result=mesh faces=144 verts=170 clusters=1 vfnv=4ad3c054 ffnv=93333ac5 cl=144 mt=0
+case 430 selrand result=mesh faces=144 verts=170 clusters=1 vfnv=f23445cf ffnv=198f065a cl=144 mt=0
+case 431 save result=mesh faces=144 verts=170 clusters=1 vfnv=f23445cf ffnv=198f065a cl=144 mt=0
+case 432 selrand result=mesh faces=144 verts=170 clusters=1 vfnv=97557d37 ffnv=a1f9a11a cl=144 mt=0
+case 433 invert result=mesh faces=144 verts=170 clusters=1 vfnv=8263b3b7 ffnv=ad371e3a cl=144 mt=0
+case 434 multiply result=mesh faces=288 verts=340 clusters=1 vfnv=c837a989 ffnv=18727275 cl=288 mt=0
+case 435 invert result=mesh faces=288 verts=340 clusters=1 vfnv=70c0c989 ffnv=01303485 cl=288 mt=0
+case 436 add result=mesh faces=144 verts=170 clusters=1 vfnv=f23445cf ffnv=198f065a cl=144 mt=0
+case 437 transform result=mesh faces=144 verts=170 clusters=1 vfnv=8eac2260 ffnv=6ace671a cl=144 mt=0
+case 438 grid result=mesh faces=48 verts=72 clusters=1 vfnv=4686cfa9 ffnv=17a71b85 cl=48 mt=0
+case 439 transformex result=mesh faces=48 verts=72 clusters=1 vfnv=800532f5 ffnv=17a71b85 cl=48 mt=0
+case 440 multiply result=mesh faces=144 verts=216 clusters=1 vfnv=b0e377a5 ffnv=8b106f45 cl=144 mt=0
+case 441 transformex result=mesh faces=144 verts=216 clusters=1 vfnv=8312e965 ffnv=8b106f45 cl=144 mt=0
+case 442 invert result=mesh faces=144 verts=216 clusters=1 vfnv=8312e965 ffnv=8b106f45 cl=144 mt=0
+case 443 transform result=mesh faces=144 verts=216 clusters=1 vfnv=8312e965 ffnv=8b106f45 cl=144 mt=0
+case 444 selrand result=mesh faces=144 verts=216 clusters=1 vfnv=8d1fa7f1 ffnv=0bd2cf04 cl=144 mt=0
+case 445 cube result=mesh faces=14 verts=40 clusters=1 vfnv=23171395 ffnv=bcd07fc5 cl=14 mt=0
+case 446 multiply result=mesh faces=42 verts=120 clusters=1 vfnv=e4d406fd ffnv=ef60f745 cl=42 mt=0
+case 447 grid result=mesh faces=6 verts=12 clusters=1 vfnv=d759c683 ffnv=9621bc25 cl=6 mt=0
+case 448 transformex result=mesh faces=6 verts=12 clusters=1 vfnv=d759c683 ffnv=9621bc25 cl=6 mt=0
+case 449 multiply result=mesh faces=6 verts=12 clusters=1 vfnv=d759c683 ffnv=9621bc25 cl=6 mt=0
+case 450 cube result=mesh faces=278 verts=372 clusters=1 vfnv=69238230 ffnv=97126d2d cl=278 mt=0
+case 451 multiply result=mesh faces=556 verts=744 clusters=1 vfnv=0d2212e9 ffnv=975c53d5 cl=556 mt=0
+case 452 transformex result=mesh faces=556 verts=744 clusters=1 vfnv=0d2212e9 ffnv=975c53d5 cl=556 mt=0
+case 453 transform result=mesh faces=556 verts=744 clusters=1 vfnv=939126c1 ffnv=975c53d5 cl=556 mt=0
+case 454 transformex result=mesh faces=556 verts=744 clusters=1 vfnv=939126c1 ffnv=975c53d5 cl=556 mt=0
+case 455 setmat result=mesh faces=556 verts=744 clusters=2 vfnv=939126c1 ffnv=975c53d5 cl=556,0 mt=0,2
+case 456 transformex result=mesh faces=556 verts=744 clusters=2 vfnv=939126c1 ffnv=975c53d5 cl=556,0 mt=0,2
+case 457 cube result=mesh faces=384 verts=486 clusters=1 vfnv=c06fffc2 ffnv=5faa5095 cl=384 mt=0
+case 458 transformex result=mesh faces=384 verts=486 clusters=1 vfnv=e7b4f23a ffnv=5faa5095 cl=384 mt=0
+case 459 setmat result=mesh faces=384 verts=486 clusters=2 vfnv=e7b4f23a ffnv=5faa5095 cl=384,0 mt=0,3
+case 460 transform result=mesh faces=384 verts=486 clusters=2 vfnv=e7b4f23a ffnv=5faa5095 cl=384,0 mt=0,3
+case 461 transform result=mesh faces=384 verts=486 clusters=2 vfnv=119e7fde ffnv=7d8077ad cl=384,0 mt=0,3
+case 462 transformex result=mesh faces=384 verts=486 clusters=2 vfnv=10470667 ffnv=7d8077ad cl=384,0 mt=0,3
+case 463 selrand result=mesh faces=384 verts=486 clusters=2 vfnv=e13d4545 ffnv=9e853434 cl=384,0 mt=0,3
+case 464 grid result=mesh faces=77 verts=96 clusters=1 vfnv=1d7ce9d5 ffnv=5f2b7451 cl=77 mt=0
+case 465 transform result=mesh faces=77 verts=96 clusters=1 vfnv=ba2f6815 ffnv=5f2b7451 cl=77 mt=0
+case 466 transformex result=mesh faces=77 verts=96 clusters=1 vfnv=d9b079c5 ffnv=5f2b7451 cl=77 mt=0
+case 467 cube result=mesh faces=88 verts=142 clusters=1 vfnv=5d91a5c8 ffnv=723c83ad cl=88 mt=0
+case 468 selrand result=mesh faces=88 verts=142 clusters=1 vfnv=918a1747 ffnv=2834b18d cl=88 mt=0
+case 469 selrand result=mesh faces=88 verts=142 clusters=1 vfnv=3afd87a6 ffnv=0efc114d cl=88 mt=0
+case 470 cube result=mesh faces=28 verts=62 clusters=1 vfnv=48f764a8 ffnv=8c85c955 cl=28 mt=0
+case 471 invert result=mesh faces=28 verts=62 clusters=1 vfnv=48f764a8 ffnv=8c85c955 cl=28 mt=0
+case 472 transform result=mesh faces=28 verts=62 clusters=1 vfnv=7cbca528 ffnv=8c85c955 cl=28 mt=0
+case 473 selrand result=mesh faces=28 verts=62 clusters=1 vfnv=c92344eb ffnv=6936506a cl=28 mt=0
+case 474 setmat result=mesh faces=28 verts=62 clusters=2 vfnv=c92344eb ffnv=c6fc624b cl=21,7 mt=0,1
+case 475 cube result=mesh faces=372 verts=478 clusters=1 vfnv=3842aad6 ffnv=7c515051 cl=372 mt=0
+case 476 save result=mesh faces=372 verts=478 clusters=1 vfnv=3842aad6 ffnv=7c515051 cl=372 mt=0
+case 477 selrand result=mesh faces=372 verts=478 clusters=1 vfnv=fb6a6db9 ffnv=b2dd8091 cl=372 mt=0
+case 478 add result=mesh faces=372 verts=478 clusters=1 vfnv=3842aad6 ffnv=7c515051 cl=372 mt=0
+case 479 add result=mesh faces=372 verts=478 clusters=1 vfnv=3842aad6 ffnv=7c515051 cl=372 mt=0
+case 480 cube result=mesh faces=130 verts=192 clusters=1 vfnv=d8b4fd89 ffnv=c5b01c15 cl=130 mt=0
+case 481 selrand result=mesh faces=130 verts=192 clusters=1 vfnv=805a1e40 ffnv=371f702b cl=130 mt=0
+case 482 invert result=mesh faces=130 verts=192 clusters=1 vfnv=ded25540 ffnv=c40060eb cl=130 mt=0
+case 483 setmat result=mesh faces=130 verts=192 clusters=2 vfnv=ded25540 ffnv=c2730cca cl=89,41 mt=0,2
+case 484 transformex result=mesh faces=130 verts=192 clusters=2 vfnv=a114d548 ffnv=c2730cca cl=89,41 mt=0,2
+case 485 invert result=mesh faces=130 verts=192 clusters=2 vfnv=b35b4448 ffnv=e89d4e4a cl=89,41 mt=0,2
+case 486 setmat result=mesh faces=130 verts=192 clusters=2 vfnv=b35b4448 ffnv=e89d4e4a cl=89,41 mt=0,2
+case 487 cube result=mesh faces=136 verts=206 clusters=1 vfnv=61fc3217 ffnv=0273f065 cl=136 mt=0
+case 488 transform result=mesh faces=136 verts=206 clusters=1 vfnv=d121709b ffnv=0273f065 cl=136 mt=0
+case 489 grid result=mesh faces=78 verts=112 clusters=1 vfnv=71c6ab69 ffnv=ed5e5925 cl=78 mt=0
+case 490 selrand result=mesh faces=78 verts=112 clusters=1 vfnv=48555d33 ffnv=bcfa9ea4 cl=78 mt=0
+case 491 save result=mesh faces=78 verts=112 clusters=1 vfnv=48555d33 ffnv=bcfa9ea4 cl=78 mt=0
+case 492 transformex result=mesh faces=78 verts=112 clusters=1 vfnv=944b878c ffnv=bcfa9ea4 cl=78 mt=0
+case 493 multiply result=mesh faces=234 verts=336 clusters=1 vfnv=8688a260 ffnv=e8770420 cl=234 mt=0
+case 494 add result=mesh faces=78 verts=112 clusters=1 vfnv=48555d33 ffnv=bcfa9ea4 cl=78 mt=0
+case 495 grid result=mesh faces=16 verts=34 clusters=1 vfnv=0e861428 ffnv=bd62cd05 cl=16 mt=0
+case 496 save result=mesh faces=16 verts=34 clusters=1 vfnv=0e861428 ffnv=bd62cd05 cl=16 mt=0
+case 497 multiply result=mesh faces=16 verts=34 clusters=1 vfnv=0e861428 ffnv=bd62cd05 cl=16 mt=0
+case 498 transform result=mesh faces=16 verts=34 clusters=1 vfnv=47aa4428 ffnv=bd9620c5 cl=16 mt=0
+case 499 multiply result=mesh faces=32 verts=68 clusters=1 vfnv=374b1745 ffnv=3ef0fc85 cl=32 mt=0
+case 500 add result=mesh faces=16 verts=34 clusters=1 vfnv=0e861428 ffnv=bd62cd05 cl=16 mt=0
+case 501 transform result=mesh faces=16 verts=34 clusters=1 vfnv=d8e9bfd6 ffnv=bd62cd05 cl=16 mt=0
+case 502 cube result=mesh faces=142 verts=208 clusters=1 vfnv=0e2528f1 ffnv=78d178a5 cl=142 mt=0
+case 503 transform result=mesh faces=142 verts=208 clusters=1 vfnv=0e2528f1 ffnv=78d178a5 cl=142 mt=0
+case 504 grid result=mesh faces=126 verts=160 clusters=1 vfnv=c98b11ed ffnv=6a54ea85 cl=126 mt=0
+case 505 transformex result=mesh faces=126 verts=160 clusters=1 vfnv=c98b11ed ffnv=6a54ea85 cl=126 mt=0
+case 506 grid result=mesh faces=64 verts=90 clusters=1 vfnv=19a7e135 ffnv=f508bab5 cl=64 mt=0
+case 507 transform result=mesh faces=64 verts=90 clusters=1 vfnv=19a7e135 ffnv=f508bab5 cl=64 mt=0
+case 508 setmat result=mesh faces=64 verts=90 clusters=1 vfnv=19a7e135 ffnv=f508bab5 cl=64 mt=0
+case 509 transform result=mesh faces=64 verts=90 clusters=1 vfnv=19a7e135 ffnv=f508bab5 cl=64 mt=0
+case 510 save result=mesh faces=64 verts=90 clusters=1 vfnv=19a7e135 ffnv=f508bab5 cl=64 mt=0
+case 511 add result=mesh faces=64 verts=90 clusters=1 vfnv=19a7e135 ffnv=f508bab5 cl=64 mt=0
+case 512 grid result=mesh faces=81 verts=100 clusters=1 vfnv=e61e4e31 ffnv=0a5447e1 cl=81 mt=0
+case 513 transform result=mesh faces=81 verts=100 clusters=1 vfnv=ecd2ee6d ffnv=0a5447e1 cl=81 mt=0
+case 514 transformex result=mesh faces=81 verts=100 clusters=1 vfnv=ecd2ee6d ffnv=0a5447e1 cl=81 mt=0
+case 515 cube result=mesh faces=160 verts=234 clusters=1 vfnv=5cb350d7 ffnv=6b4edee5 cl=160 mt=0
+case 516 transform result=mesh faces=160 verts=234 clusters=1 vfnv=4efd7c02 ffnv=6b4edee5 cl=160 mt=0
+case 517 setmat result=mesh faces=160 verts=234 clusters=1 vfnv=4efd7c02 ffnv=6b4edee5 cl=160 mt=2
+case 518 cube result=mesh faces=318 verts=416 clusters=1 vfnv=034eae91 ffnv=25627eed cl=318 mt=0
+case 519 transformex result=mesh faces=318 verts=416 clusters=1 vfnv=034eae91 ffnv=25627eed cl=318 mt=0
+case 520 selrand result=mesh faces=318 verts=416 clusters=1 vfnv=1784228f ffnv=1b5312ee cl=318 mt=0
+case 521 grid result=mesh faces=70 verts=88 clusters=1 vfnv=48196162 ffnv=aa0a8a85 cl=70 mt=0
+case 522 invert result=mesh faces=70 verts=88 clusters=1 vfnv=c9871a62 ffnv=43d211c5 cl=70 mt=0
+case 523 save result=mesh faces=70 verts=88 clusters=1 vfnv=c9871a62 ffnv=43d211c5 cl=70 mt=0
+case 524 invert result=mesh faces=70 verts=88 clusters=1 vfnv=48196162 ffnv=aa0a8a85 cl=70 mt=0
+case 525 invert result=mesh faces=70 verts=88 clusters=1 vfnv=c9871a62 ffnv=43d211c5 cl=70 mt=0
+case 526 transformex result=mesh faces=70 verts=88 clusters=1 vfnv=c9871a62 ffnv=43d211c5 cl=70 mt=0
+case 527 transformex result=mesh faces=70 verts=88 clusters=1 vfnv=c9871a62 ffnv=43d211c5 cl=70 mt=0
+case 528 invert result=mesh faces=70 verts=88 clusters=1 vfnv=48196162 ffnv=aa0a8a85 cl=70 mt=0
+case 529 add result=mesh faces=70 verts=88 clusters=1 vfnv=c9871a62 ffnv=43d211c5 cl=70 mt=0
+case 530 transform result=mesh faces=70 verts=88 clusters=1 vfnv=8da430ce ffnv=43d211c5 cl=70 mt=0
+case 531 grid result=mesh faces=120 verts=156 clusters=1 vfnv=53281825 ffnv=84b00ab5 cl=120 mt=0
+case 532 selrand result=mesh faces=120 verts=156 clusters=1 vfnv=80db726b ffnv=9f110deb cl=120 mt=0
+case 533 cube result=mesh faces=258 verts=352 clusters=1 vfnv=ef8c847b ffnv=e07ca895 cl=258 mt=0
+case 534 multiply result=mesh faces=516 verts=704 clusters=1 vfnv=7a671aad ffnv=e3dfd9f5 cl=516 mt=0
+case 535 transformex result=mesh faces=516 verts=704 clusters=1 vfnv=7a671aad ffnv=e3dfd9f5 cl=516 mt=0
+case 536 invert result=mesh faces=516 verts=704 clusters=1 vfnv=cd9f36ad ffnv=7f009829 cl=516 mt=0
+case 537 selrand result=mesh faces=516 verts=704 clusters=1 vfnv=acac62d1 ffnv=aa959232 cl=516 mt=0
+case 538 grid result=mesh faces=150 verts=192 clusters=1 vfnv=ac22e3f5 ffnv=8c61bda5 cl=150 mt=0
+case 539 selrand result=mesh faces=150 verts=192 clusters=1 vfnv=7b38c712 ffnv=7383db3b cl=150 mt=0
+case 540 multiply result=mesh faces=600 verts=768 clusters=1 vfnv=d5de84a9 ffnv=dd59dd61 cl=600 mt=0
+case 541 selrand result=mesh faces=600 verts=768 clusters=1 vfnv=edc49ff9 ffnv=5b7ffc58 cl=600 mt=0
+case 542 transform result=mesh faces=600 verts=768 clusters=1 vfnv=acd88d12 ffnv=7f6c18f4 cl=600 mt=0
+case 543 selrand result=mesh faces=600 verts=768 clusters=1 vfnv=a677814c ffnv=3716a7a1 cl=600 mt=0
+case 544 multiply result=mesh faces=1800 verts=2304 clusters=1 vfnv=79b22035 ffnv=0f3e06a5 cl=1800 mt=0
+case 545 grid result=mesh faces=7 verts=16 clusters=1 vfnv=c176e9a1 ffnv=2d293db1 cl=7 mt=0
+case 546 invert result=mesh faces=7 verts=16 clusters=1 vfnv=4a6d62a1 ffnv=67f267b1 cl=7 mt=0
+case 547 grid result=mesh faces=28 verts=40 clusters=1 vfnv=31ee43c2 ffnv=6122df85 cl=28 mt=0
+case 548 transform result=mesh faces=28 verts=40 clusters=1 vfnv=6b739042 ffnv=6122df85 cl=28 mt=0
+case 549 save result=mesh faces=28 verts=40 clusters=1 vfnv=6b739042 ffnv=6122df85 cl=28 mt=0
+case 550 transformex result=mesh faces=28 verts=40 clusters=1 vfnv=3eeecb03 ffnv=6122df85 cl=28 mt=0
+case 551 setmat result=mesh faces=28 verts=40 clusters=2 vfnv=3eeecb03 ffnv=e6f9d205 cl=0,28 mt=0,1
+case 552 add result=mesh faces=28 verts=40 clusters=1 vfnv=6b739042 ffnv=6122df85 cl=28 mt=0
+case 553 grid result=mesh faces=84 verts=105 clusters=1 vfnv=b920ef79 ffnv=76563329 cl=84 mt=0
+case 554 multiply result=mesh faces=168 verts=210 clusters=1 vfnv=88b4eadc ffnv=c07d0855 cl=168 mt=0
+case 555 selrand result=mesh faces=168 verts=210 clusters=1 vfnv=e90b9b81 ffnv=415b55eb cl=168 mt=0
+case 556 selrand result=mesh faces=168 verts=210 clusters=1 vfnv=3a7a5605 ffnv=d18acb0b cl=168 mt=0
+case 557 transformex result=mesh faces=168 verts=210 clusters=1 vfnv=099ce3a5 ffnv=d18acb0b cl=168 mt=0
+case 558 multiply result=mesh faces=504 verts=630 clusters=1 vfnv=dd3a309b ffnv=ab8e52d7 cl=504 mt=0
+case 559 transform result=mesh faces=504 verts=630 clusters=1 vfnv=e5eb58ba ffnv=d4aee5df cl=504 mt=0
+case 560 cube result=mesh faces=88 verts=142 clusters=1 vfnv=225f09a1 ffnv=5ad12ead cl=88 mt=0
+case 561 transform result=mesh faces=88 verts=142 clusters=1 vfnv=225f09a1 ffnv=5ad12ead cl=88 mt=0
+case 562 transformex result=mesh faces=88 verts=142 clusters=1 vfnv=4056a12e ffnv=5ad12ead cl=88 mt=0
+case 563 invert result=mesh faces=88 verts=142 clusters=1 vfnv=fd814f2e ffnv=4ffe61ed cl=88 mt=0
+case 564 selrand result=mesh faces=88 verts=142 clusters=1 vfnv=5834ee2f ffnv=cade2853 cl=88 mt=0
+case 565 transformex result=mesh faces=88 verts=142 clusters=1 vfnv=6e225c23 ffnv=cade2853 cl=88 mt=0
+case 566 cube result=mesh faces=242 verts=328 clusters=1 vfnv=6efa4a94 ffnv=5e334e61 cl=242 mt=0
+case 567 transform result=mesh faces=242 verts=328 clusters=1 vfnv=6efa4a94 ffnv=5e334e61 cl=242 mt=0
+case 568 cube result=mesh faces=82 verts=136 clusters=1 vfnv=557f6a25 ffnv=14de3485 cl=82 mt=0
+case 569 invert result=mesh faces=82 verts=136 clusters=1 vfnv=52f1ec25 ffnv=426430c5 cl=82 mt=0
+case 570 setmat result=mesh faces=82 verts=136 clusters=1 vfnv=52f1ec25 ffnv=426430c5 cl=82 mt=0
+case 571 setmat result=mesh faces=82 verts=136 clusters=1 vfnv=52f1ec25 ffnv=426430c5 cl=82 mt=1
+case 572 transform result=mesh faces=82 verts=136 clusters=1 vfnv=be57348a ffnv=14de3485 cl=82 mt=1
+case 573 transformex result=mesh faces=82 verts=136 clusters=1 vfnv=be57348a ffnv=14de3485 cl=82 mt=1
+case 574 cube result=mesh faces=478 verts=592 clusters=1 vfnv=04e1ea45 ffnv=287e0e25 cl=478 mt=0
+case 575 selrand result=mesh faces=478 verts=592 clusters=1 vfnv=0df61d1b ffnv=e1c679fb cl=478 mt=0
+case 576 cube result=mesh faces=192 verts=266 clusters=1 vfnv=264e2634 ffnv=fc04c819 cl=192 mt=0
+case 577 transform result=mesh faces=192 verts=266 clusters=1 vfnv=e9a9f437 ffnv=fc04c819 cl=192 mt=0
+case 578 setmat result=mesh faces=192 verts=266 clusters=2 vfnv=e9a9f437 ffnv=fc04c819 cl=192,0 mt=0,1
+case 579 transform result=mesh faces=192 verts=266 clusters=2 vfnv=d9c19337 ffnv=7bc3bb3d cl=192,0 mt=0,1
+case 580 grid result=mesh faces=60 verts=80 clusters=1 vfnv=9aed8714 ffnv=d3d691c5 cl=60 mt=0
+case 581 transform result=mesh faces=60 verts=80 clusters=1 vfnv=03c5f914 ffnv=b82e54c5 cl=60 mt=0
+case 582 transform result=mesh faces=60 verts=80 clusters=1 vfnv=03c5f914 ffnv=b82e54c5 cl=60 mt=0
+case 583 save result=mesh faces=60 verts=80 clusters=1 vfnv=03c5f914 ffnv=b82e54c5 cl=60 mt=0
+case 584 cube result=mesh faces=280 verts=370 clusters=1 vfnv=0bf5e00c ffnv=9b0be639 cl=280 mt=0
+case 585 multiply result=mesh faces=840 verts=1110 clusters=1 vfnv=cea2fc59 ffnv=17277891 cl=840 mt=0
+case 586 invert result=mesh faces=840 verts=1110 clusters=1 vfnv=cd687159 ffnv=358fbc0d cl=840 mt=0
+case 587 multiply result=mesh faces=2520 verts=3330 clusters=1 vfnv=7fe81e90 ffnv=f05307fd cl=2520 mt=0
+case 588 transform result=mesh faces=2520 verts=3330 clusters=1 vfnv=e9123aee ffnv=f05307fd cl=2520 mt=0
+case 589 setmat result=mesh faces=2520 verts=3330 clusters=2 vfnv=e9123aee ffnv=f05307fd cl=2520,0 mt=0,1
+case 590 transform result=mesh faces=2520 verts=3330 clusters=2 vfnv=e9123aee ffnv=f05307fd cl=2520,0 mt=0,1
+case 591 selrand result=mesh faces=2520 verts=3330 clusters=2 vfnv=ee56cf5c ffnv=4979d155 cl=2520,0 mt=0,1
+case 592 cube result=mesh faces=288 verts=382 clusters=1 vfnv=a1dd2b8d ffnv=7d4f83da cl=288 mt=0
+case 593 selrand result=mesh faces=288 verts=382 clusters=1 vfnv=a458993e ffnv=622096f7 cl=288 mt=0
+case 594 transformex result=mesh faces=288 verts=382 clusters=1 vfnv=840505b6 ffnv=622096f7 cl=288 mt=0
+case 595 transformex result=mesh faces=288 verts=382 clusters=1 vfnv=5103a0b6 ffnv=622096f7 cl=288 mt=0
+case 596 grid result=mesh faces=180 verts=208 clusters=1 vfnv=5bae25c5 ffnv=386b2c45 cl=180 mt=0
+case 597 selrand result=mesh faces=180 verts=208 clusters=1 vfnv=303638d3 ffnv=d9107e65 cl=180 mt=0
+case 598 setmat result=mesh faces=180 verts=208 clusters=2 vfnv=303638d3 ffnv=7c92fbc5 cl=38,142 mt=0,2
+case 599 grid result=mesh faces=165 verts=192 clusters=1 vfnv=82699259 ffnv=ee7e9c11 cl=165 mt=0
+case 600 invert result=mesh faces=165 verts=192 clusters=1 vfnv=82699259 ffnv=ee7e9c11 cl=165 mt=0
+case 601 transform result=mesh faces=165 verts=192 clusters=1 vfnv=b71f2619 ffnv=ee7e9c11 cl=165 mt=0
+case 602 save result=mesh faces=165 verts=192 clusters=1 vfnv=b71f2619 ffnv=ee7e9c11 cl=165 mt=0
+case 603 add result=mesh faces=165 verts=192 clusters=1 vfnv=b71f2619 ffnv=ee7e9c11 cl=165 mt=0
+case 604 transform result=mesh faces=165 verts=192 clusters=1 vfnv=f9a24cf1 ffnv=ee7e9c11 cl=165 mt=0
+case 605 cube result=mesh faces=82 verts=136 clusters=1 vfnv=0155f901 ffnv=32e61f65 cl=82 mt=0
+case 606 save result=mesh faces=82 verts=136 clusters=1 vfnv=0155f901 ffnv=32e61f65 cl=82 mt=0
+case 607 selrand result=mesh faces=82 verts=136 clusters=1 vfnv=66e10596 ffnv=50d7d6a4 cl=82 mt=0
+case 608 transform result=mesh faces=82 verts=136 clusters=1 vfnv=20edeaea ffnv=50d7d6a4 cl=82 mt=0
+case 609 selrand result=mesh faces=82 verts=136 clusters=1 vfnv=04ad23fc ffnv=797e57da cl=82 mt=0
+case 610 add result=mesh faces=82 verts=136 clusters=1 vfnv=0155f901 ffnv=32e61f65 cl=82 mt=0
+case 611 transform result=mesh faces=82 verts=136 clusters=1 vfnv=2e7ada05 ffnv=32e61f65 cl=82 mt=0
+case 612 cube result=mesh faces=294 verts=388 clusters=1 vfnv=9207a68d ffnv=4f5e9486 cl=294 mt=0
+case 613 save result=mesh faces=294 verts=388 clusters=1 vfnv=9207a68d ffnv=4f5e9486 cl=294 mt=0
+case 614 cube result=mesh faces=318 verts=416 clusters=1 vfnv=46b05f49 ffnv=4913e0d9 cl=318 mt=0
+case 615 save result=mesh faces=318 verts=416 clusters=1 vfnv=46b05f49 ffnv=4913e0d9 cl=318 mt=0
+case 616 multiply result=mesh faces=318 verts=416 clusters=1 vfnv=46b05f49 ffnv=4913e0d9 cl=318 mt=0
+case 617 selrand result=mesh faces=318 verts=416 clusters=1 vfnv=42454817 ffnv=bdecbaee cl=318 mt=0
+case 618 selrand result=mesh faces=318 verts=416 clusters=1 vfnv=a93d9401 ffnv=318e6921 cl=318 mt=0
+case 619 setmat result=mesh faces=318 verts=416 clusters=1 vfnv=a93d9401 ffnv=318e6921 cl=318 mt=1
+case 620 save result=mesh faces=318 verts=416 clusters=1 vfnv=a93d9401 ffnv=318e6921 cl=318 mt=1
+case 621 add result=mesh faces=318 verts=416 clusters=1 vfnv=a93d9401 ffnv=318e6921 cl=318 mt=1
+case 622 add result=mesh faces=318 verts=416 clusters=1 vfnv=a93d9401 ffnv=318e6921 cl=318 mt=1
+case 623 transform result=mesh faces=318 verts=416 clusters=1 vfnv=926b1805 ffnv=318e6921 cl=318 mt=1
+case 624 cube result=mesh faces=480 verts=598 clusters=1 vfnv=fc1ae9b7 ffnv=cdaa918d cl=480 mt=0
+case 625 multiply result=mesh faces=1440 verts=1794 clusters=1 vfnv=e070d270 ffnv=7befa40a cl=1440 mt=0
+case 626 save result=mesh faces=1440 verts=1794 clusters=1 vfnv=e070d270 ffnv=7befa40a cl=1440 mt=0
+case 627 selrand result=mesh faces=1440 verts=1794 clusters=1 vfnv=0f3f6818 ffnv=aa61f6c8 cl=1440 mt=0
+case 628 setmat result=mesh faces=1440 verts=1794 clusters=1 vfnv=0f3f6818 ffnv=aa61f6c8 cl=1440 mt=2
+case 629 multiply result=mesh faces=5760 verts=7176 clusters=1 vfnv=6f668321 ffnv=100a01f1 cl=5760 mt=2
+case 630 selrand result=mesh faces=5760 verts=7176 clusters=1 vfnv=9a2f3062 ffnv=a92911af cl=5760 mt=2
+case 631 grid result=mesh faces=45 verts=64 clusters=1 vfnv=036a860d ffnv=81dbc811 cl=45 mt=0
+case 632 transform result=mesh faces=45 verts=64 clusters=1 vfnv=e549670d ffnv=c25fd211 cl=45 mt=0
+case 633 multiply result=mesh faces=135 verts=192 clusters=1 vfnv=cda952ab ffnv=5c5301b1 cl=135 mt=0
+case 634 invert result=mesh faces=135 verts=192 clusters=1 vfnv=cda952ab ffnv=5c5301b1 cl=135 mt=0
+case 635 transform result=mesh faces=135 verts=192 clusters=1 vfnv=3fb5e7f1 ffnv=a60a7831 cl=135 mt=0
+case 636 grid result=mesh faces=14 verts=32 clusters=1 vfnv=09abd38d ffnv=f5c3bfc5 cl=14 mt=0
+case 637 transformex result=mesh faces=14 verts=32 clusters=1 vfnv=09abd38d ffnv=f5c3bfc5 cl=14 mt=0
+case 638 selrand result=mesh faces=14 verts=32 clusters=1 vfnv=f2693050 ffnv=dc3ec164 cl=14 mt=0
+case 639 transform result=mesh faces=14 verts=32 clusters=1 vfnv=f2693050 ffnv=dc3ec164 cl=14 mt=0
+case 640 multiply result=mesh faces=56 verts=128 clusters=1 vfnv=b43a2bad ffnv=f3061d45 cl=56 mt=0
+case 641 transform result=mesh faces=56 verts=128 clusters=1 vfnv=4748ca3d ffnv=f3061d45 cl=56 mt=0
+case 642 setmat result=mesh faces=56 verts=128 clusters=2 vfnv=4748ca3d ffnv=62bab945 cl=40,16 mt=0,2
+case 643 grid result=mesh faces=18 verts=30 clusters=1 vfnv=1f15067b ffnv=92a1e0e1 cl=18 mt=0
+case 644 transform result=mesh faces=18 verts=30 clusters=1 vfnv=1f15067b ffnv=92a1e0e1 cl=18 mt=0
+case 645 cube result=mesh faces=192 verts=266 clusters=1 vfnv=f292dcdd ffnv=3f0dfadd cl=192 mt=0
+case 646 invert result=mesh faces=192 verts=266 clusters=1 vfnv=4fe7f7dd ffnv=61803599 cl=192 mt=0
+case 647 setmat result=mesh faces=192 verts=266 clusters=2 vfnv=4fe7f7dd ffnv=f9975b75 cl=0,192 mt=0,1
+case 648 save result=mesh faces=192 verts=266 clusters=2 vfnv=4fe7f7dd ffnv=f9975b75 cl=0,192 mt=0,1
+case 649 save result=mesh faces=192 verts=266 clusters=2 vfnv=4fe7f7dd ffnv=f9975b75 cl=0,192 mt=0,1
+case 650 transform result=mesh faces=192 verts=266 clusters=2 vfnv=1adbb52d ffnv=f9975b75 cl=0,192 mt=0,1
+case 651 selrand result=mesh faces=192 verts=266 clusters=2 vfnv=aceba578 ffnv=5cb626b0 cl=0,192 mt=0,1
+case 652 add result=mesh faces=384 verts=532 clusters=1 vfnv=2f35dfd5 ffnv=0c005599 cl=384 mt=1
+case 653 transform result=mesh faces=384 verts=532 clusters=1 vfnv=c28bb875 ffnv=0c005599 cl=384 mt=1
+case 654 cube result=mesh faces=42 verts=80 clusters=1 vfnv=7139fb2d ffnv=be3fd425 cl=42 mt=0
+case 655 transformex result=mesh faces=42 verts=80 clusters=1 vfnv=083347d9 ffnv=be3fd425 cl=42 mt=0
+case 656 transform result=mesh faces=42 verts=80 clusters=1 vfnv=7c7ae9ad ffnv=f15a7aa5 cl=42 mt=0
+case 657 transform result=mesh faces=42 verts=80 clusters=1 vfnv=fc0e2ea1 ffnv=f15a7aa5 cl=42 mt=0
+case 658 transformex result=mesh faces=42 verts=80 clusters=1 vfnv=cfae50fd ffnv=f15a7aa5 cl=42 mt=0
+case 659 grid result=mesh faces=56 verts=80 clusters=1 vfnv=d664edf1 ffnv=6d2e9505 cl=56 mt=0
+case 660 transformex result=mesh faces=56 verts=80 clusters=1 vfnv=c7188ae9 ffnv=6d2e9505 cl=56 mt=0
+case 661 transformex result=mesh faces=56 verts=80 clusters=1 vfnv=c7188ae9 ffnv=6d2e9505 cl=56 mt=0
+case 662 invert result=mesh faces=56 verts=80 clusters=1 vfnv=955111e9 ffnv=3bdffc45 cl=56 mt=0
+case 663 transform result=mesh faces=56 verts=80 clusters=1 vfnv=b61b5669 ffnv=3bdffc45 cl=56 mt=0
+case 664 cube result=mesh faces=62 verts=112 clusters=1 vfnv=71b95225 ffnv=24fcbb05 cl=62 mt=0
+case 665 setmat result=mesh faces=62 verts=112 clusters=2 vfnv=71b95225 ffnv=24fcbb05 cl=62,0 mt=0,2
+case 666 invert result=mesh faces=62 verts=112 clusters=2 vfnv=71b95225 ffnv=24fcbb05 cl=62,0 mt=0,2
+case 667 cube result=mesh faces=332 verts=430 clusters=1 vfnv=4641d4b0 ffnv=ef54d9cd cl=332 mt=0
+case 668 transform result=mesh faces=332 verts=430 clusters=1 vfnv=a71cacc7 ffnv=ef54d9cd cl=332 mt=0
+case 669 multiply result=mesh faces=664 verts=860 clusters=1 vfnv=d7896a07 ffnv=942a12c5 cl=664 mt=0
+case 670 selrand result=mesh faces=664 verts=860 clusters=1 vfnv=c4f7e3b0 ffnv=5bd21f4f cl=664 mt=0
+case 671 transform result=mesh faces=664 verts=860 clusters=1 vfnv=e45f176d ffnv=5bd21f4f cl=664 mt=0
+case 672 transform result=mesh faces=664 verts=860 clusters=1 vfnv=11e2a962 ffnv=5bd21f4f cl=664 mt=0
+case 673 cube result=mesh faces=108 verts=166 clusters=1 vfnv=1d8c2b05 ffnv=a0aa0a3d cl=108 mt=0
+case 674 transform result=mesh faces=108 verts=166 clusters=1 vfnv=99a60459 ffnv=2eb3b7dd cl=108 mt=0
+case 675 grid result=mesh faces=28 verts=45 clusters=1 vfnv=963f6237 ffnv=76c1fe79 cl=28 mt=0
+case 676 setmat result=mesh faces=28 verts=45 clusters=2 vfnv=963f6237 ffnv=86e83d79 cl=0,28 mt=0,1
+case 677 cube result=mesh faces=184 verts=262 clusters=1 vfnv=1f34fe51 ffnv=92bb3c5d cl=184 mt=0
+case 678 invert result=mesh faces=184 verts=262 clusters=1 vfnv=1332cf51 ffnv=de501f79 cl=184 mt=0
+case 679 cube result=mesh faces=70 verts=124 clusters=1 vfnv=d3fd57d9 ffnv=f6702da5 cl=70 mt=0
+case 680 transformex result=mesh faces=70 verts=124 clusters=1 vfnv=aeab56d9 ffnv=f6702da5 cl=70 mt=0
+case 681 selrand result=mesh faces=70 verts=124 clusters=1 vfnv=b81cc5ca ffnv=750d8bc5 cl=70 mt=0
+case 682 transformex result=mesh faces=70 verts=124 clusters=1 vfnv=205b5262 ffnv=750d8bc5 cl=70 mt=0
+case 683 setmat result=mesh faces=70 verts=124 clusters=2 vfnv=205b5262 ffnv=750d8bc5 cl=70,0 mt=0,2
+case 684 transform result=mesh faces=70 verts=124 clusters=2 vfnv=c267fb5e ffnv=5d08f085 cl=70,0 mt=0,2
+case 685 transform result=mesh faces=70 verts=124 clusters=2 vfnv=c267fb5e ffnv=5d08f085 cl=70,0 mt=0,2
+case 686 multiply result=mesh faces=210 verts=372 clusters=1 vfnv=2c9bb529 ffnv=a5f52a25 cl=210 mt=0
+case 687 grid result=mesh faces=196 verts=225 clusters=1 vfnv=d9ec06f6 ffnv=d90dcbb9 cl=196 mt=0
+case 688 setmat result=mesh faces=196 verts=225 clusters=2 vfnv=d9ec06f6 ffnv=d90dcbb9 cl=196,0 mt=0,3
+case 689 transform result=mesh faces=196 verts=225 clusters=2 vfnv=10766910 ffnv=d90dcbb9 cl=196,0 mt=0,3
+case 690 transform result=mesh faces=196 verts=225 clusters=2 vfnv=e371eaf4 ffnv=d90dcbb9 cl=196,0 mt=0,3
+case 691 save result=mesh faces=196 verts=225 clusters=2 vfnv=e371eaf4 ffnv=d90dcbb9 cl=196,0 mt=0,3
+case 692 selrand result=mesh faces=196 verts=225 clusters=2 vfnv=77851cd5 ffnv=ea17ec87 cl=196,0 mt=0,3
+case 693 transformex result=mesh faces=196 verts=225 clusters=2 vfnv=a5930cde ffnv=ea17ec87 cl=196,0 mt=0,3
+case 694 add result=mesh faces=196 verts=225 clusters=1 vfnv=e371eaf4 ffnv=d90dcbb9 cl=196 mt=0
+case 695 transform result=mesh faces=196 verts=225 clusters=1 vfnv=983b6e4c ffnv=d90dcbb9 cl=196 mt=0
+case 696 cube result=mesh faces=166 verts=244 clusters=1 vfnv=94990cad ffnv=595bc19d cl=166 mt=0
+case 697 transformex result=mesh faces=166 verts=244 clusters=1 vfnv=1ba5e555 ffnv=595bc19d cl=166 mt=0
+case 698 grid result=mesh faces=12 verts=24 clusters=1 vfnv=122ee30d ffnv=744d3325 cl=12 mt=0
+case 699 transform result=mesh faces=12 verts=24 clusters=1 vfnv=94fd4605 ffnv=1679a425 cl=12 mt=0
+case 700 setmat result=mesh faces=12 verts=24 clusters=2 vfnv=94fd4605 ffnv=1679a425 cl=12,0 mt=0,3
+case 701 invert result=mesh faces=12 verts=24 clusters=2 vfnv=94fd4605 ffnv=1679a425 cl=12,0 mt=0,3
+case 702 grid result=mesh faces=390 verts=448 clusters=1 vfnv=bbdb804d ffnv=1b499fb5 cl=390 mt=0
+case 703 transform result=mesh faces=390 verts=448 clusters=1 vfnv=bbdb804d ffnv=1b499fb5 cl=390 mt=0
+case 704 transformex result=mesh faces=390 verts=448 clusters=1 vfnv=54e43ead ffnv=1b499fb5 cl=390 mt=0
+case 705 setmat result=mesh faces=390 verts=448 clusters=1 vfnv=54e43ead ffnv=1b499fb5 cl=390 mt=3
+case 706 setmat result=mesh faces=390 verts=448 clusters=1 vfnv=54e43ead ffnv=1b499fb5 cl=390 mt=1
+case 707 multiply result=mesh faces=780 verts=896 clusters=1 vfnv=8a1e3f0d ffnv=47251d65 cl=780 mt=1
+case 708 invert result=mesh faces=780 verts=896 clusters=1 vfnv=df83820d ffnv=9bf4bad9 cl=780 mt=1
+case 709 setmat result=mesh faces=780 verts=896 clusters=2 vfnv=df83820d ffnv=9bf4bad9 cl=780,0 mt=1,2
+case 710 grid result=mesh faces=35 verts=48 clusters=1 vfnv=03c1756d ffnv=672060b1 cl=35 mt=0
+case 711 selrand result=mesh faces=35 verts=48 clusters=1 vfnv=4ffe5fe0 ffnv=7429a751 cl=35 mt=0
+case 712 grid result=mesh faces=42 verts=56 clusters=1 vfnv=67254706 ffnv=bfaf6d85 cl=42 mt=0
+case 713 multiply result=mesh faces=84 verts=112 clusters=1 vfnv=6240cd98 ffnv=776ed9e5 cl=84 mt=0
+case 714 invert result=mesh faces=84 verts=112 clusters=1 vfnv=d326e898 ffnv=fc8fb8a5 cl=84 mt=0
+case 715 selrand result=mesh faces=84 verts=112 clusters=1 vfnv=03d9304c ffnv=db7f693a cl=84 mt=0
+case 716 transformex result=mesh faces=84 verts=112 clusters=1 vfnv=7beade8a ffnv=db7f693a cl=84 mt=0
+case 717 cube result=mesh faces=114 verts=176 clusters=1 vfnv=08f2eb89 ffnv=6360d3c5 cl=114 mt=0
+case 718 transformex result=mesh faces=114 verts=176 clusters=1 vfnv=08f2eb89 ffnv=6360d3c5 cl=114 mt=0
+case 719 invert result=mesh faces=114 verts=176 clusters=1 vfnv=4e68b089 ffnv=50e7f685 cl=114 mt=0
+case 720 invert result=mesh faces=114 verts=176 clusters=1 vfnv=4e68b089 ffnv=50e7f685 cl=114 mt=0
+case 721 save result=mesh faces=114 verts=176 clusters=1 vfnv=4e68b089 ffnv=50e7f685 cl=114 mt=0
+case 722 invert result=mesh faces=114 verts=176 clusters=1 vfnv=08f2eb89 ffnv=6360d3c5 cl=114 mt=0
+case 723 transform result=mesh faces=114 verts=176 clusters=1 vfnv=08f2eb89 ffnv=6360d3c5 cl=114 mt=0
+case 724 save result=mesh faces=114 verts=176 clusters=1 vfnv=08f2eb89 ffnv=6360d3c5 cl=114 mt=0
+case 725 grid result=mesh faces=24 verts=52 clusters=1 vfnv=454ece25 ffnv=2cda7755 cl=24 mt=0
+case 726 selrand result=mesh faces=24 verts=52 clusters=1 vfnv=1c7a3935 ffnv=8c58606a cl=24 mt=0
+case 727 multiply result=mesh faces=72 verts=156 clusters=1 vfnv=05ac0359 ffnv=3dc5dc0a cl=72 mt=0
+case 728 selrand result=mesh faces=72 verts=156 clusters=1 vfnv=190079a6 ffnv=01707554 cl=72 mt=0
+case 729 transform result=mesh faces=72 verts=156 clusters=1 vfnv=d83412b9 ffnv=01707554 cl=72 mt=0
+case 730 transform result=mesh faces=72 verts=156 clusters=1 vfnv=d96f1431 ffnv=afaad414 cl=72 mt=0
+case 731 cube result=mesh faces=282 verts=376 clusters=1 vfnv=5d4c3eb1 ffnv=75b1a165 cl=282 mt=0
+case 732 invert result=mesh faces=282 verts=376 clusters=1 vfnv=30c5deb1 ffnv=a7476635 cl=282 mt=0
+case 733 transform result=mesh faces=282 verts=376 clusters=1 vfnv=a2ae2391 ffnv=a7476635 cl=282 mt=0
+case 734 transform result=mesh faces=282 verts=376 clusters=1 vfnv=8847fbd5 ffnv=a7476635 cl=282 mt=0
+case 735 transform result=mesh faces=282 verts=376 clusters=1 vfnv=f1f63bd8 ffnv=a7476635 cl=282 mt=0
+case 736 transform result=mesh faces=282 verts=376 clusters=1 vfnv=2d192896 ffnv=a7476635 cl=282 mt=0
+case 737 cube result=mesh faces=232 verts=322 clusters=1 vfnv=1edc7a25 ffnv=81b38a01 cl=232 mt=0
+case 738 transform result=mesh faces=232 verts=322 clusters=1 vfnv=3ec1b82b ffnv=81b38a01 cl=232 mt=0
+case 739 selrand result=mesh faces=232 verts=322 clusters=1 vfnv=d22f2cbc ffnv=cde3240a cl=232 mt=0
+case 740 transformex result=mesh faces=232 verts=322 clusters=1 vfnv=d22f2cbc ffnv=cde3240a cl=232 mt=0
+case 741 setmat result=mesh faces=232 verts=322 clusters=1 vfnv=d22f2cbc ffnv=cde3240a cl=232 mt=0
+case 742 transform result=mesh faces=232 verts=322 clusters=1 vfnv=bf99d868 ffnv=8295fa6a cl=232 mt=0
+case 743 grid result=mesh faces=50 verts=66 clusters=1 vfnv=e5c6196d ffnv=3ed5b0f9 cl=50 mt=0
+case 744 setmat result=mesh faces=50 verts=66 clusters=2 vfnv=e5c6196d ffnv=5e2193f9 cl=0,50 mt=0,3
+case 745 transform result=mesh faces=50 verts=66 clusters=2 vfnv=39524b19 ffnv=9fdb1d79 cl=0,50 mt=0,3
+case 746 invert result=mesh faces=50 verts=66 clusters=2 vfnv=36b5a619 ffnv=5e2193f9 cl=0,50 mt=0,3
+case 747 transform result=mesh faces=50 verts=66 clusters=2 vfnv=36b5a619 ffnv=5e2193f9 cl=0,50 mt=0,3
+case 748 grid result=mesh faces=13 verts=28 clusters=1 vfnv=1e65fdb5 ffnv=f0d4e149 cl=13 mt=0
+case 749 save result=mesh faces=13 verts=28 clusters=1 vfnv=1e65fdb5 ffnv=f0d4e149 cl=13 mt=0
+case 750 multiply result=mesh faces=52 verts=112 clusters=1 vfnv=0d8ad4d9 ffnv=6d383f05 cl=52 mt=0
+case 751 add result=mesh faces=13 verts=28 clusters=1 vfnv=1e65fdb5 ffnv=f0d4e149 cl=13 mt=0
+case 752 transform result=mesh faces=13 verts=28 clusters=1 vfnv=ec6f13a7 ffnv=f0d4e149 cl=13 mt=0
+case 753 cube result=mesh faces=416 verts=526 clusters=1 vfnv=2a07fd9b ffnv=3dffd585 cl=416 mt=0
+case 754 multiply result=mesh faces=1664 verts=2104 clusters=1 vfnv=fb59230d ffnv=adc9d226 cl=1664 mt=0
+case 755 grid result=mesh faces=9 verts=16 clusters=1 vfnv=414982f1 ffnv=467e5551 cl=9 mt=0
+case 756 selrand result=mesh faces=9 verts=16 clusters=1 vfnv=3662ea54 ffnv=21b5e18f cl=9 mt=0
+case 757 selrand result=mesh faces=9 verts=16 clusters=1 vfnv=57d561e6 ffnv=627a0dee cl=9 mt=0
+case 758 selrand result=mesh faces=9 verts=16 clusters=1 vfnv=4c34b3bc ffnv=2b3ac290 cl=9 mt=0
+case 759 transform result=mesh faces=9 verts=16 clusters=1 vfnv=2d610f48 ffnv=2b3ac290 cl=9 mt=0
+case 760 selrand result=mesh faces=9 verts=16 clusters=1 vfnv=93647a89 ffnv=8d14476f cl=9 mt=0
+case 761 transform result=mesh faces=9 verts=16 clusters=1 vfnv=9d157311 ffnv=8d14476f cl=9 mt=0
+case 762 transform result=mesh faces=9 verts=16 clusters=1 vfnv=639a6555 ffnv=1ac2716f cl=9 mt=0
+case 763 grid result=mesh faces=130 verts=168 clusters=1 vfnv=30b068ad ffnv=47d0c235 cl=130 mt=0
+case 764 transform result=mesh faces=130 verts=168 clusters=1 vfnv=81f99eb5 ffnv=47d0c235 cl=130 mt=0
+case 765 save result=mesh faces=130 verts=168 clusters=1 vfnv=81f99eb5 ffnv=47d0c235 cl=130 mt=0
+case 766 save result=mesh faces=130 verts=168 clusters=1 vfnv=81f99eb5 ffnv=47d0c235 cl=130 mt=0
+case 767 setmat result=mesh faces=130 verts=168 clusters=2 vfnv=81f99eb5 ffnv=47d0c235 cl=130,0 mt=0,1
+case 768 transform result=mesh faces=130 verts=168 clusters=2 vfnv=81f99eb5 ffnv=47d0c235 cl=130,0 mt=0,1
+case 769 add result=mesh faces=130 verts=168 clusters=1 vfnv=81f99eb5 ffnv=47d0c235 cl=130 mt=0
+case 770 transform result=mesh faces=130 verts=168 clusters=1 vfnv=cb81abad ffnv=47d0c235 cl=130 mt=0
+case 771 grid result=mesh faces=32 verts=51 clusters=1 vfnv=0e5f9a2b ffnv=4b5dbbe5 cl=32 mt=0
+case 772 grid result=mesh faces=36 verts=49 clusters=1 vfnv=ed833e9b ffnv=da7d6479 cl=36 mt=0
+case 773 transformex result=mesh faces=36 verts=49 clusters=1 vfnv=aa02fe97 ffnv=da7d6479 cl=36 mt=0
+case 774 transform result=mesh faces=36 verts=49 clusters=1 vfnv=be3ac7f7 ffnv=a2f737d9 cl=36 mt=0
+case 775 multiply result=mesh faces=36 verts=49 clusters=1 vfnv=be3ac7f7 ffnv=a2f737d9 cl=36 mt=0
+case 776 transform result=mesh faces=36 verts=49 clusters=1 vfnv=15fda70d ffnv=da7d6479 cl=36 mt=0
+case 777 multiply result=mesh faces=36 verts=49 clusters=1 vfnv=15fda70d ffnv=da7d6479 cl=36 mt=0
+case 778 cube result=mesh faces=322 verts=416 clusters=1 vfnv=f4e6fb48 ffnv=8260fa35 cl=322 mt=0
+case 779 transformex result=mesh faces=322 verts=416 clusters=1 vfnv=6c45e068 ffnv=8260fa35 cl=322 mt=0
+case 780 transformex result=mesh faces=322 verts=416 clusters=1 vfnv=297919b8 ffnv=8260fa35 cl=322 mt=0
+case 781 multiply result=mesh faces=322 verts=416 clusters=1 vfnv=8cc1e3e4 ffnv=8260fa35 cl=322 mt=0
+case 782 transformex result=mesh faces=322 verts=416 clusters=1 vfnv=cc05126d ffnv=8260fa35 cl=322 mt=0
+case 783 selrand result=mesh faces=322 verts=416 clusters=1 vfnv=3ed77cc0 ffnv=d6224bbc cl=322 mt=0
+case 784 grid result=mesh faces=32 verts=51 clusters=1 vfnv=828fd27e ffnv=4b5dbbe5 cl=32 mt=0
+case 785 transformex result=mesh faces=32 verts=51 clusters=1 vfnv=9e48c396 ffnv=4b5dbbe5 cl=32 mt=0
+case 786 transform result=mesh faces=32 verts=51 clusters=1 vfnv=de1f1ffe ffnv=84951925 cl=32 mt=0
+case 787 invert result=mesh faces=32 verts=51 clusters=1 vfnv=de1f1ffe ffnv=84951925 cl=32 mt=0
+case 788 grid result=mesh faces=117 verts=140 clusters=1 vfnv=babb5905 ffnv=ffc62ed1 cl=117 mt=0
+case 789 selrand result=mesh faces=117 verts=140 clusters=1 vfnv=32316fc8 ffnv=20cddacf cl=117 mt=0
+case 790 transformex result=mesh faces=117 verts=140 clusters=1 vfnv=32316fc8 ffnv=20cddacf cl=117 mt=0
+case 791 selrand result=mesh faces=117 verts=140 clusters=1 vfnv=60678596 ffnv=2c397191 cl=117 mt=0
+case 792 multiply result=mesh faces=117 verts=140 clusters=1 vfnv=60678596 ffnv=2c397191 cl=117 mt=0
+case 793 invert result=mesh faces=117 verts=140 clusters=1 vfnv=ea0b0d16 ffnv=39940891 cl=117 mt=0
+case 794 save result=mesh faces=117 verts=140 clusters=1 vfnv=ea0b0d16 ffnv=39940891 cl=117 mt=0
+case 795 add result=mesh faces=117 verts=140 clusters=1 vfnv=ea0b0d16 ffnv=39940891 cl=117 mt=0
+case 796 cube result=mesh faces=480 verts=598 clusters=1 vfnv=8a4d9b4b ffnv=cdaa918d cl=480 mt=0
+case 797 save result=mesh faces=480 verts=598 clusters=1 vfnv=8a4d9b4b ffnv=cdaa918d cl=480 mt=0
+case 798 multiply result=mesh faces=1440 verts=1794 clusters=1 vfnv=fb92f59a ffnv=7befa40a cl=1440 mt=0
+case 799 transformex result=mesh faces=1440 verts=1794 clusters=1 vfnv=769b8a22 ffnv=7befa40a cl=1440 mt=0
+case 800 add result=mesh faces=480 verts=598 clusters=1 vfnv=8a4d9b4b ffnv=cdaa918d cl=480 mt=0
+case 801 grid result=mesh faces=96 verts=136 clusters=1 vfnv=9eab1385 ffnv=b3a272c5 cl=96 mt=0
+case 802 invert result=mesh faces=96 verts=136 clusters=1 vfnv=9eab1385 ffnv=b3a272c5 cl=96 mt=0
+case 803 setmat result=mesh faces=96 verts=136 clusters=1 vfnv=9eab1385 ffnv=b3a272c5 cl=96 mt=0
+case 804 save result=mesh faces=96 verts=136 clusters=1 vfnv=9eab1385 ffnv=b3a272c5 cl=96 mt=0
+case 805 selrand result=mesh faces=96 verts=136 clusters=1 vfnv=569dcb73 ffnv=0c6fe5e5 cl=96 mt=0
+case 806 add result=mesh faces=192 verts=272 clusters=1 vfnv=c84bf945 ffnv=cc636bce cl=192 mt=0
+case 807 transform result=mesh faces=192 verts=272 clusters=1 vfnv=1756a945 ffnv=3a497562 cl=192 mt=0
+case 808 grid result=mesh faces=176 verts=204 clusters=1 vfnv=04e1d0b6 ffnv=31b5c3c5 cl=176 mt=0
+case 809 selrand result=mesh faces=176 verts=204 clusters=1 vfnv=a6728c54 ffnv=1bf212e4 cl=176 mt=0
+case 810 setmat result=mesh faces=176 verts=204 clusters=2 vfnv=a6728c54 ffnv=1bf212e4 cl=176,0 mt=0,3
+case 811 setmat result=mesh faces=176 verts=204 clusters=3 vfnv=a6728c54 ffnv=7e4512a4 cl=38,0,138 mt=0,3,1
+case 812 transform result=mesh faces=176 verts=204 clusters=3 vfnv=335354c4 ffnv=7e4512a4 cl=38,0,138 mt=0,3,1
+case 813 save result=mesh faces=176 verts=204 clusters=3 vfnv=335354c4 ffnv=7e4512a4 cl=38,0,138 mt=0,3,1
+case 814 cube result=mesh faces=98 verts=160 clusters=1 vfnv=a59d021d ffnv=813559f5 cl=98 mt=0
+case 815 transformex result=mesh faces=98 verts=160 clusters=1 vfnv=aa483cc5 ffnv=813559f5 cl=98 mt=0
+case 816 transformex result=mesh faces=98 verts=160 clusters=1 vfnv=033df7c5 ffnv=813559f5 cl=98 mt=0
+case 817 save result=mesh faces=98 verts=160 clusters=1 vfnv=033df7c5 ffnv=813559f5 cl=98 mt=0
+case 818 grid result=mesh faces=143 verts=168 clusters=1 vfnv=fd7b1b6d ffnv=d70e19c1 cl=143 mt=0
+case 819 multiply result=mesh faces=286 verts=336 clusters=1 vfnv=697796d1 ffnv=c9cebb85 cl=286 mt=0
+case 820 selrand result=mesh faces=286 verts=336 clusters=1 vfnv=db1b4623 ffnv=6ecc1f8a cl=286 mt=0
+case 821 transformex result=mesh faces=286 verts=336 clusters=1 vfnv=6ffc26ad ffnv=6ecc1f8a cl=286 mt=0
+case 822 transform result=mesh faces=286 verts=336 clusters=1 vfnv=2fb704c4 ffnv=061c47be cl=286 mt=0
+case 823 invert result=mesh faces=286 verts=336 clusters=1 vfnv=2fb704c4 ffnv=061c47be cl=286 mt=0
+case 824 grid result=mesh faces=24 verts=35 clusters=1 vfnv=09447283 ffnv=902bec5d cl=24 mt=0
+case 825 cube result=mesh faces=106 verts=168 clusters=1 vfnv=2db46e36 ffnv=590376b5 cl=106 mt=0
+case 826 transformex result=mesh faces=106 verts=168 clusters=1 vfnv=cd04c382 ffnv=590376b5 cl=106 mt=0
+case 827 transform result=mesh faces=106 verts=168 clusters=1 vfnv=cd04c382 ffnv=590376b5 cl=106 mt=0
+case 828 grid result=mesh faces=60 verts=80 clusters=1 vfnv=7d214115 ffnv=3da0ba45 cl=60 mt=0
+case 829 selrand result=mesh faces=60 verts=80 clusters=1 vfnv=29f7c73d ffnv=95e173a5 cl=60 mt=0
+case 830 save result=mesh faces=60 verts=80 clusters=1 vfnv=29f7c73d ffnv=95e173a5 cl=60 mt=0
+case 831 invert result=mesh faces=60 verts=80 clusters=1 vfnv=6aea2f3d ffnv=ca278c85 cl=60 mt=0
+case 832 transform result=mesh faces=60 verts=80 clusters=1 vfnv=08c4bb9f ffnv=ca278c85 cl=60 mt=0
+case 833 cube result=mesh faces=248 verts=334 clusters=1 vfnv=95766a6c ffnv=3c96cf05 cl=248 mt=0
+case 834 transformex result=mesh faces=248 verts=334 clusters=1 vfnv=95766a6c ffnv=3c96cf05 cl=248 mt=0
+case 835 setmat result=mesh faces=248 verts=334 clusters=1 vfnv=95766a6c ffnv=3c96cf05 cl=248 mt=0
+case 836 transform result=mesh faces=248 verts=334 clusters=1 vfnv=414da76c ffnv=793dd811 cl=248 mt=0
+case 837 invert result=mesh faces=248 verts=334 clusters=1 vfnv=b464d76c ffnv=3c96cf05 cl=248 mt=0
+case 838 transform result=mesh faces=248 verts=334 clusters=1 vfnv=b8ed6109 ffnv=793dd811 cl=248 mt=0
+case 839 cube result=mesh faces=52 verts=102 clusters=1 vfnv=029ba431 ffnv=bfd83fc5 cl=52 mt=0
+case 840 transformex result=mesh faces=52 verts=102 clusters=1 vfnv=28b8e915 ffnv=bfd83fc5 cl=52 mt=0
+case 841 transform result=mesh faces=52 verts=102 clusters=1 vfnv=5a4b9e8d ffnv=dcfccb05 cl=52 mt=0
+case 842 invert result=mesh faces=52 verts=102 clusters=1 vfnv=b46fe08d ffnv=bfd83fc5 cl=52 mt=0
+case 843 transform result=mesh faces=52 verts=102 clusters=1 vfnv=5a4b9e8d ffnv=dcfccb05 cl=52 mt=0
+case 844 grid result=mesh faces=39 verts=56 clusters=1 vfnv=d9e13949 ffnv=d389ee71 cl=39 mt=0
+case 845 transform result=mesh faces=39 verts=56 clusters=1 vfnv=d013b0dd ffnv=d389ee71 cl=39 mt=0
+case 846 invert result=mesh faces=39 verts=56 clusters=1 vfnv=d013b0dd ffnv=d389ee71 cl=39 mt=0
+case 847 grid result=mesh faces=288 verts=340 clusters=1 vfnv=00bd5ead ffnv=f0e7df61 cl=288 mt=0
+case 848 setmat result=mesh faces=288 verts=340 clusters=2 vfnv=00bd5ead ffnv=f0e7df61 cl=288,0 mt=0,3
+case 849 grid result=mesh faces=7 verts=16 clusters=1 vfnv=85de0ae9 ffnv=2d293db1 cl=7 mt=0
+case 850 transformex result=mesh faces=7 verts=16 clusters=1 vfnv=be7c4359 ffnv=2d293db1 cl=7 mt=0
+case 851 multiply result=mesh faces=21 verts=48 clusters=1 vfnv=cd8bae55 ffnv=90c520f1 cl=21 mt=0
+case 852 setmat result=mesh faces=21 verts=48 clusters=2 vfnv=cd8bae55 ffnv=90c520f1 cl=21,0 mt=0,2
+case 853 save result=mesh faces=21 verts=48 clusters=2 vfnv=cd8bae55 ffnv=90c520f1 cl=21,0 mt=0,2
+case 854 add result=mesh faces=21 verts=48 clusters=1 vfnv=cd8bae55 ffnv=90c520f1 cl=21 mt=0
+case 855 transform result=mesh faces=21 verts=48 clusters=1 vfnv=341a80f9 ffnv=22fcae71 cl=21 mt=0
+case 856 grid result=mesh faces=450 verts=512 clusters=1 vfnv=29e060ed ffnv=40a90985 cl=450 mt=0
+case 857 multiply result=mesh faces=1350 verts=1536 clusters=1 vfnv=dd1b700d ffnv=3869edf5 cl=1350 mt=0
+case 858 save result=mesh faces=1350 verts=1536 clusters=1 vfnv=dd1b700d ffnv=3869edf5 cl=1350 mt=0
+case 859 add result=mesh faces=2700 verts=3072 clusters=1 vfnv=eab73f55 ffnv=52bc8085 cl=2700 mt=0
+case 860 add result=mesh faces=1350 verts=1536 clusters=1 vfnv=dd1b700d ffnv=3869edf5 cl=1350 mt=0
+case 861 transform result=mesh faces=1350 verts=1536 clusters=1 vfnv=1b015f19 ffnv=3869edf5 cl=1350 mt=0
+case 862 cube result=mesh faces=318 verts=416 clusters=1 vfnv=e6068c3d ffnv=b2ebec3d cl=318 mt=0
+case 863 save result=mesh faces=318 verts=416 clusters=1 vfnv=e6068c3d ffnv=b2ebec3d cl=318 mt=0
+case 864 selrand result=mesh faces=318 verts=416 clusters=1 vfnv=c393af68 ffnv=fa9a400b cl=318 mt=0
+case 865 save result=mesh faces=318 verts=416 clusters=1 vfnv=c393af68 ffnv=fa9a400b cl=318 mt=0
+case 866 add result=mesh faces=318 verts=416 clusters=1 vfnv=c393af68 ffnv=fa9a400b cl=318 mt=0
+case 867 grid result=mesh faces=2 verts=6 clusters=1 vfnv=64ead9a8 ffnv=04b6a4e5 cl=2 mt=0
+case 868 setmat result=mesh faces=2 verts=6 clusters=2 vfnv=64ead9a8 ffnv=0ea32085 cl=0,2 mt=0,2
+case 869 setmat result=mesh faces=2 verts=6 clusters=2 vfnv=64ead9a8 ffnv=0ea32085 cl=0,2 mt=0,2
+case 870 transformex result=mesh faces=2 verts=6 clusters=2 vfnv=d29e61b8 ffnv=0ea32085 cl=0,2 mt=0,2
+case 871 cube result=mesh faces=632 verts=762 clusters=1 vfnv=6ee38fe8 ffnv=8ad2b8ed cl=632 mt=0
+case 872 selrand result=mesh faces=632 verts=762 clusters=1 vfnv=45036d68 ffnv=9791c5de cl=632 mt=0
+case 873 selrand result=mesh faces=632 verts=762 clusters=1 vfnv=2e9e64c0 ffnv=11d5ea53 cl=632 mt=0
+case 874 invert result=mesh faces=632 verts=762 clusters=1 vfnv=2e9e64c0 ffnv=11d5ea53 cl=632 mt=0
+case 875 transform result=mesh faces=632 verts=762 clusters=1 vfnv=10f9f5ef ffnv=11d5ea53 cl=632 mt=0
+case 876 selrand result=mesh faces=632 verts=762 clusters=1 vfnv=fc61bb65 ffnv=cfa59ab6 cl=632 mt=0
+case 877 cube result=mesh faces=138 verts=208 clusters=1 vfnv=b65f71d5 ffnv=2f259475 cl=138 mt=0
+case 878 setmat result=mesh faces=138 verts=208 clusters=2 vfnv=b65f71d5 ffnv=2f259475 cl=138,0 mt=0,2
+case 879 invert result=mesh faces=138 verts=208 clusters=2 vfnv=89b711d5 ffnv=b9edc755 cl=138,0 mt=0,2
+case 880 setmat result=mesh faces=138 verts=208 clusters=3 vfnv=89b711d5 ffnv=3be3c355 cl=0,0,138 mt=0,2,1
+case 881 transform result=mesh faces=138 verts=208 clusters=3 vfnv=ec8132d5 ffnv=3be3c355 cl=0,0,138 mt=0,2,1
+case 882 save result=mesh faces=138 verts=208 clusters=3 vfnv=ec8132d5 ffnv=3be3c355 cl=0,0,138 mt=0,2,1
+case 883 setmat result=mesh faces=138 verts=208 clusters=3 vfnv=ec8132d5 ffnv=3be3c355 cl=0,0,138 mt=0,2,1
+case 884 cube result=mesh faces=478 verts=592 clusters=1 vfnv=2d3d36dd ffnv=523d65bd cl=478 mt=0
+case 885 selrand result=mesh faces=478 verts=592 clusters=1 vfnv=8ed8ea6b ffnv=6ffe5b63 cl=478 mt=0
+case 886 transform result=mesh faces=478 verts=592 clusters=1 vfnv=b063b8d8 ffnv=6ffe5b63 cl=478 mt=0
+case 887 save result=mesh faces=478 verts=592 clusters=1 vfnv=b063b8d8 ffnv=6ffe5b63 cl=478 mt=0
+case 888 transform result=mesh faces=478 verts=592 clusters=1 vfnv=aa178769 ffnv=6ffe5b63 cl=478 mt=0
+case 889 multiply result=mesh faces=478 verts=592 clusters=1 vfnv=e091cf99 ffnv=6ffe5b63 cl=478 mt=0
+case 890 multiply result=mesh faces=1912 verts=2368 clusters=1 vfnv=417f31be ffnv=a5440f20 cl=1912 mt=0
+case 891 transform result=mesh faces=1912 verts=2368 clusters=1 vfnv=417f31be ffnv=a5440f20 cl=1912 mt=0
+case 892 add result=mesh faces=478 verts=592 clusters=1 vfnv=b063b8d8 ffnv=6ffe5b63 cl=478 mt=0
+case 893 cube result=mesh faces=138 verts=208 clusters=1 vfnv=33e5b359 ffnv=fde724a5 cl=138 mt=0
+case 894 setmat result=mesh faces=138 verts=208 clusters=1 vfnv=33e5b359 ffnv=fde724a5 cl=138 mt=0
+case 895 transform result=mesh faces=138 verts=208 clusters=1 vfnv=41c9beb3 ffnv=fde724a5 cl=138 mt=0
+case 896 transformex result=mesh faces=138 verts=208 clusters=1 vfnv=71735989 ffnv=fde724a5 cl=138 mt=0
+case 897 setmat result=mesh faces=138 verts=208 clusters=2 vfnv=71735989 ffnv=7fe6c445 cl=0,138 mt=0,1
+case 898 grid result=mesh faces=84 verts=105 clusters=1 vfnv=079345c5 ffnv=ae879939 cl=84 mt=0
+case 899 save result=mesh faces=84 verts=105 clusters=1 vfnv=079345c5 ffnv=ae879939 cl=84 mt=0
+case 900 transform result=mesh faces=84 verts=105 clusters=1 vfnv=079345c5 ffnv=ae879939 cl=84 mt=0
+case 901 add result=mesh faces=168 verts=210 clusters=1 vfnv=23736dc5 ffnv=f6f61ad5 cl=168 mt=0
+case 902 invert result=mesh faces=168 verts=210 clusters=1 vfnv=9404f2c5 ffnv=064dc8b5 cl=168 mt=0
+case 903 save result=mesh faces=168 verts=210 clusters=1 vfnv=9404f2c5 ffnv=064dc8b5 cl=168 mt=0
+case 904 add result=mesh faces=168 verts=210 clusters=1 vfnv=9404f2c5 ffnv=064dc8b5 cl=168 mt=0
+case 905 multiply result=mesh faces=168 verts=210 clusters=1 vfnv=9404f2c5 ffnv=064dc8b5 cl=168 mt=0
+case 906 grid result=mesh faces=39 verts=56 clusters=1 vfnv=4e104055 ffnv=d389ee71 cl=39 mt=0
+case 907 transformex result=mesh faces=39 verts=56 clusters=1 vfnv=faac0c49 ffnv=d389ee71 cl=39 mt=0
+case 908 transformex result=mesh faces=39 verts=56 clusters=1 vfnv=883c13a1 ffnv=d389ee71 cl=39 mt=0
+case 909 grid result=mesh faces=5 verts=12 clusters=1 vfnv=d4313c89 ffnv=ed055451 cl=5 mt=0
+case 910 setmat result=mesh faces=5 verts=12 clusters=2 vfnv=d4313c89 ffnv=449db730 cl=0,5 mt=0,3
+case 911 selrand result=mesh faces=5 verts=12 clusters=2 vfnv=22eafa37 ffnv=4acbd6b0 cl=0,5 mt=0,3
+case 912 invert result=mesh faces=5 verts=12 clusters=2 vfnv=c0436237 ffnv=4864bab0 cl=0,5 mt=0,3
+case 913 transform result=mesh faces=5 verts=12 clusters=2 vfnv=c0436237 ffnv=4864bab0 cl=0,5 mt=0,3
+case 914 grid result=mesh faces=144 verts=170 clusters=1 vfnv=5014a637 ffnv=93333ac5 cl=144 mt=0
+case 915 selrand result=mesh faces=144 verts=170 clusters=1 vfnv=2f8b90f6 ffnv=892b161b cl=144 mt=0
+case 916 cube result=mesh faces=102 verts=164 clusters=1 vfnv=5a02a63c ffnv=04457bf5 cl=102 mt=0
+case 917 setmat result=mesh faces=102 verts=164 clusters=2 vfnv=5a02a63c ffnv=04457bf5 cl=102,0 mt=0,2
+case 918 invert result=mesh faces=102 verts=164 clusters=2 vfnv=5a02a63c ffnv=04457bf5 cl=102,0 mt=0,2
+case 919 setmat result=mesh faces=102 verts=164 clusters=3 vfnv=5a02a63c ffnv=04457bf5 cl=102,0,0 mt=0,2,1
+case 920 transform result=mesh faces=102 verts=164 clusters=3 vfnv=b99c5348 ffnv=497d0975 cl=102,0,0 mt=0,2,1
+case 921 grid result=mesh faces=40 verts=55 clusters=1 vfnv=6ad31949 ffnv=76cc9555 cl=40 mt=0
+case 922 transform result=mesh faces=40 verts=55 clusters=1 vfnv=ca12a619 ffnv=76cc9555 cl=40 mt=0
+case 923 transformex result=mesh faces=40 verts=55 clusters=1 vfnv=994707ef ffnv=76cc9555 cl=40 mt=0
+case 924 grid result=mesh faces=320 verts=374 clusters=1 vfnv=efc0adb5 ffnv=3cdab7c5 cl=320 mt=0
+case 925 multiply result=mesh faces=960 verts=1122 clusters=1 vfnv=dd827ed1 ffnv=25c22391 cl=960 mt=0
+case 926 transform result=mesh faces=960 verts=1122 clusters=1 vfnv=2d9736e5 ffnv=b273fa91 cl=960 mt=0
+case 927 invert result=mesh faces=960 verts=1122 clusters=1 vfnv=2d9736e5 ffnv=b273fa91 cl=960 mt=0
+case 928 grid result=mesh faces=88 verts=108 clusters=1 vfnv=ce2175d1 ffnv=9e23f505 cl=88 mt=0
+case 929 setmat result=mesh faces=88 verts=108 clusters=2 vfnv=ce2175d1 ffnv=9e23f505 cl=88,0 mt=0,1
+case 930 selrand result=mesh faces=88 verts=108 clusters=2 vfnv=512e1b3e ffnv=e4414185 cl=88,0 mt=0,1
+case 931 selrand result=mesh faces=88 verts=108 clusters=2 vfnv=46753db3 ffnv=200601db cl=88,0 mt=0,1
+case 932 save result=mesh faces=88 verts=108 clusters=2 vfnv=46753db3 ffnv=200601db cl=88,0 mt=0,1
+case 933 setmat result=mesh faces=88 verts=108 clusters=2 vfnv=46753db3 ffnv=ea89695a cl=23,65 mt=0,1
+case 934 cube result=mesh faces=414 verts=520 clusters=1 vfnv=dd671df9 ffnv=6992b843 cl=414 mt=0
+case 935 selrand result=mesh faces=414 verts=520 clusters=1 vfnv=d37d6631 ffnv=c4bd569b cl=414 mt=0
+case 936 cube result=mesh faces=126 verts=192 clusters=1 vfnv=d4149841 ffnv=5f0d6b25 cl=126 mt=0
+case 937 multiply result=mesh faces=126 verts=192 clusters=1 vfnv=94937919 ffnv=5f0d6b25 cl=126 mt=0
+case 938 invert result=mesh faces=126 verts=192 clusters=1 vfnv=56913419 ffnv=5c4470a5 cl=126 mt=0
+case 939 cube result=mesh faces=112 verts=174 clusters=1 vfnv=d605a73a ffnv=7b0b12dd cl=112 mt=0
+case 940 setmat result=mesh faces=112 verts=174 clusters=2 vfnv=d605a73a ffnv=7b0b12dd cl=112,0 mt=0,2
+case 941 save result=mesh faces=112 verts=174 clusters=2 vfnv=d605a73a ffnv=7b0b12dd cl=112,0 mt=0,2
+case 942 cube result=mesh faces=304 verts=398 clusters=1 vfnv=191e6e73 ffnv=b952f7b5 cl=304 mt=0
+case 943 selrand result=mesh faces=304 verts=398 clusters=1 vfnv=14747365 ffnv=962fadd9 cl=304 mt=0
+case 944 transformex result=mesh faces=304 verts=398 clusters=1 vfnv=7321e9a7 ffnv=962fadd9 cl=304 mt=0
+case 945 setmat result=mesh faces=304 verts=398 clusters=1 vfnv=7321e9a7 ffnv=962fadd9 cl=304 mt=2
+case 946 selrand result=mesh faces=304 verts=398 clusters=1 vfnv=e3624f3f ffnv=40bb8087 cl=304 mt=2
+case 947 cube result=mesh faces=190 verts=268 clusters=1 vfnv=9f62bdfd ffnv=defe1ca5 cl=190 mt=0
+case 948 transform result=mesh faces=190 verts=268 clusters=1 vfnv=9f62bdfd ffnv=defe1ca5 cl=190 mt=0
+case 949 setmat result=mesh faces=190 verts=268 clusters=2 vfnv=9f62bdfd ffnv=defe1ca5 cl=190,0 mt=0,1
+case 950 selrand result=mesh faces=190 verts=268 clusters=2 vfnv=ca20f406 ffnv=7a0b1a7b cl=190,0 mt=0,1
+case 951 setmat result=mesh faces=190 verts=268 clusters=3 vfnv=ca20f406 ffnv=d62fcc47 cl=44,0,146 mt=0,1,2
+case 952 selrand result=mesh faces=190 verts=268 clusters=3 vfnv=40fbc1d4 ffnv=ce00101d cl=44,0,146 mt=0,1,2
+case 953 cube result=mesh faces=170 verts=240 clusters=1 vfnv=e71ce5e2 ffnv=5e9da86d cl=170 mt=0
+case 954 selrand result=mesh faces=170 verts=240 clusters=1 vfnv=f2b648eb ffnv=1f1ee1cc cl=170 mt=0
+case 955 transform result=mesh faces=170 verts=240 clusters=1 vfnv=5da8f275 ffnv=1f1ee1cc cl=170 mt=0
+case 956 cube result=mesh faces=90 verts=144 clusters=1 vfnv=94649589 ffnv=7a02a665 cl=90 mt=0
+case 957 invert result=mesh faces=90 verts=144 clusters=1 vfnv=f446a389 ffnv=55c3ace5 cl=90 mt=0
+case 958 transform result=mesh faces=90 verts=144 clusters=1 vfnv=8d910337 ffnv=55c3ace5 cl=90 mt=0
+case 959 grid result=mesh faces=21 verts=32 clusters=1 vfnv=de47d67d ffnv=1e6d89d1 cl=21 mt=0
+case 960 invert result=mesh faces=21 verts=32 clusters=1 vfnv=1a8d2c7d ffnv=46946a51 cl=21 mt=0
+case 961 grid result=mesh faces=24 verts=52 clusters=1 vfnv=62e0978d ffnv=1de1d5e5 cl=24 mt=0
+case 962 setmat result=mesh faces=24 verts=52 clusters=2 vfnv=62e0978d ffnv=1de1d5e5 cl=24,0 mt=0,1
+case 963 selrand result=mesh faces=24 verts=52 clusters=2 vfnv=4098837e ffnv=ff9c27db cl=24,0 mt=0,1
+case 964 setmat result=mesh faces=24 verts=52 clusters=3 vfnv=4098837e ffnv=ff9c27db cl=24,0,0 mt=0,1,2
+case 965 multiply result=mesh faces=72 verts=156 clusters=1 vfnv=cd7640c6 ffnv=a007c03b cl=72 mt=0
+case 966 multiply result=mesh faces=72 verts=156 clusters=1 vfnv=cd7640c6 ffnv=a007c03b cl=72 mt=0
+case 967 transformex result=mesh faces=72 verts=156 clusters=1 vfnv=cd7640c6 ffnv=a007c03b cl=72 mt=0
+case 968 invert result=mesh faces=72 verts=156 clusters=1 vfnv=b7747846 ffnv=065499bb cl=72 mt=0
+case 969 cube result=mesh faces=80 verts=138 clusters=1 vfnv=7acb9b6c ffnv=3393be35 cl=80 mt=0
+case 970 invert result=mesh faces=80 verts=138 clusters=1 vfnv=7acb9b6c ffnv=3393be35 cl=80 mt=0
+case 971 selrand result=mesh faces=80 verts=138 clusters=1 vfnv=d4969a12 ffnv=801d5a15 cl=80 mt=0
+case 972 transform result=mesh faces=80 verts=138 clusters=1 vfnv=498ea3c5 ffnv=a309cb75 cl=80 mt=0
+case 973 transform result=mesh faces=80 verts=138 clusters=1 vfnv=a2b1c00c ffnv=a309cb75 cl=80 mt=0
+case 974 grid result=mesh faces=224 verts=255 clusters=1 vfnv=503f0bc8 ffnv=b64315a5 cl=224 mt=0
+case 975 transform result=mesh faces=224 verts=255 clusters=1 vfnv=f231e962 ffnv=b64315a5 cl=224 mt=0
+case 976 transform result=mesh faces=224 verts=255 clusters=1 vfnv=e70aa28c ffnv=712a8065 cl=224 mt=0
+case 977 setmat result=mesh faces=224 verts=255 clusters=2 vfnv=e70aa28c ffnv=712a8065 cl=224,0 mt=0,1
+case 978 cube result=mesh faces=262 verts=356 clusters=1 vfnv=9e74331d ffnv=6f12fb4d cl=262 mt=0
+case 979 transform result=mesh faces=262 verts=356 clusters=1 vfnv=375d2e1d ffnv=6f12fb4d cl=262 mt=0
+case 980 grid result=mesh faces=28 verts=48 clusters=1 vfnv=9dc3de39 ffnv=2e68d965 cl=28 mt=0
+case 981 setmat result=mesh faces=28 verts=48 clusters=2 vfnv=9dc3de39 ffnv=2e68d965 cl=28,0 mt=0,3
+case 982 invert result=mesh faces=28 verts=48 clusters=2 vfnv=ad6e8039 ffnv=a43339a5 cl=28,0 mt=0,3
+case 983 save result=mesh faces=28 verts=48 clusters=2 vfnv=ad6e8039 ffnv=a43339a5 cl=28,0 mt=0,3
+case 984 selrand result=mesh faces=28 verts=48 clusters=2 vfnv=5ad14240 ffnv=06d03c05 cl=28,0 mt=0,3
+case 985 add result=mesh faces=28 verts=48 clusters=1 vfnv=ad6e8039 ffnv=a43339a5 cl=28 mt=0
+case 986 add result=mesh faces=28 verts=48 clusters=1 vfnv=ad6e8039 ffnv=a43339a5 cl=28 mt=0
+case 987 cube result=mesh faces=122 verts=184 clusters=1 vfnv=29067519 ffnv=b0949185 cl=122 mt=0
+case 988 transform result=mesh faces=122 verts=184 clusters=1 vfnv=29067519 ffnv=b0949185 cl=122 mt=0
+case 989 multiply result=mesh faces=244 verts=368 clusters=1 vfnv=bfdb8a84 ffnv=b06cd485 cl=244 mt=0
+case 990 transform result=mesh faces=244 verts=368 clusters=1 vfnv=439986c0 ffnv=b06cd485 cl=244 mt=0
+case 991 cube result=mesh faces=426 verts=536 clusters=1 vfnv=b3006d7d ffnv=09b9ba6a cl=426 mt=0
+case 992 multiply result=mesh faces=426 verts=536 clusters=1 vfnv=b3006d7d ffnv=09b9ba6a cl=426 mt=0
+case 993 transformex result=mesh faces=426 verts=536 clusters=1 vfnv=c722e559 ffnv=09b9ba6a cl=426 mt=0
+case 994 transform result=mesh faces=426 verts=536 clusters=1 vfnv=cdae7af5 ffnv=09b9ba6a cl=426 mt=0
+case 995 transform result=mesh faces=426 verts=536 clusters=1 vfnv=6c2d0049 ffnv=09b9ba6a cl=426 mt=0
+case 996 multiply result=mesh faces=1704 verts=2144 clusters=1 vfnv=f88ade05 ffnv=bc722c6a cl=1704 mt=0
+case 997 cube result=mesh faces=102 verts=172 clusters=1 vfnv=bab29eca ffnv=ad1cab65 cl=102 mt=0
+case 998 transformex result=mesh faces=102 verts=172 clusters=1 vfnv=bab29eca ffnv=ad1cab65 cl=102 mt=0
+case 999 cube result=mesh faces=46 verts=104 clusters=1 vfnv=85b64039 ffnv=ae4ae405 cl=46 mt=0
+case 1000 selrand result=mesh faces=46 verts=104 clusters=1 vfnv=08f31c39 ffnv=6b63e9bb cl=46 mt=0
+case 1001 transformex result=mesh faces=46 verts=104 clusters=1 vfnv=ea00b8fb ffnv=6b63e9bb cl=46 mt=0
+case 1002 transformex result=mesh faces=46 verts=104 clusters=1 vfnv=a983de5a ffnv=6b63e9bb cl=46 mt=0
+case 1003 setmat result=mesh faces=46 verts=104 clusters=2 vfnv=a983de5a ffnv=6b63e9bb cl=46,0 mt=0,3
+case 1004 cube result=mesh faces=258 verts=344 clusters=1 vfnv=31cb8908 ffnv=85b8fdfd cl=258 mt=0
+case 1005 save result=mesh faces=258 verts=344 clusters=1 vfnv=31cb8908 ffnv=85b8fdfd cl=258 mt=0
+case 1006 selrand result=mesh faces=258 verts=344 clusters=1 vfnv=c8e4d12d ffnv=79c72917 cl=258 mt=0
+case 1007 selrand result=mesh faces=258 verts=344 clusters=1 vfnv=0b44179d ffnv=3926d098 cl=258 mt=0
+case 1008 setmat result=mesh faces=258 verts=344 clusters=2 vfnv=0b44179d ffnv=8b72a40d cl=187,71 mt=0,3
+case 1009 add result=mesh faces=516 verts=688 clusters=1 vfnv=da978dad ffnv=d26944c9 cl=516 mt=0
+case 1010 multiply result=mesh faces=516 verts=688 clusters=1 vfnv=da978dad ffnv=d26944c9 cl=516 mt=0
+case 1011 transformex result=mesh faces=516 verts=688 clusters=1 vfnv=ba7b546d ffnv=d26944c9 cl=516 mt=0
+case 1012 add result=mesh faces=258 verts=344 clusters=1 vfnv=31cb8908 ffnv=85b8fdfd cl=258 mt=0
+case 1013 cube result=mesh faces=152 verts=222 clusters=1 vfnv=d1a7735c ffnv=3058a72d cl=152 mt=0
+case 1014 save result=mesh faces=152 verts=222 clusters=1 vfnv=d1a7735c ffnv=3058a72d cl=152 mt=0
+case 1015 setmat result=mesh faces=152 verts=222 clusters=2 vfnv=d1a7735c ffnv=3058a72d cl=152,0 mt=0,2
+case 1016 add result=mesh faces=152 verts=222 clusters=1 vfnv=d1a7735c ffnv=3058a72d cl=152 mt=0
+case 1017 transform result=mesh faces=152 verts=222 clusters=1 vfnv=0bb35084 ffnv=3058a72d cl=152 mt=0
+case 1018 cube result=mesh faces=196 verts=278 clusters=1 vfnv=fb36259d ffnv=9a36d741 cl=196 mt=0
+case 1019 transformex result=mesh faces=196 verts=278 clusters=1 vfnv=52ba7f39 ffnv=9a36d741 cl=196 mt=0
+case 1020 save result=mesh faces=196 verts=278 clusters=1 vfnv=52ba7f39 ffnv=9a36d741 cl=196 mt=0
+case 1021 transformex result=mesh faces=196 verts=278 clusters=1 vfnv=52ba7f39 ffnv=9a36d741 cl=196 mt=0
+case 1022 add result=mesh faces=196 verts=278 clusters=1 vfnv=52ba7f39 ffnv=9a36d741 cl=196 mt=0
+case 1023 transform result=mesh faces=196 verts=278 clusters=1 vfnv=4f1c0609 ffnv=9a36d741 cl=196 mt=0
+case 1024 grid result=mesh faces=70 verts=90 clusters=1 vfnv=e85c5505 ffnv=166d4479 cl=70 mt=0
+case 1025 invert result=mesh faces=70 verts=90 clusters=1 vfnv=ee201505 ffnv=09b80b59 cl=70 mt=0
+case 1026 transform result=mesh faces=70 verts=90 clusters=1 vfnv=5e9b4b1e ffnv=166d4479 cl=70 mt=0
+case 1027 grid result=mesh faces=126 verts=150 clusters=1 vfnv=94199ae8 ffnv=bf9c2df5 cl=126 mt=0
+case 1028 setmat result=mesh faces=126 verts=150 clusters=2 vfnv=94199ae8 ffnv=ed3367d5 cl=0,126 mt=0,1
+case 1029 invert result=mesh faces=126 verts=150 clusters=2 vfnv=3dc9e1e8 ffnv=580f8f15 cl=0,126 mt=0,1
+case 1030 selrand result=mesh faces=126 verts=150 clusters=2 vfnv=b7bb0eb2 ffnv=83e9730b cl=0,126 mt=0,1
+case 1031 grid result=mesh faces=32 verts=51 clusters=1 vfnv=2614dd3e ffnv=58f64325 cl=32 mt=0
+case 1032 save result=mesh faces=32 verts=51 clusters=1 vfnv=2614dd3e ffnv=58f64325 cl=32 mt=0
+case 1033 selrand result=mesh faces=32 verts=51 clusters=1 vfnv=ce37e16e ffnv=42780124 cl=32 mt=0
+case 1034 transform result=mesh faces=32 verts=51 clusters=1 vfnv=e68dac20 ffnv=42780124 cl=32 mt=0
+case 1035 save result=mesh faces=32 verts=51 clusters=1 vfnv=e68dac20 ffnv=42780124 cl=32 mt=0
+case 1036 invert result=mesh faces=32 verts=51 clusters=1 vfnv=489d8820 ffnv=59a61da4 cl=32 mt=0
+case 1037 selrand result=mesh faces=32 verts=51 clusters=1 vfnv=d74697db ffnv=8254b924 cl=32 mt=0
+case 1038 load result=mesh faces=32 verts=51 clusters=1 vfnv=e68dac20 ffnv=42780124 cl=32 mt=0
+case 1039 cube result=mesh faces=216 verts=298 clusters=1 vfnv=50a37b78 ffnv=248ac42d cl=216 mt=0
+case 1040 selrand result=mesh faces=216 verts=298 clusters=1 vfnv=9f8142c7 ffnv=95026df4 cl=216 mt=0
+case 1041 selrand result=mesh faces=216 verts=298 clusters=1 vfnv=1c61e9c1 ffnv=70636fba cl=216 mt=0
+case 1042 transform result=mesh faces=216 verts=298 clusters=1 vfnv=1c61e9c1 ffnv=70636fba cl=216 mt=0
+case 1043 cube result=mesh faces=552 verts=674 clusters=1 vfnv=bdbedc59 ffnv=40bebb4a cl=552 mt=0
+case 1044 setmat result=mesh faces=552 verts=674 clusters=1 vfnv=bdbedc59 ffnv=40bebb4a cl=552 mt=2
+case 1045 transformex result=mesh faces=552 verts=674 clusters=1 vfnv=b3a94d6d ffnv=40bebb4a cl=552 mt=2
+case 1046 grid result=mesh faces=132 verts=156 clusters=1 vfnv=a8e42991 ffnv=175bb3c5 cl=132 mt=0
+case 1047 transformex result=mesh faces=132 verts=156 clusters=1 vfnv=58357055 ffnv=175bb3c5 cl=132 mt=0
+case 1048 setmat result=mesh faces=132 verts=156 clusters=1 vfnv=58357055 ffnv=175bb3c5 cl=132 mt=1
+case 1049 setmat result=mesh faces=132 verts=156 clusters=1 vfnv=58357055 ffnv=175bb3c5 cl=132 mt=3
+case 1050 setmat result=mesh faces=132 verts=156 clusters=1 vfnv=58357055 ffnv=175bb3c5 cl=132 mt=2
+case 1051 invert result=mesh faces=132 verts=156 clusters=1 vfnv=dee97955 ffnv=a60cd5c5 cl=132 mt=2
+case 1052 grid result=mesh faces=18 verts=30 clusters=1 vfnv=38e84c71 ffnv=92a1e0e1 cl=18 mt=0
+case 1053 transform result=mesh faces=18 verts=30 clusters=1 vfnv=7e360976 ffnv=92a1e0e1 cl=18 mt=0
+case 1054 save result=mesh faces=18 verts=30 clusters=1 vfnv=7e360976 ffnv=92a1e0e1 cl=18 mt=0
+case 1055 transform result=mesh faces=18 verts=30 clusters=1 vfnv=038143f6 ffnv=92a1e0e1 cl=18 mt=0
+case 1056 transform result=mesh faces=18 verts=30 clusters=1 vfnv=6cf889f4 ffnv=92a1e0e1 cl=18 mt=0
+case 1057 add result=mesh faces=36 verts=60 clusters=1 vfnv=dd72470d ffnv=fea29b7d cl=36 mt=0
+case 1058 transform result=mesh faces=36 verts=60 clusters=1 vfnv=b33a89cd ffnv=9b1d139d cl=36 mt=0
+case 1059 cube result=mesh faces=110 verts=172 clusters=1 vfnv=4010f861 ffnv=a2262045 cl=110 mt=0
+case 1060 transform result=mesh faces=110 verts=172 clusters=1 vfnv=7ec8c29e ffnv=a2262045 cl=110 mt=0
+case 1061 invert result=mesh faces=110 verts=172 clusters=1 vfnv=7ec8c29e ffnv=a2262045 cl=110 mt=0
+case 1062 multiply result=mesh faces=330 verts=516 clusters=1 vfnv=4910db63 ffnv=3aa47640 cl=330 mt=0
+case 1063 transform result=mesh faces=330 verts=516 clusters=1 vfnv=6e893759 ffnv=3aa47640 cl=330 mt=0
+case 1064 invert result=mesh faces=330 verts=516 clusters=1 vfnv=88adfb59 ffnv=624e994c cl=330 mt=0
+case 1065 transformex result=mesh faces=330 verts=516 clusters=1 vfnv=7215d0e3 ffnv=624e994c cl=330 mt=0
+case 1066 cube result=mesh faces=88 verts=142 clusters=1 vfnv=225f09a1 ffnv=5ad12ead cl=88 mt=0
+case 1067 save result=mesh faces=88 verts=142 clusters=1 vfnv=225f09a1 ffnv=5ad12ead cl=88 mt=0
+case 1068 transform result=mesh faces=88 verts=142 clusters=1 vfnv=a131d3c0 ffnv=5ad12ead cl=88 mt=0
+case 1069 selrand result=mesh faces=88 verts=142 clusters=1 vfnv=9de2809f ffnv=0780f372 cl=88 mt=0
+case 1070 setmat result=mesh faces=88 verts=142 clusters=1 vfnv=9de2809f ffnv=0780f372 cl=88 mt=3
+case 1071 add result=mesh faces=88 verts=142 clusters=1 vfnv=225f09a1 ffnv=5ad12ead cl=88 mt=0
+case 1072 cube result=mesh faces=174 verts=252 clusters=1 vfnv=d41e34ed ffnv=82420f8d cl=174 mt=0
+case 1073 selrand result=mesh faces=174 verts=252 clusters=1 vfnv=25b417d3 ffnv=b392ac53 cl=174 mt=0
+case 1074 grid result=mesh faces=96 verts=126 clusters=1 vfnv=d7ca9e5d ffnv=786dee95 cl=96 mt=0
+case 1075 transform result=mesh faces=96 verts=126 clusters=1 vfnv=d7ca9e5d ffnv=786dee95 cl=96 mt=0
+case 1076 setmat result=mesh faces=96 verts=126 clusters=2 vfnv=d7ca9e5d ffnv=29d1c3b5 cl=0,96 mt=0,1
+case 1077 transform result=mesh faces=96 verts=126 clusters=2 vfnv=6bc7fef5 ffnv=29d1c3b5 cl=0,96 mt=0,1
+case 1078 transformex result=mesh faces=96 verts=126 clusters=2 vfnv=42bbd039 ffnv=29d1c3b5 cl=0,96 mt=0,1
+case 1079 setmat result=mesh faces=96 verts=126 clusters=3 vfnv=42bbd039 ffnv=29d1c3b5 cl=0,96,0 mt=0,1,3
+case 1080 grid result=mesh faces=66 verts=96 clusters=1 vfnv=4fe1c651 ffnv=c82e1cc5 cl=66 mt=0
+case 1081 setmat result=mesh faces=66 verts=96 clusters=2 vfnv=4fe1c651 ffnv=2d7bd5a5 cl=0,66 mt=0,1
+case 1082 multiply result=mesh faces=132 verts=192 clusters=1 vfnv=20f14429 ffnv=679bccc5 cl=132 mt=1
+case 1083 transform result=mesh faces=132 verts=192 clusters=1 vfnv=5e05cdbb ffnv=5cf49845 cl=132 mt=1
+case 1084 save result=mesh faces=132 verts=192 clusters=1 vfnv=5e05cdbb ffnv=5cf49845 cl=132 mt=1
+case 1085 cube result=mesh faces=200 verts=282 clusters=1 vfnv=a0b7ef62 ffnv=e7513441 cl=200 mt=0
+case 1086 invert result=mesh faces=200 verts=282 clusters=1 vfnv=5a20f462 ffnv=88e439a5 cl=200 mt=0
+case 1087 setmat result=mesh faces=200 verts=282 clusters=2 vfnv=5a20f462 ffnv=e9c855bd cl=0,200 mt=0,2
+case 1088 transform result=mesh faces=200 verts=282 clusters=2 vfnv=352abd62 ffnv=e9c855bd cl=0,200 mt=0,2
+case 1089 grid result=mesh faces=20 verts=36 clusters=1 vfnv=cfb51155 ffnv=34cbea3d cl=20 mt=0
+case 1090 setmat result=mesh faces=20 verts=36 clusters=2 vfnv=cfb51155 ffnv=97bd6d9d cl=0,20 mt=0,2
+case 1091 grid result=mesh faces=5 verts=12 clusters=1 vfnv=e95e3be5 ffnv=ed055451 cl=5 mt=0
+case 1092 selrand result=mesh faces=5 verts=12 clusters=1 vfnv=a4784516 ffnv=03857f2e cl=5 mt=0
+case 1093 save result=mesh faces=5 verts=12 clusters=1 vfnv=a4784516 ffnv=03857f2e cl=5 mt=0
+case 1094 grid result=mesh faces=7 verts=16 clusters=1 vfnv=1931ed6d ffnv=d02f95f1 cl=7 mt=0
+case 1095 transform result=mesh faces=7 verts=16 clusters=1 vfnv=1931ed6d ffnv=d02f95f1 cl=7 mt=0
+case 1096 save result=mesh faces=7 verts=16 clusters=1 vfnv=1931ed6d ffnv=d02f95f1 cl=7 mt=0
+case 1097 add result=mesh faces=21 verts=48 clusters=1 vfnv=475acc1d ffnv=f3de3bf1 cl=21 mt=0
+case 1098 transform result=mesh faces=21 verts=48 clusters=1 vfnv=18d79fd1 ffnv=f3de3bf1 cl=21 mt=0
+case 1099 add result=mesh faces=7 verts=16 clusters=1 vfnv=1931ed6d ffnv=d02f95f1 cl=7 mt=0
+case 1100 transform result=mesh faces=7 verts=16 clusters=1 vfnv=840d4151 ffnv=d02f95f1 cl=7 mt=0
+case 1101 grid result=mesh faces=192 verts=221 clusters=1 vfnv=2e782d59 ffnv=0a730405 cl=192 mt=0
+case 1102 selrand result=mesh faces=192 verts=221 clusters=1 vfnv=0aeea9ff ffnv=21efbfa5 cl=192 mt=0
+case 1103 transform result=mesh faces=192 verts=221 clusters=1 vfnv=4b390f14 ffnv=21efbfa5 cl=192 mt=0
+case 1104 save result=mesh faces=192 verts=221 clusters=1 vfnv=4b390f14 ffnv=21efbfa5 cl=192 mt=0
+case 1105 grid result=mesh faces=90 verts=112 clusters=1 vfnv=b293ccf5 ffnv=240c0505 cl=90 mt=0
+case 1106 setmat result=mesh faces=90 verts=112 clusters=1 vfnv=b293ccf5 ffnv=240c0505 cl=90 mt=1
+case 1107 grid result=mesh faces=8 verts=20 clusters=1 vfnv=cdd57405 ffnv=4c632c35 cl=8 mt=0
+case 1108 multiply result=mesh faces=16 verts=40 clusters=1 vfnv=76738d05 ffnv=596ce1a5 cl=16 mt=0
+case 1109 invert result=mesh faces=16 verts=40 clusters=1 vfnv=76738d05 ffnv=596ce1a5 cl=16 mt=0
+case 1110 multiply result=mesh faces=32 verts=80 clusters=1 vfnv=613d6b5d ffnv=10cf87c5 cl=32 mt=0
+case 1111 invert result=mesh faces=32 verts=80 clusters=1 vfnv=613d6b5d ffnv=10cf87c5 cl=32 mt=0
+case 1112 invert result=mesh faces=32 verts=80 clusters=1 vfnv=613d6b5d ffnv=10cf87c5 cl=32 mt=0
+case 1113 grid result=mesh faces=4 verts=9 clusters=1 vfnv=7816b090 ffnv=ac5f5649 cl=4 mt=0
+case 1114 setmat result=mesh faces=4 verts=9 clusters=2 vfnv=7816b090 ffnv=ac5f5649 cl=4,0 mt=0,3
+case 1115 grid result=mesh faces=196 verts=225 clusters=1 vfnv=08cd74f6 ffnv=d90dcbb9 cl=196 mt=0
+case 1116 invert result=mesh faces=196 verts=225 clusters=1 vfnv=8aec9976 ffnv=8773c5d9 cl=196 mt=0
+case 1117 selrand result=mesh faces=196 verts=225 clusters=1 vfnv=2651219b ffnv=e0422ec6 cl=196 mt=0
+case 1118 transform result=mesh faces=196 verts=225 clusters=1 vfnv=35d113ce ffnv=e0422ec6 cl=196 mt=0
+case 1119 invert result=mesh faces=196 verts=225 clusters=1 vfnv=4c2415ce ffnv=1b5e7446 cl=196 mt=0
+case 1120 transform result=mesh faces=196 verts=225 clusters=1 vfnv=6260987f ffnv=1b5e7446 cl=196 mt=0
+case 1121 transformex result=mesh faces=196 verts=225 clusters=1 vfnv=542d64fe ffnv=1b5e7446 cl=196 mt=0
+case 1122 grid result=mesh faces=24 verts=35 clusters=1 vfnv=31ed7c9c ffnv=222533fd cl=24 mt=0
+case 1123 transform result=mesh faces=24 verts=35 clusters=1 vfnv=31ed7c9c ffnv=222533fd cl=24 mt=0
+case 1124 cube result=mesh faces=222 verts=308 clusters=1 vfnv=4ef7183d ffnv=6d354375 cl=222 mt=0
+case 1125 transform result=mesh faces=222 verts=308 clusters=1 vfnv=4ef7183d ffnv=6d354375 cl=222 mt=0
+case 1126 save result=mesh faces=222 verts=308 clusters=1 vfnv=4ef7183d ffnv=6d354375 cl=222 mt=0
+case 1127 setmat result=mesh faces=222 verts=308 clusters=2 vfnv=4ef7183d ffnv=6d354375 cl=222,0 mt=0,2
+case 1128 selrand result=mesh faces=222 verts=308 clusters=2 vfnv=3d1bb903 ffnv=c2ec7db4 cl=222,0 mt=0,2
+case 1129 cube result=mesh faces=188 verts=270 clusters=1 vfnv=4e3c134c ffnv=c9e18bed cl=188 mt=0
+case 1130 transform result=mesh faces=188 verts=270 clusters=1 vfnv=4e3c134c ffnv=c9e18bed cl=188 mt=0
+case 1131 transform result=mesh faces=188 verts=270 clusters=1 vfnv=5fca65ce ffnv=c9e18bed cl=188 mt=0
+case 1132 transformex result=mesh faces=188 verts=270 clusters=1 vfnv=9fdcdf61 ffnv=c9e18bed cl=188 mt=0
+case 1133 selrand result=mesh faces=188 verts=270 clusters=1 vfnv=1e844f98 ffnv=4f966682 cl=188 mt=0
+case 1134 cube result=mesh faces=280 verts=370 clusters=1 vfnv=880d3554 ffnv=f0c42085 cl=280 mt=0
+case 1135 transform result=mesh faces=280 verts=370 clusters=1 vfnv=cdbb500f ffnv=f0c42085 cl=280 mt=0
+case 1136 selrand result=mesh faces=280 verts=370 clusters=1 vfnv=13fc4299 ffnv=4870dd25 cl=280 mt=0
+case 1137 multiply result=mesh faces=1120 verts=1480 clusters=1 vfnv=aa12c651 ffnv=5ef7ca91 cl=1120 mt=0
+case 1138 selrand result=mesh faces=1120 verts=1480 clusters=1 vfnv=67f1e5a6 ffnv=6932c843 cl=1120 mt=0
+case 1139 transform result=mesh faces=1120 verts=1480 clusters=1 vfnv=f2aed9ba ffnv=6932c843 cl=1120 mt=0
+case 1140 invert result=mesh faces=1120 verts=1480 clusters=1 vfnv=f2aed9ba ffnv=6932c843 cl=1120 mt=0
+case 1141 grid result=mesh faces=156 verts=196 clusters=1 vfnv=26ebd35d ffnv=d804e36d cl=156 mt=0
+case 1142 setmat result=mesh faces=156 verts=196 clusters=2 vfnv=26ebd35d ffnv=d804e36d cl=156,0 mt=0,3
+case 1143 selrand result=mesh faces=156 verts=196 clusters=2 vfnv=124fe2de ffnv=9610c353 cl=156,0 mt=0,3
+case 1144 cube result=mesh faces=188 verts=262 clusters=1 vfnv=cd4e8a7b ffnv=c32f0405 cl=188 mt=0
+case 1145 invert result=mesh faces=188 verts=262 clusters=1 vfnv=0dca497b ffnv=ac324c6d cl=188 mt=0
+case 1146 invert result=mesh faces=188 verts=262 clusters=1 vfnv=cd4e8a7b ffnv=c32f0405 cl=188 mt=0
+case 1147 selrand result=mesh faces=188 verts=262 clusters=1 vfnv=121e5030 ffnv=b8102013 cl=188 mt=0
+case 1148 save result=mesh faces=188 verts=262 clusters=1 vfnv=121e5030 ffnv=b8102013 cl=188 mt=0
+case 1149 grid result=mesh faces=84 verts=104 clusters=1 vfnv=78c4be02 ffnv=b6b45085 cl=84 mt=0
+case 1150 transform result=mesh faces=84 verts=104 clusters=1 vfnv=78c4be02 ffnv=b6b45085 cl=84 mt=0
+case 1151 transform result=mesh faces=84 verts=104 clusters=1 vfnv=78c4be02 ffnv=b6b45085 cl=84 mt=0
+case 1152 selrand result=mesh faces=84 verts=104 clusters=1 vfnv=93130cd6 ffnv=aa960ddb cl=84 mt=0
+case 1153 multiply result=mesh faces=168 verts=208 clusters=1 vfnv=32c04c43 ffnv=03555ca5 cl=168 mt=0
+case 1154 transform result=mesh faces=168 verts=208 clusters=1 vfnv=6f63956b ffnv=03555ca5 cl=168 mt=0
+case 1155 grid result=mesh faces=66 verts=84 clusters=1 vfnv=2e92a98d ffnv=48276bb5 cl=66 mt=0
+case 1156 grid result=mesh faces=108 verts=140 clusters=1 vfnv=da275c3d ffnv=e77bf85d cl=108 mt=0
+case 1157 setmat result=mesh faces=108 verts=140 clusters=2 vfnv=da275c3d ffnv=e77bf85d cl=108,0 mt=0,2
+case 1158 grid result=mesh faces=40 verts=54 clusters=1 vfnv=4324347d ffnv=8e63a4f5 cl=40 mt=0
+case 1159 save result=mesh faces=40 verts=54 clusters=1 vfnv=4324347d ffnv=8e63a4f5 cl=40 mt=0
+case 1160 selrand result=mesh faces=40 verts=54 clusters=1 vfnv=afcf17de ffnv=7097fb54 cl=40 mt=0
+case 1161 add result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1162 save result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1163 grid result=mesh faces=10 verts=18 clusters=1 vfnv=bc0a5ae1 ffnv=db77b879 cl=10 mt=0
+case 1164 setmat result=mesh faces=10 verts=18 clusters=2 vfnv=bc0a5ae1 ffnv=db77b879 cl=10,0 mt=0,1
+case 1165 save result=mesh faces=10 verts=18 clusters=2 vfnv=bc0a5ae1 ffnv=db77b879 cl=10,0 mt=0,1
+case 1166 transformex result=mesh faces=10 verts=18 clusters=2 vfnv=841dfee1 ffnv=db77b879 cl=10,0 mt=0,1
+case 1167 multiply result=mesh faces=40 verts=72 clusters=1 vfnv=0efc1441 ffnv=f2858555 cl=40 mt=0
+case 1168 add result=mesh faces=10 verts=18 clusters=1 vfnv=bc0a5ae1 ffnv=db77b879 cl=10 mt=0
+case 1169 cube result=mesh faces=118 verts=180 clusters=1 vfnv=a4534d5f ffnv=5eb3367d cl=118 mt=0
+case 1170 selrand result=mesh faces=118 verts=180 clusters=1 vfnv=7c770a19 ffnv=d810acc3 cl=118 mt=0
+case 1171 grid result=mesh faces=36 verts=49 clusters=1 vfnv=f572ac07 ffnv=da7d6479 cl=36 mt=0
+case 1172 save result=mesh faces=36 verts=49 clusters=1 vfnv=f572ac07 ffnv=da7d6479 cl=36 mt=0
+case 1173 transform result=mesh faces=36 verts=49 clusters=1 vfnv=6f574889 ffnv=a2f737d9 cl=36 mt=0
+case 1174 transformex result=mesh faces=36 verts=49 clusters=1 vfnv=41bcd9df ffnv=a2f737d9 cl=36 mt=0
+case 1175 selrand result=mesh faces=36 verts=49 clusters=1 vfnv=8b991701 ffnv=d675c067 cl=36 mt=0
+case 1176 grid result=mesh faces=40 verts=55 clusters=1 vfnv=a11d16cb ffnv=302cd645 cl=40 mt=0
+case 1177 selrand result=mesh faces=40 verts=55 clusters=1 vfnv=18b8a418 ffnv=82b2273a cl=40 mt=0
+case 1178 multiply result=mesh faces=120 verts=165 clusters=1 vfnv=cca1b067 ffnv=f188fe8a cl=120 mt=0
+case 1179 invert result=mesh faces=120 verts=165 clusters=1 vfnv=cca1b067 ffnv=f188fe8a cl=120 mt=0
+case 1180 setmat result=mesh faces=120 verts=165 clusters=2 vfnv=cca1b067 ffnv=70e211ea cl=90,30 mt=0,3
+case 1181 multiply result=mesh faces=360 verts=495 clusters=2 vfnv=62b17ca8 ffnv=f3fda8a6 cl=270,90 mt=0,3
+case 1182 grid result=mesh faces=22 verts=36 clusters=1 vfnv=4efc66cc ffnv=d6529b25 cl=22 mt=0
+case 1183 save result=mesh faces=22 verts=36 clusters=1 vfnv=4efc66cc ffnv=d6529b25 cl=22 mt=0
+case 1184 multiply result=mesh faces=88 verts=144 clusters=1 vfnv=8fe24db8 ffnv=61f0b765 cl=88 mt=0
+case 1185 setmat result=mesh faces=88 verts=144 clusters=2 vfnv=8fe24db8 ffnv=61f0b765 cl=88,0 mt=0,1
+case 1186 add result=mesh faces=22 verts=36 clusters=1 vfnv=4efc66cc ffnv=d6529b25 cl=22 mt=0
+case 1187 grid result=mesh faces=50 verts=66 clusters=1 vfnv=266dea11 ffnv=7664b11d cl=50 mt=0
+case 1188 transform result=mesh faces=50 verts=66 clusters=1 vfnv=aa4130f9 ffnv=7664b11d cl=50 mt=0
+case 1189 grid result=mesh faces=6 verts=12 clusters=1 vfnv=885b2ca1 ffnv=0eee22c5 cl=6 mt=0
+case 1190 invert result=mesh faces=6 verts=12 clusters=1 vfnv=7b65c3a1 ffnv=7c773945 cl=6 mt=0
+case 1191 selrand result=mesh faces=6 verts=12 clusters=1 vfnv=0934afa6 ffnv=1ab878a4 cl=6 mt=0
+case 1192 cube result=mesh faces=130 verts=200 clusters=1 vfnv=2a6a63f1 ffnv=eee79ffd cl=130 mt=0
+case 1193 transform result=mesh faces=130 verts=200 clusters=1 vfnv=d26c5361 ffnv=eee79ffd cl=130 mt=0
+case 1194 invert result=mesh faces=130 verts=200 clusters=1 vfnv=d26c5361 ffnv=eee79ffd cl=130 mt=0
+case 1195 multiply result=mesh faces=520 verts=800 clusters=1 vfnv=934ac2a5 ffnv=584f1ac9 cl=520 mt=0
+case 1196 transformex result=mesh faces=520 verts=800 clusters=1 vfnv=5b803245 ffnv=584f1ac9 cl=520 mt=0
+case 1197 transform result=mesh faces=520 verts=800 clusters=1 vfnv=5b803245 ffnv=584f1ac9 cl=520 mt=0
+case 1198 grid result=mesh faces=54 verts=70 clusters=1 vfnv=5909731e ffnv=99e2f9f5 cl=54 mt=0
+case 1199 transform result=mesh faces=54 verts=70 clusters=1 vfnv=0400f09f ffnv=a5cdd575 cl=54 mt=0
+case 1200 transform result=mesh faces=54 verts=70 clusters=1 vfnv=a47f8de5 ffnv=99e2f9f5 cl=54 mt=0
+case 1201 multiply result=mesh faces=54 verts=70 clusters=1 vfnv=a47f8de5 ffnv=99e2f9f5 cl=54 mt=0
+case 1202 setmat result=mesh faces=54 verts=70 clusters=1 vfnv=a47f8de5 ffnv=99e2f9f5 cl=54 mt=3
+case 1203 invert result=mesh faces=54 verts=70 clusters=1 vfnv=a47f8de5 ffnv=99e2f9f5 cl=54 mt=3
+case 1204 transformex result=mesh faces=54 verts=70 clusters=1 vfnv=a47f8de5 ffnv=99e2f9f5 cl=54 mt=3
+case 1205 save result=mesh faces=54 verts=70 clusters=1 vfnv=a47f8de5 ffnv=99e2f9f5 cl=54 mt=3
+case 1206 grid result=mesh faces=224 verts=255 clusters=1 vfnv=d7889915 ffnv=b64315a5 cl=224 mt=0
+case 1207 transform result=mesh faces=224 verts=255 clusters=1 vfnv=fbdee17d ffnv=712a8065 cl=224 mt=0
+case 1208 setmat result=mesh faces=224 verts=255 clusters=2 vfnv=fbdee17d ffnv=712a8065 cl=224,0 mt=0,3
+case 1209 setmat result=mesh faces=224 verts=255 clusters=3 vfnv=fbdee17d ffnv=712a8065 cl=224,0,0 mt=0,3,2
+case 1210 cube result=mesh faces=724 verts=862 clusters=1 vfnv=90f878c9 ffnv=307577ed cl=724 mt=0
+case 1211 selrand result=mesh faces=724 verts=862 clusters=1 vfnv=31de2845 ffnv=70b59e4b cl=724 mt=0
+case 1212 cube result=mesh faces=724 verts=862 clusters=1 vfnv=a00b2921 ffnv=6bc537ee cl=724 mt=0
+case 1213 multiply result=mesh faces=2896 verts=3448 clusters=1 vfnv=e482aab2 ffnv=bf9bf196 cl=2896 mt=0
+case 1214 cube result=mesh faces=64 verts=122 clusters=1 vfnv=920579ad ffnv=38aef585 cl=64 mt=0
+case 1215 transform result=mesh faces=64 verts=122 clusters=1 vfnv=b97b935b ffnv=38aef585 cl=64 mt=0
+case 1216 cube result=mesh faces=188 verts=262 clusters=1 vfnv=053250b1 ffnv=a14dd53e cl=188 mt=0
+case 1217 selrand result=mesh faces=188 verts=262 clusters=1 vfnv=06a84334 ffnv=78eb49f5 cl=188 mt=0
+case 1218 cube result=mesh faces=6 verts=24 clusters=1 vfnv=b6ba5495 ffnv=707b0ba5 cl=6 mt=0
+case 1219 bspfrom result=bsp
+case 1220 bslice result=bsp
+case 1221 bsp2mesh result=mesh faces=11885 verts=28089 clusters=15 vfnv=645cc927 ffnv=923de863 cl=875,871,761,829,733,852,857,813,768,852,807,890,852,756,369 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1222 multiply result=mesh faces=11885 verts=28089 clusters=1 vfnv=645cc927 ffnv=2e341c2e cl=11885 mt=0
+case 1223 setmat result=mesh faces=11885 verts=28089 clusters=1 vfnv=645cc927 ffnv=2e341c2e cl=11885 mt=2
+case 1224 grid result=mesh faces=9 verts=16 clusters=1 vfnv=910992d9 ffnv=467e5551 cl=9 mt=0
+case 1225 bspfrom result=bsp
+case 1226 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1227 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1228 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=1
+case 1229 grid result=mesh faces=9 verts=16 clusters=1 vfnv=414982f1 ffnv=467e5551 cl=9 mt=0
+case 1230 selrand result=mesh faces=9 verts=16 clusters=1 vfnv=2a086bee ffnv=3073d3cf cl=9 mt=0
+case 1231 transform result=mesh faces=9 verts=16 clusters=1 vfnv=7bb1bf5e ffnv=3073d3cf cl=9 mt=0
+case 1232 bspfrom result=bsp
+case 1233 bsp2mesh result=mesh faces=50 verts=149 clusters=1 vfnv=a787eabc ffnv=37556c38 cl=50 mt=0
+case 1234 cube result=mesh faces=16 verts=42 clusters=1 vfnv=9888c93d ffnv=efc0c3b5 cl=16 mt=0
+case 1235 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=051cad6c ffnv=f89580eb cl=16 mt=0
+case 1236 transform result=mesh faces=16 verts=42 clusters=1 vfnv=ce1cb59d ffnv=f89580eb cl=16 mt=0
+case 1237 bspfrom result=bsp
+case 1238 bsp2mesh result=mesh faces=318 verts=898 clusters=1 vfnv=74598275 ffnv=16c119af cl=318 mt=0
+case 1239 setmat result=mesh faces=318 verts=898 clusters=2 vfnv=74598275 ffnv=4ed1ab2b cl=0,318 mt=0,3
+case 1240 cube result=mesh faces=24 verts=54 clusters=1 vfnv=6f4268d9 ffnv=17348d35 cl=24 mt=0
+case 1241 bspfrom result=bsp
+case 1242 bslice result=bsp
+case 1243 bsp2mesh result=mesh faces=16 verts=48 clusters=1 vfnv=b15dfebb ffnv=2c077a07 cl=16 mt=0
+case 1244 cube result=mesh faces=6 verts=24 clusters=1 vfnv=58058b09 ffnv=707b0ba5 cl=6 mt=0
+case 1245 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=b1b4e97d ffnv=61ebfb85 cl=12 mt=0
+case 1246 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=4d571834 ffnv=3e0a5c65 cl=12 mt=0
+case 1247 transform result=mesh faces=12 verts=48 clusters=1 vfnv=781a5bcf ffnv=3e0a5c65 cl=12 mt=0
+case 1248 bspfrom result=bsp
+case 1249 bslice result=bsp
+case 1250 bsp2mesh result=mesh faces=499 verts=1225 clusters=1 vfnv=4d36774b ffnv=80411dc2 cl=499 mt=0
+case 1251 multiply result=mesh faces=499 verts=1225 clusters=1 vfnv=23e9175f ffnv=80411dc2 cl=499 mt=0
+case 1252 cube result=mesh faces=10 verts=32 clusters=1 vfnv=52baf0b1 ffnv=8c087615 cl=10 mt=0
+case 1253 transform result=mesh faces=10 verts=32 clusters=1 vfnv=dd0b14c5 ffnv=8c087615 cl=10 mt=0
+case 1254 bspfrom result=bsp
+case 1255 bslice result=bsp
+case 1256 bslice result=bsp
+case 1257 bsp2mesh result=mesh faces=23452 verts=55218 clusters=29 vfnv=2b005bed ffnv=224ef0a4 cl=741,717,771,788,792,853,768,650,793,777,740,849,774,726,716,754,751,850,868,938,900,903,740,883,948,956,917,867,722 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1258 grid result=mesh faces=3 verts=8 clusters=1 vfnv=8f804215 ffnv=32eaf3f1 cl=3 mt=0
+case 1259 bspfrom result=bsp
+case 1260 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1261 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1262 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=2
+case 1263 cube result=mesh faces=16 verts=42 clusters=1 vfnv=87435688 ffnv=ae3620bd cl=16 mt=0
+case 1264 bspfrom result=bsp
+case 1265 bslice result=bsp
+case 1266 bsp2mesh result=mesh faces=1999 verts=4722 clusters=3 vfnv=54b8c349 ffnv=b09ad1b9 cl=732,863,404 mt=0,0,0
+case 1267 cube result=mesh faces=6 verts=24 clusters=1 vfnv=c519134d ffnv=707b0ba5 cl=6 mt=0
+case 1268 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=749cac2d ffnv=17028165 cl=18 mt=0
+case 1269 bspfrom result=bsp
+case 1270 bsp2mesh result=mesh faces=78 verts=312 clusters=1 vfnv=d333549d ffnv=ead4b505 cl=78 mt=0
+case 1271 multiply result=mesh faces=78 verts=312 clusters=1 vfnv=bee4be9d ffnv=ead4b505 cl=78 mt=0
+case 1272 cube result=mesh faces=6 verts=24 clusters=1 vfnv=ca5304b1 ffnv=707b0ba5 cl=6 mt=0
+case 1273 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=80418b89 ffnv=17028165 cl=18 mt=0
+case 1274 bspfrom result=bsp
+case 1275 bslice result=bsp
+case 1276 bslice result=bsp
+case 1277 bsp2mesh result=mesh faces=2860 verts=6996 clusters=4 vfnv=e3e250d7 ffnv=4e523653 cl=802,694,797,567 mt=0,0,0,0
+case 1278 grid result=mesh faces=6 verts=16 clusters=1 vfnv=53088c25 ffnv=e82eaea5 cl=6 mt=0
+case 1279 bspfrom result=bsp
+case 1280 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1281 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1282 cube result=mesh faces=6 verts=24 clusters=1 vfnv=36e198a9 ffnv=707b0ba5 cl=6 mt=0
+case 1283 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=deea1995 ffnv=17028165 cl=18 mt=0
+case 1284 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=900ef8b9 ffnv=bd8d7f7b cl=18 mt=0
+case 1285 transform result=mesh faces=18 verts=72 clusters=1 vfnv=903c23f2 ffnv=bd8d7f7b cl=18 mt=0
+case 1286 bspfrom result=error
+case 1287 bslice unknown
+case 1288 bsp2mesh unknown
+case 1289 grid result=mesh faces=18 verts=32 clusters=1 vfnv=a0ab0c25 ffnv=d98d2c85 cl=18 mt=0
+case 1290 selrand result=mesh faces=18 verts=32 clusters=1 vfnv=1af8bfea ffnv=0e2d909b cl=18 mt=0
+case 1291 transform result=mesh faces=18 verts=32 clusters=1 vfnv=5220ac1c ffnv=0e2d909b cl=18 mt=0
+case 1292 bspfrom result=bsp
+case 1293 bslice result=bsp
+case 1294 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1295 cube result=mesh faces=10 verts=32 clusters=1 vfnv=5f1da245 ffnv=ff2aa8ad cl=10 mt=0
+case 1296 bspfrom result=bsp
+case 1297 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=642da315 ffnv=209ced85 cl=6 mt=0
+case 1298 setmat result=mesh faces=6 verts=24 clusters=1 vfnv=642da315 ffnv=209ced85 cl=6 mt=3
+case 1299 cube result=mesh faces=6 verts=24 clusters=1 vfnv=a00242b1 ffnv=707b0ba5 cl=6 mt=0
+case 1300 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=8a928681 ffnv=17028165 cl=18 mt=0
+case 1301 transform result=mesh faces=18 verts=72 clusters=1 vfnv=52bfa637 ffnv=f99b2ce5 cl=18 mt=0
+case 1302 bspfrom result=bsp
+case 1303 bsp2mesh result=mesh faces=78 verts=312 clusters=1 vfnv=65807887 ffnv=ead4b505 cl=78 mt=0
+case 1304 multiply result=mesh faces=156 verts=624 clusters=1 vfnv=81d7d9e8 ffnv=a0ec0515 cl=156 mt=0
+case 1305 setmat result=mesh faces=156 verts=624 clusters=2 vfnv=81d7d9e8 ffnv=6e7b43a5 cl=0,156 mt=0,2
+case 1306 cube result=mesh faces=10 verts=32 clusters=1 vfnv=a01c36a1 ffnv=8c087615 cl=10 mt=0
+case 1307 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=98884776 ffnv=9dcdc76b cl=10 mt=0
+case 1308 transform result=mesh faces=10 verts=32 clusters=1 vfnv=11994e01 ffnv=33ca166b cl=10 mt=0
+case 1309 bspfrom result=bsp
+case 1310 bslice result=bsp
+case 1311 bsp2mesh result=error
+case 1312 cube result=mesh faces=24 verts=54 clusters=1 vfnv=04aeadf5 ffnv=17348d35 cl=24 mt=0
+case 1313 selrand result=mesh faces=24 verts=54 clusters=1 vfnv=28f01df1 ffnv=0f20998b cl=24 mt=0
+case 1314 transform result=mesh faces=24 verts=54 clusters=1 vfnv=56131909 ffnv=0f20998b cl=24 mt=0
+case 1315 bspfrom result=error
+case 1316 bslice unknown
+case 1317 bslice unknown
+case 1318 bsp2mesh unknown
+case 1319 multiply result=mesh faces=72 verts=162 clusters=1 vfnv=9b0e7549 ffnv=dc6e028b cl=72 mt=0
+case 1320 cube result=mesh faces=16 verts=42 clusters=1 vfnv=0c01d6e4 ffnv=ae3620bd cl=16 mt=0
+case 1321 bspfrom result=bsp
+case 1322 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=25c14ac5 ffnv=209ced85 cl=6 mt=0
+case 1323 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=52c62ba5 ffnv=027de445 cl=18 mt=0
+case 1324 cube result=mesh faces=10 verts=32 clusters=1 vfnv=e31a3641 ffnv=a95847c5 cl=10 mt=0
+case 1325 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=79f8e134 ffnv=f86e4f04 cl=10 mt=0
+case 1326 transform result=mesh faces=10 verts=32 clusters=1 vfnv=c36bef6f ffnv=f86e4f04 cl=10 mt=0
+case 1327 bspfrom result=error
+case 1328 bsp2mesh unknown
+case 1329 cube result=mesh faces=6 verts=24 clusters=1 vfnv=5d59bd29 ffnv=707b0ba5 cl=6 mt=0
+case 1330 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=71a548e1 ffnv=17028165 cl=18 mt=0
+case 1331 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=0963f5d4 ffnv=78e988e4 cl=18 mt=0
+case 1332 transform result=mesh faces=18 verts=72 clusters=1 vfnv=23459a97 ffnv=77c93324 cl=18 mt=0
+case 1333 bspfrom result=bsp
+case 1334 bslice result=bsp
+case 1335 bslice result=bsp
+case 1336 bsp2mesh result=mesh faces=7578 verts=20931 clusters=13 vfnv=d731507c ffnv=c2797771 cl=550,582,595,594,575,569,589,633,556,570,627,626,512 mt=0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1337 cube result=mesh faces=10 verts=32 clusters=1 vfnv=519c04a9 ffnv=a95847c5 cl=10 mt=0
+case 1338 bspfrom result=bsp
+case 1339 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=36cf7aa5 ffnv=209ced85 cl=6 mt=0
+case 1340 setmat result=mesh faces=6 verts=24 clusters=2 vfnv=36cf7aa5 ffnv=42f3ae85 cl=0,6 mt=0,1
+case 1341 cube result=mesh faces=6 verts=24 clusters=1 vfnv=db345cf1 ffnv=707b0ba5 cl=6 mt=0
+case 1342 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=ab4a7345 ffnv=17028165 cl=18 mt=0
+case 1343 transform result=mesh faces=18 verts=72 clusters=1 vfnv=27600a0e ffnv=17028165 cl=18 mt=0
+case 1344 bspfrom result=bsp
+case 1345 bslice result=bsp
+case 1346 bslice result=bsp
+case 1347 bsp2mesh result=mesh faces=306 verts=898 clusters=1 vfnv=4e655e45 ffnv=74b3fbb1 cl=306 mt=0
+case 1348 cube result=mesh faces=6 verts=24 clusters=1 vfnv=cd71118d ffnv=707b0ba5 cl=6 mt=0
+case 1349 bspfrom result=bsp
+case 1350 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=49d4b1f5 ffnv=209ced85 cl=6 mt=0
+case 1351 grid result=mesh faces=4 verts=9 clusters=1 vfnv=719e96e8 ffnv=ac5f5649 cl=4 mt=0
+case 1352 bspfrom result=bsp
+case 1353 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1354 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1355 grid result=mesh faces=2 verts=6 clusters=1 vfnv=64ead9a8 ffnv=04b6a4e5 cl=2 mt=0
+case 1356 bspfrom result=bsp
+case 1357 bslice result=bsp
+case 1358 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1359 cube result=mesh faces=6 verts=24 clusters=1 vfnv=58803799 ffnv=707b0ba5 cl=6 mt=0
+case 1360 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=53e8b9e5 ffnv=17028165 cl=18 mt=0
+case 1361 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=c0f1cc44 ffnv=9d2dedfb cl=18 mt=0
+case 1362 transform result=mesh faces=18 verts=72 clusters=1 vfnv=9328f80d ffnv=9d2dedfb cl=18 mt=0
+case 1363 bspfrom result=bsp
+case 1364 bsp2mesh result=mesh faces=1622 verts=4192 clusters=3 vfnv=0630172c ffnv=9f8a486e cl=668,740,214 mt=0,0,0
+case 1365 cube result=mesh faces=10 verts=32 clusters=1 vfnv=689ddce5 ffnv=ff2aa8ad cl=10 mt=0
+case 1366 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=e2706e80 ffnv=acd424cc cl=10 mt=0
+case 1367 transform result=mesh faces=10 verts=32 clusters=1 vfnv=e8a952a0 ffnv=acd424cc cl=10 mt=0
+case 1368 bspfrom result=bsp
+case 1369 bslice result=bsp
+case 1370 bslice result=bsp
+case 1371 bsp2mesh result=mesh faces=570 verts=1470 clusters=1 vfnv=80050fb7 ffnv=7f49d10b cl=570 mt=0
+case 1372 multiply result=mesh faces=1140 verts=2940 clusters=1 vfnv=6b7f9500 ffnv=da1bc282 cl=1140 mt=0
+case 1373 cube result=mesh faces=6 verts=24 clusters=1 vfnv=c05dbda1 ffnv=707b0ba5 cl=6 mt=0
+case 1374 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=c1ba2161 ffnv=61ebfb85 cl=12 mt=0
+case 1375 transform result=mesh faces=12 verts=48 clusters=1 vfnv=c78fc6d5 ffnv=ba45e385 cl=12 mt=0
+case 1376 bspfrom result=bsp
+case 1377 bsp2mesh result=mesh faces=36 verts=144 clusters=1 vfnv=bf90dfad ffnv=fa67bcc5 cl=36 mt=0
+case 1378 grid result=mesh faces=2 verts=6 clusters=1 vfnv=7f49f4c8 ffnv=374c6f01 cl=2 mt=0
+case 1379 bspfrom result=bsp
+case 1380 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1381 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1382 cube result=mesh faces=6 verts=24 clusters=1 vfnv=40e5d861 ffnv=707b0ba5 cl=6 mt=0
+case 1383 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=34f54589 ffnv=61ebfb85 cl=12 mt=0
+case 1384 bspfrom result=bsp
+case 1385 bslice result=bsp
+case 1386 bsp2mesh result=mesh faces=68 verts=216 clusters=1 vfnv=a2618f04 ffnv=e4d3d020 cl=68 mt=0
+case 1387 multiply result=mesh faces=68 verts=216 clusters=1 vfnv=a2618f04 ffnv=e4d3d020 cl=68 mt=0
+case 1388 cube result=mesh faces=16 verts=42 clusters=1 vfnv=a17e58b0 ffnv=ae3620bd cl=16 mt=0
+case 1389 transform result=mesh faces=16 verts=42 clusters=1 vfnv=f46bb463 ffnv=ae3620bd cl=16 mt=0
+case 1390 bspfrom result=bsp
+case 1391 bslice result=bsp
+case 1392 bsp2mesh result=mesh faces=178 verts=501 clusters=1 vfnv=5c73c602 ffnv=c302369b cl=178 mt=0
+case 1393 multiply result=mesh faces=356 verts=1002 clusters=1 vfnv=8a9f8a99 ffnv=46965a50 cl=356 mt=0
+case 1394 cube result=mesh faces=6 verts=24 clusters=1 vfnv=f5ed10c9 ffnv=707b0ba5 cl=6 mt=0
+case 1395 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=a0deb2fd ffnv=17028165 cl=18 mt=0
+case 1396 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=11e4eabb ffnv=e6e65385 cl=18 mt=0
+case 1397 transform result=mesh faces=18 verts=72 clusters=1 vfnv=bbe2f12c ffnv=e6e65385 cl=18 mt=0
+case 1398 bspfrom result=bsp
+case 1399 bslice result=bsp
+case 1400 bslice result=bsp
+case 1401 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1402 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1403 cube result=mesh faces=24 verts=54 clusters=1 vfnv=512f9ee1 ffnv=17348d35 cl=24 mt=0
+case 1404 bspfrom result=bsp
+case 1405 bslice result=bsp
+case 1406 bslice result=bsp
+case 1407 bsp2mesh result=mesh faces=1908 verts=4750 clusters=3 vfnv=5298cc9b ffnv=d5fc3414 cl=789,632,487 mt=0,0,0
+case 1408 cube result=mesh faces=6 verts=24 clusters=1 vfnv=66c1ea15 ffnv=707b0ba5 cl=6 mt=0
+case 1409 transform result=mesh faces=6 verts=24 clusters=1 vfnv=63a74ded ffnv=707b0ba5 cl=6 mt=0
+case 1410 bspfrom result=bsp
+case 1411 bslice result=bsp
+case 1412 bsp2mesh result=mesh faces=3162 verts=7542 clusters=4 vfnv=391f8488 ffnv=4fb2d789 cl=728,861,799,774 mt=0,0,0,0
+case 1413 setmat result=mesh faces=3162 verts=7542 clusters=4 vfnv=391f8488 ffnv=4fb2d789 cl=728,861,799,774 mt=3,3,3,3
+case 1414 cube result=mesh faces=16 verts=42 clusters=1 vfnv=60cd09b5 ffnv=efc0c3b5 cl=16 mt=0
+case 1415 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=6c0eda6c ffnv=0f3559b5 cl=16 mt=0
+case 1416 transform result=mesh faces=16 verts=42 clusters=1 vfnv=43950541 ffnv=0f3559b5 cl=16 mt=0
+case 1417 bspfrom result=error
+case 1418 bslice unknown
+case 1419 bsp2mesh unknown
+case 1420 multiply result=mesh faces=16 verts=42 clusters=1 vfnv=c84d358d ffnv=0f3559b5 cl=16 mt=0
+case 1421 cube result=mesh faces=6 verts=24 clusters=1 vfnv=19b22875 ffnv=707b0ba5 cl=6 mt=0
+case 1422 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=81487db1 ffnv=61ebfb85 cl=12 mt=0
+case 1423 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=02ea613d ffnv=06d2e1db cl=12 mt=0
+case 1424 transform result=mesh faces=12 verts=48 clusters=1 vfnv=e7e04d7f ffnv=06d2e1db cl=12 mt=0
+case 1425 bspfrom result=bsp
+case 1426 bslice result=bsp
+case 1427 bsp2mesh result=mesh faces=508 verts=1226 clusters=1 vfnv=64447d5c ffnv=a80fb2f0 cl=508 mt=0
+case 1428 grid result=mesh faces=2 verts=8 clusters=1 vfnv=8fe73ea5 ffnv=4949bc65 cl=2 mt=0
+case 1429 transform result=mesh faces=2 verts=8 clusters=1 vfnv=8fe73ea5 ffnv=4949bc65 cl=2 mt=0
+case 1430 bspfrom result=bsp
+case 1431 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1432 cube result=mesh faces=16 verts=42 clusters=1 vfnv=844641fd ffnv=efc0c3b5 cl=16 mt=0
+case 1433 bspfrom result=bsp
+case 1434 bslice result=bsp
+case 1435 bsp2mesh result=mesh faces=17 verts=42 clusters=1 vfnv=2f53b3a5 ffnv=1eea317f cl=17 mt=0
+case 1436 multiply result=mesh faces=51 verts=126 clusters=1 vfnv=2f8289ad ffnv=7daf1cbb cl=51 mt=0
+case 1437 grid result=mesh faces=6 verts=12 clusters=1 vfnv=d417e0b9 ffnv=9621bc25 cl=6 mt=0
+case 1438 bspfrom result=bsp
+case 1439 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1440 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1441 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=2
+case 1442 grid result=mesh faces=6 verts=16 clusters=1 vfnv=ab30c665 ffnv=e82eaea5 cl=6 mt=0
+case 1443 bspfrom result=bsp
+case 1444 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1445 cube result=mesh faces=6 verts=24 clusters=1 vfnv=94ad9f09 ffnv=707b0ba5 cl=6 mt=0
+case 1446 bspfrom result=bsp
+case 1447 bslice result=bsp
+case 1448 bsp2mesh result=mesh faces=16 verts=48 clusters=1 vfnv=520732f1 ffnv=564115ab cl=16 mt=0
+case 1449 cube result=mesh faces=10 verts=32 clusters=1 vfnv=d4adb885 ffnv=ff2aa8ad cl=10 mt=0
+case 1450 transform result=mesh faces=10 verts=32 clusters=1 vfnv=58e48b76 ffnv=ff2aa8ad cl=10 mt=0
+case 1451 bspfrom result=bsp
+case 1452 bslice result=bsp
+case 1453 bslice result=bsp
+case 1454 bsp2mesh result=mesh faces=3636 verts=8897 clusters=5 vfnv=9b3c49fe ffnv=ec42bad8 cl=725,683,684,796,748 mt=0,0,0,0,0
+case 1455 cube result=mesh faces=24 verts=54 clusters=1 vfnv=af7abfe1 ffnv=17348d35 cl=24 mt=0
+case 1456 selrand result=mesh faces=24 verts=54 clusters=1 vfnv=5557906e ffnv=ebf68e0b cl=24 mt=0
+case 1457 transform result=mesh faces=24 verts=54 clusters=1 vfnv=cbf55f58 ffnv=ebf68e0b cl=24 mt=0
+case 1458 bspfrom result=bsp
+case 1459 bsp2mesh result=mesh faces=330 verts=806 clusters=1 vfnv=bf708798 ffnv=0a375f6b cl=330 mt=0
+case 1460 multiply result=mesh faces=990 verts=2418 clusters=1 vfnv=5da1af97 ffnv=31f723f4 cl=990 mt=0
+case 1461 setmat result=mesh faces=990 verts=2418 clusters=2 vfnv=5da1af97 ffnv=b48ccfd8 cl=0,990 mt=0,1
+case 1462 cube result=mesh faces=10 verts=32 clusters=1 vfnv=1df76449 ffnv=8c087615 cl=10 mt=0
+case 1463 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=dbe3f79e ffnv=104417f5 cl=10 mt=0
+case 1464 transform result=mesh faces=10 verts=32 clusters=1 vfnv=51b74a71 ffnv=104417f5 cl=10 mt=0
+case 1465 bspfrom result=bsp
+case 1466 bslice result=bsp
+case 1467 bslice result=bsp
+case 1468 bsp2mesh result=mesh faces=2374 verts=5688 clusters=3 vfnv=5c70ec78 ffnv=4518651b cl=798,793,783 mt=0,0,0
+case 1469 grid result=mesh faces=3 verts=8 clusters=1 vfnv=b297c69d ffnv=32eaf3f1 cl=3 mt=0
+case 1470 selrand result=mesh faces=3 verts=8 clusters=1 vfnv=2bc27687 ffnv=a1ab2eae cl=3 mt=0
+case 1471 transform result=mesh faces=3 verts=8 clusters=1 vfnv=0edd5c91 ffnv=a1ab2eae cl=3 mt=0
+case 1472 bspfrom result=bsp
+case 1473 bslice result=bsp
+case 1474 bsp2mesh result=mesh faces=6726 verts=18239 clusters=12 vfnv=709c6ae5 ffnv=fa7d49e6 cl=595,583,639,584,601,586,530,606,634,594,586,188 mt=0,0,0,0,0,0,0,0,0,0,0,0
+case 1475 multiply result=mesh faces=20178 verts=54717 clusters=1 vfnv=bcf6e95d ffnv=c6ec7e4f cl=20178 mt=0
+case 1476 grid result=mesh faces=3 verts=8 clusters=1 vfnv=43a4dd15 ffnv=32eaf3f1 cl=3 mt=0
+case 1477 selrand result=mesh faces=3 verts=8 clusters=1 vfnv=c329a2cc ffnv=0b27b42e cl=3 mt=0
+case 1478 transform result=mesh faces=3 verts=8 clusters=1 vfnv=8d5dc3ad ffnv=0b27b42e cl=3 mt=0
+case 1479 bspfrom result=bsp
+case 1480 bsp2mesh result=mesh faces=22 verts=56 clusters=1 vfnv=ae42c3d2 ffnv=a7fd8c47 cl=22 mt=0
+case 1481 cube result=mesh faces=6 verts=24 clusters=1 vfnv=4f5245bd ffnv=707b0ba5 cl=6 mt=0
+case 1482 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=f9d641f1 ffnv=61ebfb85 cl=12 mt=0
+case 1483 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=65dbfb90 ffnv=f12e6a85 cl=12 mt=0
+case 1484 transform result=mesh faces=12 verts=48 clusters=1 vfnv=e7537954 ffnv=f12e6a85 cl=12 mt=0
+case 1485 bspfrom result=error
+case 1486 bslice unknown
+case 1487 bslice unknown
+case 1488 bsp2mesh unknown
+case 1489 grid result=mesh faces=9 verts=16 clusters=1 vfnv=414982f1 ffnv=467e5551 cl=9 mt=0
+case 1490 bspfrom result=bsp
+case 1491 bslice result=bsp
+case 1492 bslice result=bsp
+case 1493 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1494 cube result=mesh faces=10 verts=32 clusters=1 vfnv=31a89d69 ffnv=a95847c5 cl=10 mt=0
+case 1495 bspfrom result=bsp
+case 1496 bslice result=bsp
+case 1497 bsp2mesh result=mesh faces=8535 verts=22411 clusters=13 vfnv=28961675 ffnv=d1028a5a cl=576,631,680,777,680,612,600,728,757,708,649,734,403 mt=0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1498 cube result=mesh faces=10 verts=32 clusters=1 vfnv=0aff6705 ffnv=8c087615 cl=10 mt=0
+case 1499 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=59bf3e72 ffnv=4bf7c9f5 cl=10 mt=0
+case 1500 transform result=mesh faces=10 verts=32 clusters=1 vfnv=214dc487 ffnv=4bf7c9f5 cl=10 mt=0
+case 1501 bspfrom result=bsp
+case 1502 bslice result=bsp
+case 1503 bsp2mesh result=mesh faces=117 verts=306 clusters=1 vfnv=b48a2909 ffnv=7af7a921 cl=117 mt=0
+case 1504 multiply result=mesh faces=351 verts=918 clusters=1 vfnv=8240b4e9 ffnv=1f1bcd2d cl=351 mt=0
+case 1505 cube result=mesh faces=24 verts=54 clusters=1 vfnv=718e4151 ffnv=17348d35 cl=24 mt=0
+case 1506 transform result=mesh faces=24 verts=54 clusters=1 vfnv=85e1f1dd ffnv=6e812e15 cl=24 mt=0
+case 1507 bspfrom result=bsp
+case 1508 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=7e94fb2d ffnv=209ced85 cl=6 mt=0
+case 1509 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=e06435fe ffnv=027de445 cl=18 mt=0
+case 1510 grid result=mesh faces=3 verts=8 clusters=1 vfnv=43a4dd15 ffnv=32eaf3f1 cl=3 mt=0
+case 1511 bspfrom result=bsp
+case 1512 bslice result=bsp
+case 1513 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1514 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1515 grid result=mesh faces=3 verts=8 clusters=1 vfnv=58693a9d ffnv=32eaf3f1 cl=3 mt=0
+case 1516 bspfrom result=bsp
+case 1517 bslice result=bsp
+case 1518 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1519 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1520 cube result=mesh faces=10 verts=32 clusters=1 vfnv=95c594d9 ffnv=a95847c5 cl=10 mt=0
+case 1521 bspfrom result=bsp
+case 1522 bslice result=bsp
+case 1523 bslice result=bsp
+case 1524 bsp2mesh result=mesh faces=31 verts=78 clusters=1 vfnv=29f4b9a9 ffnv=376051f6 cl=31 mt=0
+case 1525 multiply result=mesh faces=93 verts=234 clusters=1 vfnv=2e50cd01 ffnv=371643da cl=93 mt=0
+case 1526 cube result=mesh faces=16 verts=42 clusters=1 vfnv=79fb4479 ffnv=efc0c3b5 cl=16 mt=0
+case 1527 bspfrom result=bsp
+case 1528 bslice result=bsp
+case 1529 bsp2mesh result=mesh faces=12 verts=48 clusters=1 vfnv=813d5bc5 ffnv=03cb8045 cl=12 mt=0
+case 1530 cube result=mesh faces=10 verts=32 clusters=1 vfnv=0c7af711 ffnv=8c087615 cl=10 mt=0
+case 1531 bspfrom result=bsp
+case 1532 bslice result=bsp
+case 1533 bslice result=bsp
+case 1534 bsp2mesh result=mesh faces=1786 verts=4416 clusters=3 vfnv=532dc610 ffnv=7f33549a cl=684,732,370 mt=0,0,0
+case 1535 multiply result=mesh faces=5358 verts=13248 clusters=1 vfnv=421db1bf ffnv=2a5f3db1 cl=5358 mt=0
+case 1536 setmat result=mesh faces=5358 verts=13248 clusters=2 vfnv=421db1bf ffnv=e5a8b4ed cl=0,5358 mt=0,3
+case 1537 cube result=mesh faces=6 verts=24 clusters=1 vfnv=b26138ed ffnv=707b0ba5 cl=6 mt=0
+case 1538 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=59b1560d ffnv=17028165 cl=18 mt=0
+case 1539 bspfrom result=bsp
+case 1540 bslice result=bsp
+case 1541 bslice result=bsp
+case 1542 bsp2mesh result=mesh faces=891 verts=2196 clusters=2 vfnv=c3e77691 ffnv=7388ed8f cl=725,166 mt=0,0
+case 1543 multiply result=mesh faces=2673 verts=6588 clusters=1 vfnv=aa3a5432 ffnv=74296827 cl=2673 mt=0
+case 1544 setmat result=mesh faces=2673 verts=6588 clusters=1 vfnv=aa3a5432 ffnv=74296827 cl=2673 mt=1
+case 1545 cube result=mesh faces=6 verts=24 clusters=1 vfnv=9a76c821 ffnv=707b0ba5 cl=6 mt=0
+case 1546 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=f8371209 ffnv=17028165 cl=18 mt=0
+case 1547 bspfrom result=bsp
+case 1548 bslice result=bsp
+case 1549 bslice result=bsp
+case 1550 bsp2mesh result=mesh faces=11230 verts=27198 clusters=15 vfnv=1f858abd ffnv=5acd844c cl=729,755,795,702,814,745,803,810,733,779,758,752,793,758,504 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1551 cube result=mesh faces=6 verts=24 clusters=1 vfnv=fd0aae8d ffnv=707b0ba5 cl=6 mt=0
+case 1552 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=5d2085d9 ffnv=17028165 cl=18 mt=0
+case 1553 transform result=mesh faces=18 verts=72 clusters=1 vfnv=76c84e89 ffnv=17028165 cl=18 mt=0
+case 1554 bspfrom result=bsp
+case 1555 bslice result=bsp
+case 1556 bsp2mesh result=mesh faces=322 verts=918 clusters=1 vfnv=b4ea38f1 ffnv=e8faf14e cl=322 mt=0
+case 1557 setmat result=mesh faces=322 verts=918 clusters=2 vfnv=b4ea38f1 ffnv=1ddc1ad6 cl=0,322 mt=0,1
+case 1558 cube result=mesh faces=16 verts=42 clusters=1 vfnv=20ee7660 ffnv=ae3620bd cl=16 mt=0
+case 1559 transform result=mesh faces=16 verts=42 clusters=1 vfnv=97d30fb4 ffnv=ae3620bd cl=16 mt=0
+case 1560 bspfrom result=bsp
+case 1561 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=736b5d3d ffnv=209ced85 cl=6 mt=0
+case 1562 cube result=mesh faces=16 verts=42 clusters=1 vfnv=eed0524c ffnv=ae3620bd cl=16 mt=0
+case 1563 bspfrom result=bsp
+case 1564 bslice result=bsp
+case 1565 bslice result=bsp
+case 1566 bsp2mesh result=mesh faces=1953 verts=4558 clusters=3 vfnv=26678980 ffnv=a4334841 cl=776,900,277 mt=0,0,0
+case 1567 multiply result=mesh faces=1953 verts=4558 clusters=1 vfnv=26678980 ffnv=39bcda1f cl=1953 mt=0
+case 1568 cube result=mesh faces=16 verts=42 clusters=1 vfnv=30933bf9 ffnv=efc0c3b5 cl=16 mt=0
+case 1569 transform result=mesh faces=16 verts=42 clusters=1 vfnv=fe86bed7 ffnv=efc0c3b5 cl=16 mt=0
+case 1570 bspfrom result=bsp
+case 1571 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=a86fba19 ffnv=209ced85 cl=6 mt=0
+case 1572 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=a0429dab ffnv=03cb8045 cl=12 mt=0
+case 1573 setmat result=mesh faces=12 verts=48 clusters=1 vfnv=a0429dab ffnv=03cb8045 cl=12 mt=3
+case 1574 cube result=mesh faces=24 verts=54 clusters=1 vfnv=69846af9 ffnv=17348d35 cl=24 mt=0
+case 1575 bspfrom result=bsp
+case 1576 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=b0220185 ffnv=209ced85 cl=6 mt=0
+case 1577 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=a48137e1 ffnv=027de445 cl=18 mt=0
+case 1578 grid result=mesh faces=2 verts=6 clusters=1 vfnv=e881c678 ffnv=04b6a4e5 cl=2 mt=0
+case 1579 bspfrom result=bsp
+case 1580 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1581 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1582 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=3
+case 1583 cube result=mesh faces=6 verts=24 clusters=1 vfnv=28444a25 ffnv=707b0ba5 cl=6 mt=0
+case 1584 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=e516477d ffnv=61ebfb85 cl=12 mt=0
+case 1585 transform result=mesh faces=12 verts=48 clusters=1 vfnv=937342a3 ffnv=ba45e385 cl=12 mt=0
+case 1586 bspfrom result=bsp
+case 1587 bslice result=bsp
+case 1588 bsp2mesh result=mesh faces=2372 verts=5616 clusters=3 vfnv=be84cf72 ffnv=c9813cc0 cl=798,847,727 mt=0,0,0
+case 1589 multiply result=mesh faces=7116 verts=16848 clusters=1 vfnv=37efab79 ffnv=fae54c22 cl=7116 mt=0
+case 1590 setmat result=mesh faces=7116 verts=16848 clusters=1 vfnv=37efab79 ffnv=fae54c22 cl=7116 mt=1
+case 1591 cube result=mesh faces=24 verts=54 clusters=1 vfnv=673b0f0d ffnv=17348d35 cl=24 mt=0
+case 1592 transform result=mesh faces=24 verts=54 clusters=1 vfnv=7725f46b ffnv=17348d35 cl=24 mt=0
+case 1593 bspfrom result=bsp
+case 1594 bslice result=bsp
+case 1595 bslice result=bsp
+case 1596 bsp2mesh result=mesh faces=1707 verts=4176 clusters=3 vfnv=13abc5fe ffnv=a976ff75 cl=737,803,167 mt=0,0,0
+case 1597 cube result=mesh faces=6 verts=24 clusters=1 vfnv=04ca5b85 ffnv=707b0ba5 cl=6 mt=0
+case 1598 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=09f62c39 ffnv=61ebfb85 cl=12 mt=0
+case 1599 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=88026f21 ffnv=b6928ac5 cl=12 mt=0
+case 1600 transform result=mesh faces=12 verts=48 clusters=1 vfnv=0e0b8594 ffnv=bbc7ec85 cl=12 mt=0
+case 1601 bspfrom result=bsp
+case 1602 bsp2mesh result=mesh faces=388 verts=950 clusters=1 vfnv=050a5551 ffnv=f4c9d5fd cl=388 mt=0
+case 1603 multiply result=mesh faces=776 verts=1900 clusters=1 vfnv=c1b3ac00 ffnv=c9b01eab cl=776 mt=0
+case 1604 grid result=mesh faces=3 verts=8 clusters=1 vfnv=1f593495 ffnv=7ad74c31 cl=3 mt=0
+case 1605 bspfrom result=bsp
+case 1606 bslice result=bsp
+case 1607 bslice result=bsp
+case 1608 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1609 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1610 cube result=mesh faces=6 verts=24 clusters=1 vfnv=bd952c55 ffnv=707b0ba5 cl=6 mt=0
+case 1611 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=391d174d ffnv=61ebfb85 cl=12 mt=0
+case 1612 transform result=mesh faces=12 verts=48 clusters=1 vfnv=0e3d5343 ffnv=61ebfb85 cl=12 mt=0
+case 1613 bspfrom result=bsp
+case 1614 bsp2mesh result=mesh faces=36 verts=144 clusters=1 vfnv=ce3c8c42 ffnv=fa67bcc5 cl=36 mt=0
+case 1615 multiply result=mesh faces=36 verts=144 clusters=1 vfnv=ce3c8c42 ffnv=fa67bcc5 cl=36 mt=0
+case 1616 cube result=mesh faces=6 verts=24 clusters=1 vfnv=a993601d ffnv=707b0ba5 cl=6 mt=0
+case 1617 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=9d5b9885 ffnv=17028165 cl=18 mt=0
+case 1618 bspfrom result=bsp
+case 1619 bslice result=bsp
+case 1620 bsp2mesh result=mesh faces=12442 verts=29638 clusters=16 vfnv=3e137257 ffnv=0a74de88 cl=708,873,730,813,921,834,805,828,760,846,743,811,747,757,807,459 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1621 multiply result=mesh faces=37326 verts=88914 clusters=1 vfnv=f62f5550 ffnv=8bfc9885 cl=37326 mt=0
+case 1622 setmat result=mesh faces=37326 verts=88914 clusters=1 vfnv=f62f5550 ffnv=8bfc9885 cl=37326 mt=2
+case 1623 cube result=mesh faces=16 verts=42 clusters=1 vfnv=1ef9b1e0 ffnv=4c0aeab5 cl=16 mt=0
+case 1624 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=75019569 ffnv=e72fcf95 cl=16 mt=0
+case 1625 transform result=mesh faces=16 verts=42 clusters=1 vfnv=10308587 ffnv=e72fcf95 cl=16 mt=0
+case 1626 bspfrom result=bsp
+case 1627 bslice result=bsp
+case 1628 bslice result=bsp
+case 1629 bsp2mesh result=mesh faces=322 verts=796 clusters=1 vfnv=f17f6f79 ffnv=0a049db3 cl=322 mt=0
+case 1630 multiply result=mesh faces=966 verts=2388 clusters=1 vfnv=7d63ad89 ffnv=236c9ff3 cl=966 mt=0
+case 1631 setmat result=mesh faces=966 verts=2388 clusters=1 vfnv=7d63ad89 ffnv=236c9ff3 cl=966 mt=3
+case 1632 cube result=mesh faces=6 verts=24 clusters=1 vfnv=e57402e9 ffnv=707b0ba5 cl=6 mt=0
+case 1633 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=d20eced1 ffnv=61ebfb85 cl=12 mt=0
+case 1634 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=ef7b72b5 ffnv=f6185c45 cl=12 mt=0
+case 1635 transform result=mesh faces=12 verts=48 clusters=1 vfnv=1ede42e2 ffnv=f6185c45 cl=12 mt=0
+case 1636 bspfrom result=bsp
+case 1637 bsp2mesh result=mesh faces=702 verts=1706 clusters=1 vfnv=8f62b88d ffnv=d6dbbc8a cl=702 mt=0
+case 1638 multiply result=mesh faces=2106 verts=5118 clusters=1 vfnv=5ca229a6 ffnv=b6a84967 cl=2106 mt=0
+case 1639 cube result=mesh faces=6 verts=24 clusters=1 vfnv=6221c219 ffnv=707b0ba5 cl=6 mt=0
+case 1640 bspfrom result=bsp
+case 1641 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=de45ecd5 ffnv=209ced85 cl=6 mt=0
+case 1642 cube result=mesh faces=6 verts=24 clusters=1 vfnv=d9e5d031 ffnv=707b0ba5 cl=6 mt=0
+case 1643 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=4ad66409 ffnv=17028165 cl=18 mt=0
+case 1644 bspfrom result=bsp
+case 1645 bslice result=bsp
+case 1646 bslice result=bsp
+case 1647 bsp2mesh result=mesh faces=43 verts=126 clusters=1 vfnv=2cf779f6 ffnv=076b6936 cl=43 mt=0
+case 1648 grid result=mesh faces=9 verts=16 clusters=1 vfnv=910992d9 ffnv=467e5551 cl=9 mt=0
+case 1649 selrand result=mesh faces=9 verts=16 clusters=1 vfnv=0c8e27ce ffnv=dda8cfee cl=9 mt=0
+case 1650 transform result=mesh faces=9 verts=16 clusters=1 vfnv=82033c1c ffnv=dda8cfee cl=9 mt=0
+case 1651 bspfrom result=bsp
+case 1652 bslice result=bsp
+case 1653 bsp2mesh result=mesh faces=104 verts=272 clusters=1 vfnv=87205191 ffnv=43e3672c cl=104 mt=0
+case 1654 multiply result=mesh faces=208 verts=544 clusters=1 vfnv=521cf88d ffnv=c59183a5 cl=208 mt=0
+case 1655 cube result=mesh faces=16 verts=42 clusters=1 vfnv=4c62b9e9 ffnv=efc0c3b5 cl=16 mt=0
+case 1656 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=eeb57b46 ffnv=6936af55 cl=16 mt=0
+case 1657 transform result=mesh faces=16 verts=42 clusters=1 vfnv=4fc82922 ffnv=6936af55 cl=16 mt=0
+case 1658 bspfrom result=bsp
+case 1659 bslice result=bsp
+case 1660 bsp2mesh result=mesh faces=8997 verts=24153 clusters=14 vfnv=06ccd6a9 ffnv=fce42268 cl=563,694,672,638,572,627,716,672,627,642,637,678,664,595 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1661 grid result=mesh faces=3 verts=8 clusters=1 vfnv=b297c69d ffnv=32eaf3f1 cl=3 mt=0
+case 1662 bspfrom result=bsp
+case 1663 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1664 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=2
+case 1665 cube result=mesh faces=10 verts=32 clusters=1 vfnv=e6c36b05 ffnv=ff2aa8ad cl=10 mt=0
+case 1666 bspfrom result=bsp
+case 1667 bslice result=bsp
+case 1668 bslice result=bsp
+case 1669 bsp2mesh result=mesh faces=39 verts=102 clusters=1 vfnv=39511349 ffnv=49c8f97e cl=39 mt=0
+case 1670 multiply result=mesh faces=117 verts=306 clusters=1 vfnv=260e7099 ffnv=ec1a4fda cl=117 mt=0
+case 1671 setmat result=mesh faces=117 verts=306 clusters=2 vfnv=260e7099 ffnv=c6845a9b cl=0,117 mt=0,2
+case 1672 cube result=mesh faces=10 verts=32 clusters=1 vfnv=1d357615 ffnv=8c087615 cl=10 mt=0
+case 1673 bspfrom result=bsp
+case 1674 bslice result=bsp
+case 1675 bsp2mesh result=mesh faces=1374 verts=3583 clusters=3 vfnv=6cd8c29a ffnv=c178e9a1 cl=658,624,92 mt=0,0,0
+case 1676 setmat result=mesh faces=1374 verts=3583 clusters=6 vfnv=6cd8c29a ffnv=9156ea41 cl=0,0,0,658,624,92 mt=0,0,0,1,1,1
+case 1677 cube result=mesh faces=10 verts=32 clusters=1 vfnv=d9899cf5 ffnv=8c087615 cl=10 mt=0
+case 1678 bspfrom result=bsp
+case 1679 bslice result=bsp
+case 1680 bslice result=bsp
+case 1681 bsp2mesh result=mesh faces=1828 verts=4498 clusters=3 vfnv=77806d06 ffnv=aebfd56e cl=695,777,356 mt=0,0,0
+case 1682 cube result=mesh faces=10 verts=32 clusters=1 vfnv=f6eac1e5 ffnv=ff2aa8ad cl=10 mt=0
+case 1683 bspfrom result=bsp
+case 1684 bslice result=bsp
+case 1685 bsp2mesh result=mesh faces=32 verts=72 clusters=1 vfnv=7900b649 ffnv=18f805cf cl=32 mt=0
+case 1686 multiply result=mesh faces=96 verts=216 clusters=1 vfnv=8d8b2e81 ffnv=58fb111f cl=96 mt=0
+case 1687 cube result=mesh faces=6 verts=24 clusters=1 vfnv=e4f084e5 ffnv=707b0ba5 cl=6 mt=0
+case 1688 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=588dd481 ffnv=17028165 cl=18 mt=0
+case 1689 bspfrom result=bsp
+case 1690 bsp2mesh result=mesh faces=66 verts=264 clusters=1 vfnv=038d6bed ffnv=757b37c5 cl=66 mt=0
+case 1691 cube result=mesh faces=6 verts=24 clusters=1 vfnv=434fbdb5 ffnv=707b0ba5 cl=6 mt=0
+case 1692 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=c5d8eaa9 ffnv=17028165 cl=18 mt=0
+case 1693 bspfrom result=bsp
+case 1694 bsp2mesh result=mesh faces=78 verts=312 clusters=1 vfnv=96a09ad9 ffnv=ead4b505 cl=78 mt=0
+case 1695 cube result=mesh faces=10 verts=32 clusters=1 vfnv=45177e95 ffnv=ff2aa8ad cl=10 mt=0
+case 1696 bspfrom result=bsp
+case 1697 bslice result=bsp
+case 1698 bsp2mesh result=mesh faces=9925 verts=24952 clusters=15 vfnv=9ecd3f5f ffnv=9c583160 cl=636,700,700,758,619,686,734,710,639,721,714,729,652,725,202 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1699 multiply result=mesh faces=19850 verts=49904 clusters=1 vfnv=d9fa2c01 ffnv=dd6c578e cl=19850 mt=0
+case 1700 setmat result=mesh faces=19850 verts=49904 clusters=2 vfnv=d9fa2c01 ffnv=a912bbd2 cl=0,19850 mt=0,2
+case 1701 cube result=mesh faces=16 verts=42 clusters=1 vfnv=a2f6bc28 ffnv=4c0aeab5 cl=16 mt=0
+case 1702 bspfrom result=bsp
+case 1703 bslice result=bsp
+case 1704 bsp2mesh result=mesh faces=2643 verts=6813 clusters=4 vfnv=3cb871ba ffnv=8a72fe46 cl=698,725,699,521 mt=0,0,0,0
+case 1705 grid result=mesh faces=3 verts=8 clusters=1 vfnv=7ca5e69d ffnv=32eaf3f1 cl=3 mt=0
+case 1706 bspfrom result=bsp
+case 1707 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1708 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=3
+case 1709 cube result=mesh faces=6 verts=24 clusters=1 vfnv=876fdc49 ffnv=707b0ba5 cl=6 mt=0
+case 1710 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=24cf8ebd ffnv=17028165 cl=18 mt=0
+case 1711 bspfrom result=bsp
+case 1712 bsp2mesh result=mesh faces=78 verts=312 clusters=1 vfnv=8421e428 ffnv=ead4b505 cl=78 mt=0
+case 1713 cube result=mesh faces=10 verts=32 clusters=1 vfnv=d809f02d ffnv=a95847c5 cl=10 mt=0
+case 1714 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=56784994 ffnv=a958545a cl=10 mt=0
+case 1715 transform result=mesh faces=10 verts=32 clusters=1 vfnv=f20bd3d8 ffnv=c7ef46da cl=10 mt=0
+case 1716 bspfrom result=bsp
+case 1717 bslice result=bsp
+case 1718 bsp2mesh result=mesh faces=1198 verts=3106 clusters=2 vfnv=f3b90277 ffnv=e3066a8f cl=663,535 mt=0,0
+case 1719 multiply result=mesh faces=3594 verts=9318 clusters=1 vfnv=7eba8b2d ffnv=0390ac56 cl=3594 mt=0
+case 1720 cube result=mesh faces=10 verts=32 clusters=1 vfnv=1603b479 ffnv=a95847c5 cl=10 mt=0
+case 1721 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=0a02a4d3 ffnv=bdf2e085 cl=10 mt=0
+case 1722 transform result=mesh faces=10 verts=32 clusters=1 vfnv=c66e9535 ffnv=bdf2e085 cl=10 mt=0
+case 1723 bspfrom result=bsp
+case 1724 bslice result=bsp
+case 1725 bsp2mesh result=mesh faces=85 verts=256 clusters=1 vfnv=4c98c995 ffnv=82715d7f cl=85 mt=0
+case 1726 multiply result=mesh faces=255 verts=768 clusters=1 vfnv=069c402e ffnv=d9ba7d47 cl=255 mt=0
+case 1727 grid result=mesh faces=4 verts=9 clusters=1 vfnv=670ad7e8 ffnv=ac5f5649 cl=4 mt=0
+case 1728 bspfrom result=bsp
+case 1729 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1730 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1731 cube result=mesh faces=6 verts=24 clusters=1 vfnv=1904ce29 ffnv=707b0ba5 cl=6 mt=0
+case 1732 selrand result=mesh faces=6 verts=24 clusters=1 vfnv=e343fd5f ffnv=e008437b cl=6 mt=0
+case 1733 transform result=mesh faces=6 verts=24 clusters=1 vfnv=8772740c ffnv=e008437b cl=6 mt=0
+case 1734 bspfrom result=bsp
+case 1735 bslice result=bsp
+case 1736 bslice result=bsp
+case 1737 bsp2mesh result=mesh faces=123 verts=356 clusters=1 vfnv=a6bfbcad ffnv=551d3425 cl=123 mt=0
+case 1738 multiply result=mesh faces=246 verts=712 clusters=1 vfnv=884965cc ffnv=64361f55 cl=246 mt=0
+case 1739 cube result=mesh faces=6 verts=24 clusters=1 vfnv=5da99051 ffnv=707b0ba5 cl=6 mt=0
+case 1740 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=dcac2f8d ffnv=61ebfb85 cl=12 mt=0
+case 1741 transform result=mesh faces=12 verts=48 clusters=1 vfnv=21c6e689 ffnv=61ebfb85 cl=12 mt=0
+case 1742 bspfrom result=bsp
+case 1743 bslice result=bsp
+case 1744 bslice result=bsp
+case 1745 bsp2mesh result=mesh faces=1748 verts=4233 clusters=3 vfnv=4a755ed2 ffnv=1caec8ac cl=770,729,249 mt=0,0,0
+case 1746 grid result=mesh faces=2 verts=6 clusters=1 vfnv=7f49f4c8 ffnv=374c6f01 cl=2 mt=0
+case 1747 selrand result=mesh faces=2 verts=6 clusters=1 vfnv=3f94699b ffnv=71fb5920 cl=2 mt=0
+case 1748 transform result=mesh faces=2 verts=6 clusters=1 vfnv=a11ca3ce ffnv=71fb5920 cl=2 mt=0
+case 1749 bspfrom result=bsp
+case 1750 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1751 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=1
+case 1752 cube result=mesh faces=6 verts=24 clusters=1 vfnv=2599b405 ffnv=707b0ba5 cl=6 mt=0
+case 1753 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=aff0b67d ffnv=17028165 cl=18 mt=0
+case 1754 transform result=mesh faces=18 verts=72 clusters=1 vfnv=fb042a81 ffnv=17028165 cl=18 mt=0
+case 1755 bspfrom result=bsp
+case 1756 bslice result=bsp
+case 1757 bslice result=bsp
+case 1758 bsp2mesh result=mesh faces=2326 verts=5910 clusters=4 vfnv=d4201346 ffnv=231fbed2 cl=681,703,765,177 mt=0,0,0,0
+case 1759 setmat result=mesh faces=2326 verts=5910 clusters=4 vfnv=d4201346 ffnv=231fbed2 cl=681,703,765,177 mt=3,3,3,3
+case 1760 cube result=mesh faces=10 verts=32 clusters=1 vfnv=176bac1d ffnv=a95847c5 cl=10 mt=0
+case 1761 bspfrom result=bsp
+case 1762 bslice result=bsp
+case 1763 bslice result=bsp
+case 1764 bsp2mesh result=mesh faces=12207 verts=28332 clusters=15 vfnv=216e9490 ffnv=0843ab0e cl=819,848,806,852,801,863,799,863,968,818,785,921,868,922,274 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1765 setmat result=mesh faces=12207 verts=28332 clusters=30 vfnv=216e9490 ffnv=ab92af7b cl=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,819,848,806,852,801,863,799,863,968,818,785,921,868,922,274 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+case 1766 cube result=mesh faces=10 verts=32 clusters=1 vfnv=eaaa9675 ffnv=ff2aa8ad cl=10 mt=0
+case 1767 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=34ffa5de ffnv=4ea84bec cl=10 mt=0
+case 1768 transform result=mesh faces=10 verts=32 clusters=1 vfnv=72e5bd3f ffnv=ab0efbec cl=10 mt=0
+case 1769 bspfrom result=bsp
+case 1770 bsp2mesh result=mesh faces=184 verts=478 clusters=1 vfnv=bc520689 ffnv=4e6e30cf cl=184 mt=0
+case 1771 cube result=mesh faces=6 verts=24 clusters=1 vfnv=f7008e15 ffnv=707b0ba5 cl=6 mt=0
+case 1772 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=b463cbbd ffnv=17028165 cl=18 mt=0
+case 1773 bspfrom result=bsp
+case 1774 bslice result=bsp
+case 1775 bsp2mesh result=mesh faces=114 verts=348 clusters=1 vfnv=856f99fe ffnv=6eca3f50 cl=114 mt=0
+case 1776 cube result=mesh faces=16 verts=42 clusters=1 vfnv=8c1f9ee1 ffnv=efc0c3b5 cl=16 mt=0
+case 1777 transform result=mesh faces=16 verts=42 clusters=1 vfnv=d1924791 ffnv=efc0c3b5 cl=16 mt=0
+case 1778 bspfrom result=bsp
+case 1779 bslice result=bsp
+case 1780 bslice result=bsp
+case 1781 bsp2mesh result=mesh faces=1758 verts=4304 clusters=3 vfnv=1fb4698e ffnv=255284cf cl=717,746,295 mt=0,0,0
+case 1782 multiply result=mesh faces=5274 verts=12912 clusters=1 vfnv=89932d32 ffnv=7c1f9a7d cl=5274 mt=0
+case 1783 cube result=mesh faces=16 verts=42 clusters=1 vfnv=7220d0f9 ffnv=efc0c3b5 cl=16 mt=0
+case 1784 bspfrom result=bsp
+case 1785 bslice result=bsp
+case 1786 bsp2mesh result=mesh faces=23 verts=54 clusters=1 vfnv=22b6d955 ffnv=da15c07f cl=23 mt=0
+case 1787 multiply result=mesh faces=46 verts=108 clusters=1 vfnv=a38cfe31 ffnv=641afea9 cl=46 mt=0
+case 1788 cube result=mesh faces=6 verts=24 clusters=1 vfnv=dee8d35d ffnv=707b0ba5 cl=6 mt=0
+case 1789 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=ce694df9 ffnv=17028165 cl=18 mt=0
+case 1790 bspfrom result=bsp
+case 1791 bsp2mesh result=mesh faces=78 verts=312 clusters=1 vfnv=2d1310e4 ffnv=ead4b505 cl=78 mt=0
+case 1792 cube result=mesh faces=16 verts=42 clusters=1 vfnv=6cf896c8 ffnv=ae3620bd cl=16 mt=0
+case 1793 bspfrom result=bsp
+case 1794 bslice result=bsp
+case 1795 bslice result=bsp
+case 1796 bsp2mesh result=mesh faces=2007 verts=4776 clusters=3 vfnv=2fae1776 ffnv=6e4b25f2 cl=793,873,341 mt=0,0,0
+case 1797 multiply result=mesh faces=6021 verts=14328 clusters=1 vfnv=deac8e67 ffnv=8924cd89 cl=6021 mt=0
+case 1798 grid result=mesh faces=6 verts=16 clusters=1 vfnv=ab30c665 ffnv=e82eaea5 cl=6 mt=0
+case 1799 bspfrom result=bsp
+case 1800 bslice result=bsp
+case 1801 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1802 cube result=mesh faces=16 verts=42 clusters=1 vfnv=5f3fe804 ffnv=4c0aeab5 cl=16 mt=0
+case 1803 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=cb9f25c9 ffnv=48588814 cl=16 mt=0
+case 1804 transform result=mesh faces=16 verts=42 clusters=1 vfnv=cb9f25c9 ffnv=48588814 cl=16 mt=0
+case 1805 bspfrom result=bsp
+case 1806 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=40483385 ffnv=209ced85 cl=6 mt=0
+case 1807 cube result=mesh faces=6 verts=24 clusters=1 vfnv=012b239d ffnv=707b0ba5 cl=6 mt=0
+case 1808 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=3555111d ffnv=17028165 cl=18 mt=0
+case 1809 transform result=mesh faces=18 verts=72 clusters=1 vfnv=f02c1163 ffnv=f99b2ce5 cl=18 mt=0
+case 1810 bspfrom result=bsp
+case 1811 bslice result=bsp
+case 1812 bsp2mesh result=mesh faces=229 verts=660 clusters=1 vfnv=0ccbef2c ffnv=0c626e29 cl=229 mt=0
+case 1813 cube result=mesh faces=10 verts=32 clusters=1 vfnv=b24b857d ffnv=8c087615 cl=10 mt=0
+case 1814 bspfrom result=bsp
+case 1815 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=9239d085 ffnv=209ced85 cl=6 mt=0
+case 1816 cube result=mesh faces=10 verts=32 clusters=1 vfnv=d9737631 ffnv=8c087615 cl=10 mt=0
+case 1817 bspfrom result=bsp
+case 1818 bslice result=bsp
+case 1819 bsp2mesh result=mesh faces=53 verts=120 clusters=1 vfnv=170125ba ffnv=ce3d365c cl=53 mt=0
+case 1820 multiply result=mesh faces=53 verts=120 clusters=1 vfnv=e46d6a6a ffnv=ce3d365c cl=53 mt=0
+case 1821 grid result=mesh faces=6 verts=12 clusters=1 vfnv=7d4023a1 ffnv=0eee22c5 cl=6 mt=0
+case 1822 bspfrom result=bsp
+case 1823 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1824 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1825 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=3
+case 1826 grid result=mesh faces=1 verts=4 clusters=1 vfnv=a0dcca35 ffnv=761a6c91 cl=1 mt=0
+case 1827 transform result=mesh faces=1 verts=4 clusters=1 vfnv=65cbe5ad ffnv=761a6c91 cl=1 mt=0
+case 1828 bspfrom result=bsp
+case 1829 bslice result=bsp
+case 1830 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1831 cube result=mesh faces=16 verts=42 clusters=1 vfnv=2a4b11bc ffnv=ae3620bd cl=16 mt=0
+case 1832 bspfrom result=bsp
+case 1833 bslice result=bsp
+case 1834 bsp2mesh result=mesh faces=1934 verts=4584 clusters=3 vfnv=1ad85bbe ffnv=e47dc85b cl=823,840,271 mt=0,0,0
+case 1835 multiply result=mesh faces=5802 verts=13752 clusters=1 vfnv=b572e9ac ffnv=ee43cc7e cl=5802 mt=0
+case 1836 cube result=mesh faces=10 verts=32 clusters=1 vfnv=5a4963cd ffnv=a95847c5 cl=10 mt=0
+case 1837 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=f4bed038 ffnv=80e915c5 cl=10 mt=0
+case 1838 transform result=mesh faces=10 verts=32 clusters=1 vfnv=5749093d ffnv=80e915c5 cl=10 mt=0
+case 1839 bspfrom result=bsp
+case 1840 bslice result=bsp
+case 1841 bsp2mesh result=mesh faces=200 verts=554 clusters=1 vfnv=3333d10d ffnv=a9e8ef90 cl=200 mt=0
+case 1842 multiply result=mesh faces=400 verts=1108 clusters=1 vfnv=8f32f0b5 ffnv=47634c20 cl=400 mt=0
+case 1843 setmat result=mesh faces=400 verts=1108 clusters=1 vfnv=8f32f0b5 ffnv=47634c20 cl=400 mt=3
+case 1844 cube result=mesh faces=10 verts=32 clusters=1 vfnv=969643bd ffnv=a95847c5 cl=10 mt=0
+case 1845 transform result=mesh faces=10 verts=32 clusters=1 vfnv=220a7fb0 ffnv=a95847c5 cl=10 mt=0
+case 1846 bspfrom result=bsp
+case 1847 bslice result=bsp
+case 1848 bsp2mesh result=mesh faces=12 verts=48 clusters=1 vfnv=fb288ff3 ffnv=03cb8045 cl=12 mt=0
+case 1849 cube result=mesh faces=6 verts=24 clusters=1 vfnv=87a1c789 ffnv=707b0ba5 cl=6 mt=0
+case 1850 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=14376069 ffnv=17028165 cl=18 mt=0
+case 1851 transform result=mesh faces=18 verts=72 clusters=1 vfnv=88cd53bf ffnv=17028165 cl=18 mt=0
+case 1852 bspfrom result=bsp
+case 1853 bslice result=bsp
+case 1854 bsp2mesh result=mesh faces=75 verts=234 clusters=1 vfnv=c9aa7e46 ffnv=ec3b98f6 cl=75 mt=0
+case 1855 grid result=mesh faces=3 verts=8 clusters=1 vfnv=58693a9d ffnv=32eaf3f1 cl=3 mt=0
+case 1856 bspfrom result=bsp
+case 1857 bslice result=bsp
+case 1858 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1859 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1860 cube result=mesh faces=24 verts=54 clusters=1 vfnv=b8027b15 ffnv=17348d35 cl=24 mt=0
+case 1861 selrand result=mesh faces=24 verts=54 clusters=1 vfnv=954ce119 ffnv=0808a0f4 cl=24 mt=0
+case 1862 transform result=mesh faces=24 verts=54 clusters=1 vfnv=f17727c3 ffnv=897c12f4 cl=24 mt=0
+case 1863 bspfrom result=bsp
+case 1864 bsp2mesh result=mesh faces=789 verts=2012 clusters=2 vfnv=03f88c1e ffnv=de074d0c cl=730,59 mt=0,0
+case 1865 multiply result=mesh faces=1578 verts=4024 clusters=1 vfnv=dcafc1b8 ffnv=c80d5d4d cl=1578 mt=0
+case 1866 setmat result=mesh faces=1578 verts=4024 clusters=2 vfnv=dcafc1b8 ffnv=fa2219a1 cl=0,1578 mt=0,3
+case 1867 grid result=mesh faces=3 verts=8 clusters=1 vfnv=f0c4b0f5 ffnv=7ad74c31 cl=3 mt=0
+case 1868 bspfrom result=bsp
+case 1869 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1870 grid result=mesh faces=3 verts=8 clusters=1 vfnv=3416e595 ffnv=7ad74c31 cl=3 mt=0
+case 1871 selrand result=mesh faces=3 verts=8 clusters=1 vfnv=6d925458 ffnv=068d7e90 cl=3 mt=0
+case 1872 transform result=mesh faces=3 verts=8 clusters=1 vfnv=14417c04 ffnv=068d7e90 cl=3 mt=0
+case 1873 bspfrom result=bsp
+case 1874 bslice result=bsp
+case 1875 bsp2mesh result=mesh faces=209 verts=514 clusters=1 vfnv=3abfb367 ffnv=056bbe8f cl=209 mt=0
+case 1876 cube result=mesh faces=16 verts=42 clusters=1 vfnv=550a95d8 ffnv=ae3620bd cl=16 mt=0
+case 1877 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=ac8d80b5 ffnv=fab65dc2 cl=16 mt=0
+case 1878 transform result=mesh faces=16 verts=42 clusters=1 vfnv=3c44e952 ffnv=fab65dc2 cl=16 mt=0
+case 1879 bspfrom result=bsp
+case 1880 bslice result=bsp
+case 1881 bslice result=bsp
+case 1882 bsp2mesh result=mesh faces=3666 verts=9194 clusters=6 vfnv=24c012cd ffnv=5165bc6b cl=780,665,694,689,674,164 mt=0,0,0,0,0,0
+case 1883 cube result=mesh faces=6 verts=24 clusters=1 vfnv=de66b979 ffnv=707b0ba5 cl=6 mt=0
+case 1884 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=8808458d ffnv=17028165 cl=18 mt=0
+case 1885 bspfrom result=bsp
+case 1886 bslice result=bsp
+case 1887 bsp2mesh result=mesh faces=158 verts=490 clusters=1 vfnv=200b85cd ffnv=ba87a2d4 cl=158 mt=0
+case 1888 cube result=mesh faces=10 verts=32 clusters=1 vfnv=a04e09ad ffnv=8c087615 cl=10 mt=0
+case 1889 bspfrom result=bsp
+case 1890 bslice result=bsp
+case 1891 bsp2mesh result=mesh faces=1608 verts=3934 clusters=3 vfnv=35223a0c ffnv=ee81d3f5 cl=735,752,121 mt=0,0,0
+case 1892 cube result=mesh faces=16 verts=42 clusters=1 vfnv=b34961a0 ffnv=ae3620bd cl=16 mt=0
+case 1893 bspfrom result=bsp
+case 1894 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=384e6475 ffnv=209ced85 cl=6 mt=0
+case 1895 grid result=mesh faces=2 verts=6 clusters=1 vfnv=7f49f4c8 ffnv=374c6f01 cl=2 mt=0
+case 1896 bspfrom result=bsp
+case 1897 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1898 setmat result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=1
+case 1899 grid result=mesh faces=12 verts=24 clusters=1 vfnv=3528e60d ffnv=744d3325 cl=12 mt=0
+case 1900 transform result=mesh faces=12 verts=24 clusters=1 vfnv=7ae8dc25 ffnv=1679a425 cl=12 mt=0
+case 1901 bspfrom result=bsp
+case 1902 bsp2mesh result=mesh faces=5 verts=18 clusters=1 vfnv=0d5590ad ffnv=a073eb50 cl=5 mt=0
+case 1903 cube result=mesh faces=16 verts=42 clusters=1 vfnv=e1935d90 ffnv=ae3620bd cl=16 mt=0
+case 1904 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=e0f5e90e ffnv=0bbb71bd cl=16 mt=0
+case 1905 transform result=mesh faces=16 verts=42 clusters=1 vfnv=df360fdb ffnv=0bbb71bd cl=16 mt=0
+case 1906 bspfrom result=bsp
+case 1907 bslice result=bsp
+case 1908 bsp2mesh result=mesh faces=40 verts=130 clusters=1 vfnv=5393cbac ffnv=18cc5314 cl=40 mt=0
+case 1909 multiply result=mesh faces=120 verts=390 clusters=1 vfnv=4c7c3f62 ffnv=f8af9984 cl=120 mt=0
+case 1910 cube result=mesh faces=24 verts=54 clusters=1 vfnv=d51b58f9 ffnv=17348d35 cl=24 mt=0
+case 1911 selrand result=mesh faces=24 verts=54 clusters=1 vfnv=915665d7 ffnv=9d671575 cl=24 mt=0
+case 1912 transform result=mesh faces=24 verts=54 clusters=1 vfnv=05b9bced ffnv=9d671575 cl=24 mt=0
+case 1913 bspfrom result=bsp
+case 1914 bslice result=bsp
+case 1915 bslice result=bsp
+case 1916 bsp2mesh result=mesh faces=2843 verts=6641 clusters=4 vfnv=62dcb36d ffnv=7f476018 cl=866,993,778,206 mt=0,0,0,0
+case 1917 setmat result=mesh faces=2843 verts=6641 clusters=4 vfnv=62dcb36d ffnv=7f476018 cl=866,993,778,206 mt=3,3,3,3
+case 1918 cube result=mesh faces=6 verts=24 clusters=1 vfnv=2be3a459 ffnv=707b0ba5 cl=6 mt=0
+case 1919 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=c4183d2d ffnv=61ebfb85 cl=12 mt=0
+case 1920 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=44104f65 ffnv=b9bd2bbb cl=12 mt=0
+case 1921 transform result=mesh faces=12 verts=48 clusters=1 vfnv=7b0fa3c4 ffnv=b9bd2bbb cl=12 mt=0
+case 1922 bspfrom result=bsp
+case 1923 bslice result=bsp
+case 1924 bslice result=bsp
+case 1925 bsp2mesh result=mesh faces=525 verts=1416 clusters=1 vfnv=412a84ff ffnv=b8ae9df4 cl=525 mt=0
+case 1926 multiply result=mesh faces=1050 verts=2832 clusters=1 vfnv=8b9fb1dd ffnv=9e70c086 cl=1050 mt=0
+case 1927 cube result=mesh faces=6 verts=24 clusters=1 vfnv=5f1f0e59 ffnv=707b0ba5 cl=6 mt=0
+case 1928 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=6133a091 ffnv=17028165 cl=18 mt=0
+case 1929 bspfrom result=bsp
+case 1930 bsp2mesh result=mesh faces=84 verts=336 clusters=1 vfnv=c66042ee ffnv=fe6291e5 cl=84 mt=0
+case 1931 grid result=mesh faces=6 verts=16 clusters=1 vfnv=ab30c665 ffnv=e82eaea5 cl=6 mt=0
+case 1932 bspfrom result=bsp
+case 1933 bslice result=bsp
+case 1934 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1935 multiply result=mesh faces=0 verts=0 clusters=0 vfnv=811c9dc5 ffnv=811c9dc5 cl= mt=
+case 1936 cube result=mesh faces=16 verts=42 clusters=1 vfnv=83d525d1 ffnv=efc0c3b5 cl=16 mt=0
+case 1937 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=053d4bf4 ffnv=6ca8d10b cl=16 mt=0
+case 1938 transform result=mesh faces=16 verts=42 clusters=1 vfnv=35f6832c ffnv=6ca8d10b cl=16 mt=0
+case 1939 bspfrom result=bsp
+case 1940 bslice result=bsp
+case 1941 bsp2mesh result=mesh faces=1285 verts=3120 clusters=2 vfnv=a0404bdd ffnv=119f1ff1 cl=772,513 mt=0,0
+case 1942 cube result=mesh faces=6 verts=24 clusters=1 vfnv=16ac0ff5 ffnv=707b0ba5 cl=6 mt=0
+case 1943 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=116e4621 ffnv=61ebfb85 cl=12 mt=0
+case 1944 bspfrom result=bsp
+case 1945 bslice result=bsp
+case 1946 bslice result=bsp
+case 1947 bsp2mesh result=mesh faces=1030 verts=2883 clusters=2 vfnv=b2b861a9 ffnv=4ad05805 cl=590,440 mt=0,0
+case 1948 cube result=mesh faces=16 verts=42 clusters=1 vfnv=54831a80 ffnv=4c0aeab5 cl=16 mt=0
+case 1949 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=750715c2 ffnv=58e56bb4 cl=16 mt=0
+case 1950 transform result=mesh faces=16 verts=42 clusters=1 vfnv=bd267baa ffnv=58e56bb4 cl=16 mt=0
+case 1951 bspfrom result=bsp
+case 1952 bslice result=bsp
+case 1953 bslice result=bsp
+case 1954 bsp2mesh result=mesh faces=2621 verts=6312 clusters=4 vfnv=798afb70 ffnv=ee2b52cc cl=761,816,799,245 mt=0,0,0,0
+case 1955 multiply result=mesh faces=7863 verts=18936 clusters=1 vfnv=3f5838ed ffnv=f7d0b3a8 cl=7863 mt=0
+case 1956 setmat result=mesh faces=7863 verts=18936 clusters=2 vfnv=3f5838ed ffnv=b006b195 cl=0,7863 mt=0,1
+case 1957 grid result=mesh faces=4 verts=9 clusters=1 vfnv=05e8e4a8 ffnv=ac5f5649 cl=4 mt=0
+case 1958 transform result=mesh faces=4 verts=9 clusters=1 vfnv=81ef2b45 ffnv=ac5f5649 cl=4 mt=0
+case 1959 bspfrom result=bsp
+case 1960 bslice result=bsp
+case 1961 bsp2mesh result=mesh faces=0 verts=0 clusters=1 vfnv=811c9dc5 ffnv=811c9dc5 cl=0 mt=0
+case 1962 setmat result=mesh faces=0 verts=0 clusters=2 vfnv=811c9dc5 ffnv=811c9dc5 cl=0,0 mt=0,2
+case 1963 cube result=mesh faces=16 verts=42 clusters=1 vfnv=bfadd664 ffnv=4c0aeab5 cl=16 mt=0
+case 1964 bspfrom result=bsp
+case 1965 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=d6ffb5d5 ffnv=209ced85 cl=6 mt=0
+case 1966 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=95e2cd10 ffnv=03cb8045 cl=12 mt=0
+case 1967 cube result=mesh faces=6 verts=24 clusters=1 vfnv=2e84d189 ffnv=707b0ba5 cl=6 mt=0
+case 1968 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=6fe7a5b9 ffnv=61ebfb85 cl=12 mt=0
+case 1969 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=a252355c ffnv=87c3649b cl=12 mt=0
+case 1970 transform result=mesh faces=12 verts=48 clusters=1 vfnv=f9448706 ffnv=42333f9b cl=12 mt=0
+case 1971 bspfrom result=bsp
+case 1972 bslice result=bsp
+case 1973 bslice result=bsp
+case 1974 bsp2mesh result=mesh faces=2131 verts=5250 clusters=3 vfnv=39698068 ffnv=2ef60dec cl=730,777,624 mt=0,0,0
+case 1975 cube result=mesh faces=6 verts=24 clusters=1 vfnv=8951205d ffnv=707b0ba5 cl=6 mt=0
+case 1976 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=66035b69 ffnv=61ebfb85 cl=12 mt=0
+case 1977 bspfrom result=bsp
+case 1978 bsp2mesh result=mesh faces=34 verts=120 clusters=1 vfnv=2d76de41 ffnv=f6ae5507 cl=34 mt=0
+case 1979 multiply result=mesh faces=102 verts=360 clusters=1 vfnv=d180849c ffnv=336c468b cl=102 mt=0
+case 1980 cube result=mesh faces=10 verts=32 clusters=1 vfnv=aec592f9 ffnv=a95847c5 cl=10 mt=0
+case 1981 bspfrom result=bsp
+case 1982 bslice result=bsp
+case 1983 bslice result=bsp
+case 1984 bsp2mesh result=mesh faces=266 verts=606 clusters=1 vfnv=7df3e885 ffnv=5637a447 cl=266 mt=0
+case 1985 setmat result=mesh faces=266 verts=606 clusters=1 vfnv=7df3e885 ffnv=5637a447 cl=266 mt=3
+case 1986 cube result=mesh faces=6 verts=24 clusters=1 vfnv=b226dbd9 ffnv=707b0ba5 cl=6 mt=0
+case 1987 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=e7cc5565 ffnv=17028165 cl=18 mt=0
+case 1988 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=3d0cf113 ffnv=0a276644 cl=18 mt=0
+case 1989 transform result=mesh faces=18 verts=72 clusters=1 vfnv=cf74bc01 ffnv=f985d584 cl=18 mt=0
+case 1990 bspfrom result=bsp
+case 1991 bsp2mesh result=mesh faces=890 verts=2232 clusters=2 vfnv=c5145a1b ffnv=a91c7226 cl=751,139 mt=0,0
+case 1992 setmat result=mesh faces=890 verts=2232 clusters=4 vfnv=c5145a1b ffnv=5f6b56ca cl=0,0,751,139 mt=0,0,1,1
+case 1993 cube result=mesh faces=16 verts=42 clusters=1 vfnv=4b3cf68c ffnv=ae3620bd cl=16 mt=0
+case 1994 transform result=mesh faces=16 verts=42 clusters=1 vfnv=cc465fd0 ffnv=ae3620bd cl=16 mt=0
+case 1995 bspfrom result=bsp
+case 1996 bslice result=bsp
+case 1997 bslice result=bsp
+case 1998 bsp2mesh result=mesh faces=13671 verts=32200 clusters=17 vfnv=fe99de29 ffnv=b296643a cl=738,794,662,801,845,868,907,883,883,828,847,813,754,875,809,695,669 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 1999 cube result=mesh faces=16 verts=42 clusters=1 vfnv=280d5610 ffnv=4c0aeab5 cl=16 mt=0
+case 2000 transform result=mesh faces=16 verts=42 clusters=1 vfnv=06cbfc54 ffnv=4c0aeab5 cl=16 mt=0
+case 2001 bspfrom result=bsp
+case 2002 bslice result=bsp
+case 2003 bslice result=bsp
+case 2004 bsp2mesh result=mesh faces=67 verts=150 clusters=1 vfnv=a7f935d5 ffnv=12d6d9a4 cl=67 mt=0
+case 2005 multiply result=mesh faces=201 verts=450 clusters=1 vfnv=0da88337 ffnv=e40e44bf cl=201 mt=0
+case 2006 setmat result=mesh faces=201 verts=450 clusters=1 vfnv=0da88337 ffnv=e40e44bf cl=201 mt=2
+case 2007 cube result=mesh faces=10 verts=32 clusters=1 vfnv=66631071 ffnv=a95847c5 cl=10 mt=0
+case 2008 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=5a407067 ffnv=5050a2fb cl=10 mt=0
+case 2009 transform result=mesh faces=10 verts=32 clusters=1 vfnv=4133cad9 ffnv=5050a2fb cl=10 mt=0
+case 2010 bspfrom result=bsp
+case 2011 bslice result=bsp
+case 2012 bsp2mesh result=mesh faces=201 verts=524 clusters=1 vfnv=99665d39 ffnv=0e9d4f16 cl=201 mt=0
+case 2013 multiply result=mesh faces=402 verts=1048 clusters=1 vfnv=f62a67e8 ffnv=109e7575 cl=402 mt=0
+case 2014 setmat result=mesh faces=402 verts=1048 clusters=2 vfnv=f62a67e8 ffnv=d1b83ec5 cl=0,402 mt=0,1
+case 2015 cube result=mesh faces=10 verts=32 clusters=1 vfnv=ee273999 ffnv=8c087615 cl=10 mt=0
+case 2016 transform result=mesh faces=10 verts=32 clusters=1 vfnv=ec793ca5 ffnv=8c087615 cl=10 mt=0
+case 2017 bspfrom result=bsp
+case 2018 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=462111bd ffnv=209ced85 cl=6 mt=0
+case 2019 cube result=mesh faces=6 verts=24 clusters=1 vfnv=0ac586c1 ffnv=707b0ba5 cl=6 mt=0
+case 2020 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=50f3e3b1 ffnv=61ebfb85 cl=12 mt=0
+case 2021 selrand result=mesh faces=12 verts=48 clusters=1 vfnv=6cda6b10 ffnv=e95c8965 cl=12 mt=0
+case 2022 transform result=mesh faces=12 verts=48 clusters=1 vfnv=4f269ed0 ffnv=e95c8965 cl=12 mt=0
+case 2023 bspfrom result=bsp
+case 2024 bslice result=bsp
+case 2025 bslice result=bsp
+case 2026 bsp2mesh result=mesh faces=3014 verts=7030 clusters=4 vfnv=e36dc2f4 ffnv=cf180dee cl=841,759,955,459 mt=0,0,0,0
+case 2027 multiply result=mesh faces=9042 verts=21090 clusters=1 vfnv=3eaa702e ffnv=774512fc cl=9042 mt=0
+case 2028 cube result=mesh faces=16 verts=42 clusters=1 vfnv=2ccc6c88 ffnv=4c0aeab5 cl=16 mt=0
+case 2029 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=754fc156 ffnv=722ec22b cl=16 mt=0
+case 2030 transform result=mesh faces=16 verts=42 clusters=1 vfnv=c4ed7428 ffnv=722ec22b cl=16 mt=0
+case 2031 bspfrom result=bsp
+case 2032 bslice result=bsp
+case 2033 bsp2mesh result=mesh faces=508 verts=1334 clusters=1 vfnv=5da2d13d ffnv=78fcc563 cl=508 mt=0
+case 2034 setmat result=mesh faces=508 verts=1334 clusters=2 vfnv=5da2d13d ffnv=395e71e3 cl=0,508 mt=0,3
+case 2035 cube result=mesh faces=6 verts=24 clusters=1 vfnv=708deb35 ffnv=707b0ba5 cl=6 mt=0
+case 2036 bspfrom result=bsp
+case 2037 bslice result=bsp
+case 2038 bslice result=bsp
+case 2039 bsp2mesh result=mesh faces=1558 verts=3987 clusters=3 vfnv=d74ebede ffnv=f0572e12 cl=648,701,209 mt=0,0,0
+case 2040 multiply result=mesh faces=3116 verts=7974 clusters=1 vfnv=0df8178d ffnv=638c9c4f cl=3116 mt=0
+case 2041 cube result=mesh faces=10 verts=32 clusters=1 vfnv=fda6424d ffnv=ff2aa8ad cl=10 mt=0
+case 2042 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=803f2414 ffnv=e5a61a92 cl=10 mt=0
+case 2043 transform result=mesh faces=10 verts=32 clusters=1 vfnv=96e2459b ffnv=e5a61a92 cl=10 mt=0
+case 2044 bspfrom result=bsp
+case 2045 bslice result=bsp
+case 2046 bslice result=bsp
+case 2047 bsp2mesh result=mesh faces=12860 verts=30846 clusters=17 vfnv=97ae5915 ffnv=b2603464 cl=842,762,762,786,706,774,772,844,898,765,724,784,756,750,787,788,360 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 2048 multiply result=mesh faces=38580 verts=92538 clusters=1 vfnv=8d165685 ffnv=70bbbb4f cl=38580 mt=0
+case 2049 cube result=mesh faces=6 verts=24 clusters=1 vfnv=65f381e9 ffnv=707b0ba5 cl=6 mt=0
+case 2050 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=f4c8edb1 ffnv=17028165 cl=18 mt=0
+case 2051 bspfrom result=bsp
+case 2052 bslice result=bsp
+case 2053 bsp2mesh result=mesh faces=83 verts=294 clusters=1 vfnv=be073bc8 ffnv=30bbbbab cl=83 mt=0
+case 2054 multiply result=mesh faces=83 verts=294 clusters=1 vfnv=f81a14c8 ffnv=30bbbbab cl=83 mt=0
+case 2055 setmat result=mesh faces=83 verts=294 clusters=1 vfnv=f81a14c8 ffnv=30bbbbab cl=83 mt=2
+case 2056 cube result=mesh faces=10 verts=32 clusters=1 vfnv=48319181 ffnv=8c087615 cl=10 mt=0
+case 2057 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=5425a8ed ffnv=e8dcb48a cl=10 mt=0
+case 2058 transform result=mesh faces=10 verts=32 clusters=1 vfnv=e43a3814 ffnv=e8dcb48a cl=10 mt=0
+case 2059 bspfrom result=bsp
+case 2060 bslice result=bsp
+case 2061 bsp2mesh result=mesh faces=175 verts=454 clusters=1 vfnv=151c309a ffnv=b251c851 cl=175 mt=0
+case 2062 multiply result=mesh faces=350 verts=908 clusters=1 vfnv=5e4b05e7 ffnv=5e05b041 cl=350 mt=0
+case 2063 cube result=mesh faces=16 verts=42 clusters=1 vfnv=486ada14 ffnv=4c0aeab5 cl=16 mt=0
+case 2064 bspfrom result=bsp
+case 2065 bslice result=bsp
+case 2066 bslice result=bsp
+case 2067 bsp2mesh result=mesh faces=11160 verts=26066 clusters=14 vfnv=456cff0f ffnv=82bb520e cl=754,829,780,807,879,924,795,827,812,844,811,906,927,265 mt=0,0,0,0,0,0,0,0,0,0,0,0,0,0
+case 2068 multiply result=mesh faces=11160 verts=26066 clusters=1 vfnv=456cff0f ffnv=a08f06f6 cl=11160 mt=0
+case 2069 cube result=mesh faces=16 verts=42 clusters=1 vfnv=8f94cadc ffnv=4c0aeab5 cl=16 mt=0
+case 2070 selrand result=mesh faces=16 verts=42 clusters=1 vfnv=7cae255c ffnv=977ffceb cl=16 mt=0
+case 2071 transform result=mesh faces=16 verts=42 clusters=1 vfnv=6ff5105b ffnv=977ffceb cl=16 mt=0
+case 2072 bspfrom result=bsp
+case 2073 bsp2mesh result=mesh faces=218 verts=604 clusters=1 vfnv=08cd9c61 ffnv=3d168389 cl=218 mt=0
+case 2074 setmat result=mesh faces=218 verts=604 clusters=1 vfnv=08cd9c61 ffnv=3d168389 cl=218 mt=1
+case 2075 cube result=mesh faces=6 verts=24 clusters=1 vfnv=fe890bdd ffnv=707b0ba5 cl=6 mt=0
+case 2076 multiply result=mesh faces=12 verts=48 clusters=1 vfnv=9e73f42d ffnv=61ebfb85 cl=12 mt=0
+case 2077 bspfrom result=bsp
+case 2078 bslice result=bsp
+case 2079 bsp2mesh result=mesh faces=62 verts=216 clusters=1 vfnv=dc0ab7ca ffnv=058b5f53 cl=62 mt=0
+case 2080 multiply result=mesh faces=186 verts=648 clusters=1 vfnv=05e5228f ffnv=45862ac8 cl=186 mt=0
+case 2081 setmat result=mesh faces=186 verts=648 clusters=1 vfnv=05e5228f ffnv=45862ac8 cl=186 mt=1
+case 2082 cube result=mesh faces=16 verts=42 clusters=1 vfnv=c6be112c ffnv=ae3620bd cl=16 mt=0
+case 2083 bspfrom result=bsp
+case 2084 bsp2mesh result=mesh faces=6 verts=24 clusters=1 vfnv=4ec5e115 ffnv=209ced85 cl=6 mt=0
+case 2085 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=3b6fe270 ffnv=027de445 cl=18 mt=0
+case 2086 cube result=mesh faces=10 verts=32 clusters=1 vfnv=3dd3340d ffnv=a95847c5 cl=10 mt=0
+case 2087 selrand result=mesh faces=10 verts=32 clusters=1 vfnv=86fb9eaa ffnv=337e2d9b cl=10 mt=0
+case 2088 transform result=mesh faces=10 verts=32 clusters=1 vfnv=2df4cda4 ffnv=337e2d9b cl=10 mt=0
+case 2089 bspfrom result=bsp
+case 2090 bsp2mesh result=mesh faces=102 verts=280 clusters=1 vfnv=367e534a ffnv=64e64a7d cl=102 mt=0
+case 2091 multiply result=mesh faces=306 verts=840 clusters=1 vfnv=8f12960c ffnv=fe2acb05 cl=306 mt=0
+case 2092 cube result=mesh faces=6 verts=24 clusters=1 vfnv=7fd8c629 ffnv=707b0ba5 cl=6 mt=0
+case 2093 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=c8af6e41 ffnv=17028165 cl=18 mt=0
+case 2094 transform result=mesh faces=18 verts=72 clusters=1 vfnv=076e8055 ffnv=f99b2ce5 cl=18 mt=0
+case 2095 bspfrom result=bsp
+case 2096 bslice result=bsp
+case 2097 bslice result=bsp
+case 2098 bsp2mesh result=mesh faces=7678 verts=20284 clusters=12 vfnv=e47fe4cd ffnv=3c485111 cl=636,707,646,613,737,637,613,651,628,666,605,539 mt=0,0,0,0,0,0,0,0,0,0,0,0
+case 2099 multiply result=mesh faces=23034 verts=60852 clusters=1 vfnv=0de2b418 ffnv=04447cb6 cl=23034 mt=0
+case 2100 cube result=mesh faces=6 verts=24 clusters=1 vfnv=dcfa3645 ffnv=707b0ba5 cl=6 mt=0
+case 2101 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=110f42d1 ffnv=17028165 cl=18 mt=0
+case 2102 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=e5dc7a7d ffnv=f224ae9a cl=18 mt=0
+case 2103 transform result=mesh faces=18 verts=72 clusters=1 vfnv=c040c67e ffnv=f224ae9a cl=18 mt=0
+case 2104 bspfrom result=bsp
+case 2105 bsp2mesh result=mesh faces=717 verts=1852 clusters=2 vfnv=36964672 ffnv=66ebcc58 cl=696,21 mt=0,0
+case 2106 cube result=mesh faces=6 verts=24 clusters=1 vfnv=201f315d ffnv=707b0ba5 cl=6 mt=0
+case 2107 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=8005922d ffnv=17028165 cl=18 mt=0
+case 2108 transform result=mesh faces=18 verts=72 clusters=1 vfnv=975f6939 ffnv=f99b2ce5 cl=18 mt=0
+case 2109 bspfrom result=bsp
+case 2110 bsp2mesh result=mesh faces=67 verts=222 clusters=1 vfnv=f04fd7fb ffnv=3f737036 cl=67 mt=0
+case 2111 cube result=mesh faces=6 verts=24 clusters=1 vfnv=7a1a2dbd ffnv=707b0ba5 cl=6 mt=0
+case 2112 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=56cd253d ffnv=17028165 cl=18 mt=0
+case 2113 selrand result=mesh faces=18 verts=72 clusters=1 vfnv=772be38e ffnv=55bf6b65 cl=18 mt=0
+case 2114 transform result=mesh faces=18 verts=72 clusters=1 vfnv=963df131 ffnv=55bf6b65 cl=18 mt=0
+case 2115 bspfrom result=error
+case 2116 bslice unknown
+case 2117 bsp2mesh unknown
+case 2118 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=6394b751 ffnv=55bf6b65 cl=18 mt=0
+case 2119 grid result=mesh faces=6 verts=16 clusters=1 vfnv=ab30c665 ffnv=e82eaea5 cl=6 mt=0
+case 2120 selrand result=mesh faces=6 verts=16 clusters=1 vfnv=be40243f ffnv=31245025 cl=6 mt=0
+case 2121 transform result=mesh faces=6 verts=16 clusters=1 vfnv=209c5ffd ffnv=31245025 cl=6 mt=0
+case 2122 bspfrom result=bsp
+case 2123 bslice result=bsp
+case 2124 bsp2mesh result=mesh faces=241 verts=618 clusters=1 vfnv=597679f1 ffnv=704cbc01 cl=241 mt=0
+case 2125 multiply result=mesh faces=482 verts=1236 clusters=1 vfnv=9f9a1b55 ffnv=159d1cc6 cl=482 mt=0
+case 2126 cube result=mesh faces=24 verts=54 clusters=1 vfnv=8b70ff75 ffnv=17348d35 cl=24 mt=0
+case 2127 bspfrom result=bsp
+case 2128 bslice result=bsp
+case 2129 bsp2mesh result=mesh faces=300 verts=678 clusters=1 vfnv=2f46060a ffnv=f0c768ea cl=300 mt=0
+case 2130 grid result=mesh faces=3 verts=8 clusters=1 vfnv=511aecf5 ffnv=7ad74c31 cl=3 mt=0
+case 2131 selrand result=mesh faces=3 verts=8 clusters=1 vfnv=e9b15b81 ffnv=46b07cb1 cl=3 mt=0
+case 2132 transform result=mesh faces=3 verts=8 clusters=1 vfnv=1f7f7941 ffnv=a3bfa6b1 cl=3 mt=0
+case 2133 bspfrom result=bsp
+case 2134 bslice result=bsp
+case 2135 bslice result=bsp
+case 2136 bsp2mesh result=mesh faces=186 verts=542 clusters=1 vfnv=5970b791 ffnv=fa8ab6d3 cl=186 mt=0
+case 2137 cube result=mesh faces=6 verts=24 clusters=1 vfnv=da1424dd ffnv=707b0ba5 cl=6 mt=0
+case 2138 multiply result=mesh faces=18 verts=72 clusters=1 vfnv=d55afe09 ffnv=17028165 cl=18 mt=0
+case 2139 transform result=mesh faces=18 verts=72 clusters=1 vfnv=28ccc8e1 ffnv=17028165 cl=18 mt=0
+case 2140 bspfrom result=bsp
+case 2141 bslice result=bsp
+case 2142 bsp2mesh result=mesh faces=95 verts=342 clusters=1 vfnv=1367032d ffnv=df947bf7 cl=95 mt=0
+case 2143 multiply result=mesh faces=190 verts=684 clusters=1 vfnv=c264c665 ffnv=44d2a345 cl=190 mt=0
+case 2144 cube result=mesh faces=6 verts=24 clusters=1 vfnv=ec44cf35 ffnv=707b0ba5 cl=6 mt=0
+case 2145 bspfrom result=bsp
+case 2146 bslice result=bsp
+case 2147 bsp2mesh result=mesh faces=133 verts=282 clusters=1 vfnv=b490bad1 ffnv=15e6574c cl=133 mt=0
+case 2148 cube result=mesh faces=6 verts=24 clusters=1 vfnv=ec44cf35 ffnv=707b0ba5 cl=6 mt=0
+case 2149 bspfrom result=bsp
+case 2150 bslice result=bsp
+case 2151 bsp2mesh result=mesh faces=120 verts=282 clusters=1 vfnv=79564de9 ffnv=e1d24ed7 cl=120 mt=0
+case 2152 cube result=mesh faces=6 verts=24 clusters=1 vfnv=ec44cf35 ffnv=707b0ba5 cl=6 mt=0
+case 2153 bspfrom result=bsp
+case 2154 bslice result=bsp
+case 2155 bsp2mesh result=mesh faces=68 verts=156 clusters=1 vfnv=6fb770a9 ffnv=22a78f15 cl=68 mt=0
+case 2156 cube result=mesh faces=6 verts=24 clusters=1 vfnv=0d6a78f5 ffnv=707b0ba5 cl=6 mt=0
+case 2157 bspfrom result=bsp
+case 2158 bslice result=bsp
+case 2159 bsp2mesh result=mesh faces=133 verts=282 clusters=1 vfnv=d2398289 ffnv=15e6574c cl=133 mt=0
+case 2160 cube result=mesh faces=6 verts=24 clusters=1 vfnv=0d6a78f5 ffnv=707b0ba5 cl=6 mt=0
+case 2161 bspfrom result=bsp
+case 2162 bslice result=bsp
+case 2163 bsp2mesh result=mesh faces=120 verts=282 clusters=1 vfnv=17110e11 ffnv=e1d24ed7 cl=120 mt=0
+case 2164 cube result=mesh faces=6 verts=24 clusters=1 vfnv=0d6a78f5 ffnv=707b0ba5 cl=6 mt=0
+case 2165 bspfrom result=bsp
+case 2166 bslice result=bsp
+case 2167 bsp2mesh result=mesh faces=68 verts=156 clusters=1 vfnv=c462fa2d ffnv=22a78f15 cl=68 mt=0
+case 2168 cube result=mesh faces=6 verts=24 clusters=1 vfnv=84a550f5 ffnv=707b0ba5 cl=6 mt=0
+case 2169 bspfrom result=bsp
+case 2170 bslice result=bsp
+case 2171 bsp2mesh result=mesh faces=133 verts=282 clusters=1 vfnv=df1c16b5 ffnv=15e6574c cl=133 mt=0
+case 2172 cube result=mesh faces=6 verts=24 clusters=1 vfnv=84a550f5 ffnv=707b0ba5 cl=6 mt=0
+case 2173 bspfrom result=bsp
+case 2174 bslice result=bsp
+case 2175 bsp2mesh result=mesh faces=120 verts=282 clusters=1 vfnv=fed0d611 ffnv=e1d24ed7 cl=120 mt=0
+case 2176 cube result=mesh faces=6 verts=24 clusters=1 vfnv=84a550f5 ffnv=707b0ba5 cl=6 mt=0
+case 2177 bspfrom result=bsp
+case 2178 bslice result=bsp
+case 2179 bsp2mesh result=mesh faces=68 verts=156 clusters=1 vfnv=ec938851 ffnv=22a78f15 cl=68 mt=0
+case 2180 cube result=mesh faces=6 verts=24 clusters=1 vfnv=699d2a15 ffnv=707b0ba5 cl=6 mt=0
+case 2181 bspfrom result=bsp
+case 2182 bslice result=bsp
+case 2183 bsp2mesh result=mesh faces=133 verts=282 clusters=1 vfnv=e13beb01 ffnv=15e6574c cl=133 mt=0
+case 2184 cube result=mesh faces=6 verts=24 clusters=1 vfnv=699d2a15 ffnv=707b0ba5 cl=6 mt=0
+case 2185 bspfrom result=bsp
+case 2186 bslice result=bsp
+case 2187 bsp2mesh result=mesh faces=120 verts=282 clusters=1 vfnv=181c1b9d ffnv=e1d24ed7 cl=120 mt=0
+case 2188 cube result=mesh faces=6 verts=24 clusters=1 vfnv=699d2a15 ffnv=707b0ba5 cl=6 mt=0
+case 2189 bspfrom result=bsp
+case 2190 bslice result=bsp
+case 2191 bsp2mesh result=mesh faces=68 verts=156 clusters=1 vfnv=f8f3e539 ffnv=22a78f15 cl=68 mt=0

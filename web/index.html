@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="fr-062: the cube, the demo by Farbrausch (The Ultimate Meeting 2009), as a C99 / WebGL 2 port.">
+<title>fr-062: the cube</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; color: #e8e8e8; font: 16px/1.5 system-ui, sans-serif; }
+  main { min-height: 100%; display: grid; place-content: center; justify-items: center; gap: 1rem; padding: 1.5rem; text-align: center; box-sizing: border-box; }
+  h1 { margin: 0; font-size: 2rem; font-weight: 600; letter-spacing: .02em; }
+  p { margin: 0; max-width: 36rem; color: #aaa; }
+  .row { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; justify-content: center; }
+  label { display: inline-flex; gap: .5rem; align-items: center; }
+  select, button { font: inherit; color: inherit; background: #1c1c1c; border: 1px solid #444; border-radius: .4rem; padding: .5rem .9rem; }
+  button { background: #1d6fc8; border-color: #1d6fc8; color: #fff; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  #status { min-height: 1.5em; color: #ddd; }
+  #status.error { color: #ff8a70; }
+  #log { margin: 0; max-width: 40rem; max-height: 8rem; overflow: auto; text-align: left; color: #888; font: 12px/1.4 ui-monospace, monospace; white-space: pre-wrap; }
+  small { color: #777; }
+  a { color: #9bc; }
+  #canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; background: #000; outline: none; }
+  #hud { position: fixed; left: 0; right: 0; bottom: 1.2rem; text-align: center; pointer-events: none; color: #ddd; font: 14px/1.4 system-ui, sans-serif; text-shadow: 0 0 4px #000; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main id="start">
+  <h1>fr-062: the cube</h1>
+  <p>The demo by Farbrausch (The Ultimate Meeting 2009), ported to C99 and WebGL&nbsp;2. It loads the production's data package (a few seconds), draws it once at every part of the demo so that nothing stalls later, and plays it with its music, 3 minutes 36 seconds. Use headphones or speakers; the picture follows the sound.</p>
+  <div class="row">
+    <label>Resolution
+      <select id="res">
+        <option value="640x360">640 &times; 360 (the project's own)</option>
+        <option value="1280x720" selected>1280 &times; 720 (the original's default)</option>
+        <option value="1920x1080">1920 &times; 1080</option>
+      </select>
+    </label>
+    <label title="Render at the size of the window instead of the resolution on the left"><input id="native" type="checkbox"> Render at window size</label>
+    <label><input id="loop" type="checkbox"> Loop</label>
+    <button id="go" type="button">Start</button>
+  </div>
+  <p id="status" role="status"></p>
+  <pre id="log" hidden></pre>
+  <small>Esc quit &middot; Space pause &middot; J one second ahead &middot; F fullscreen</small>
+  <small>Production data: CC-BY-SA 3.0, code: BSD, see the <a href="https://github.com/samdauwe/fr-062_the_cube">repository</a>.</small>
+  <noscript><p>This page needs JavaScript and WebGL 2.</p></noscript>
+</main>
+<canvas id="canvas" hidden tabindex="-1" oncontextmenu="event.preventDefault()"></canvas>
+<div id="hud" role="status" aria-live="polite" hidden></div>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const say = (text, error) => { $("status").textContent = text; $("status").className = error ? "error" : ""; };
+const params = new URLSearchParams(location.search);
+const logLines = [];
+const log = (text) => { logLines.push(text); $("log").hidden = false; $("log").textContent = logLines.join("\n"); };
+
+const hasWebGL2 = () => {
+  try {
+    const gl = document.createElement("canvas").getContext("webgl2");
+    if (gl) gl.getExtension("WEBGL_lose_context")?.loseContext();
+    return !!gl;
+  } catch (e) {
+    return false;
+  }
+};
+
+// URL options: ?res=WxH&native=1&loop=1 preset the controls; ?autostart=1 starts at once; ?smoke=1 runs the player's self-test (&fxtest=1: also the post effects against the
+// original's HLSL); ?nofx=bloom,ssao,dof,layers leaves effects out (the player's --no-fx); ?selfcheck=1&exitafter=SECONDS, ?noaudio=1 and ?time=SECONDS are the player's --self-check, --exit-after, --no-audio and --time
+const res = params.get("res");
+if (res && [...$("res").options].some((o) => o.value === res)) $("res").value = res;
+$("native").checked = params.get("native") === "1";
+$("loop").checked = params.get("loop") === "1";
+
+if (!hasWebGL2()) {
+  $("go").disabled = true;
+  say("This browser does not offer WebGL 2. Try a current Chrome, Edge, Firefox or Safari.", true);
+}
+
+const loadScript = (src) => new Promise((resolve, reject) => {
+  const s = document.createElement("script");
+  s.src = src;
+  s.onload = resolve;
+  s.onerror = () => reject(new Error(src + " did not load"));
+  document.head.append(s);
+});
+
+// the command line of the player: the same options as the native one
+const playerArguments = () => {
+  const args = ["--resolution", $("res").value];
+  if ($("native").checked) args.push("--native-resolution");
+  if ($("loop").checked) args.push("--loop");
+  if (params.get("smoke") === "1") args.push("--smoke");
+  if (params.get("fxtest") === "1") args.push("--fx-selftest");
+  if (params.get("nofx")) args.push("--no-fx", params.get("nofx"));
+  if (/^\d+(\.\d+)?$/.test(params.get("bench") ?? "")) args.push("--bench", "--sweep", params.get("bench")); // with smoke=1: the frame times by part of the demo
+  if (/^\d+(\.\d+)?$/.test(params.get("scale") ?? "")) args.push("--scale", params.get("scale"));
+  if (params.get("selfcheck") === "1") args.push("--self-check"); // plays and checks the clock against the sound and the wall (tools/web_play.mjs)
+  if (params.get("noaudio") === "1") args.push("--no-audio");
+  if (/^\d+(\.\d+)?$/.test(params.get("exitafter") ?? "")) args.push("--exit-after", params.get("exitafter"));
+  if (/^\d+(\.\d+)?$/.test(params.get("time") ?? "")) args.push("--time", params.get("time"));
+  return args;
+};
+
+// what the player reports while it runs: Module.onProgress(fraction, what) in the loading screen, Module.onPlaying() when the demo starts
+const hud = (text) => { $("hud").textContent = text; $("hud").hidden = !text; };
+const progress = (fraction, what) => {
+  document.body.dataset.progress = fraction.toFixed(3); // read by tools/web_smoke.mjs
+  hud(what.startsWith("click") ? what : `${Math.round(fraction * 100)} %  ${what}`);
+};
+const playing = () => { document.body.dataset.playing = "1"; hud(""); };
+
+// ?report=1: at the end the page posts its status and log to the server it came from (/report), so that a test can use any browser, not only one that speaks
+// the DevTools protocol (tools/web_browser.mjs)
+const report = (text, error) => {
+  if (params.get("report") !== "1") return;
+  fetch("/report", { method: "POST", body: JSON.stringify({ text, error: !!error, log: logLines, ua: navigator.userAgent }) }).catch(() => {});
+};
+
+const finish = (text, error) => {
+  report(text, error);
+  hud("");
+  $("canvas").hidden = true;
+  $("start").hidden = false;
+  $("go").disabled = false;
+  $("go").textContent = "Start again";
+  $("go").onclick = () => { location.search = `?res=${$("res").value}&native=${$("native").checked ? 1 : 0}&loop=${$("loop").checked ? 1 : 0}&autostart=1`; };
+  say(text, error);
+  document.body.dataset.result = error ? "error" : "ok"; // read by tools/web_smoke.mjs
+};
+
+const start = async () => {
+  $("go").disabled = true;
+  say("Loading\u2026");
+  try {
+    await loadScript("index.js");
+    $("canvas").hidden = false; // the self-test needs a canvas with a size as well
+    if (params.get("smoke") !== "1") $("start").hidden = true;
+    await createCube({
+      canvas: $("canvas"),
+      arguments: playerArguments(),
+      print: (text) => { console.log(text); log(text); },
+      printErr: (text) => { console.error(text); log(text); if (text.startsWith("cube:")) say(text, true); },
+      onProgress: progress,
+      onPlaying: playing,
+      onAbort: () => finish("The player stopped unexpectedly, see the console.", true),
+      onEnded: (code) => finish(params.get("smoke") === "1" ? (code ? "Self-test failed." : "Self-test passed.") : code ? "The player stopped, see the console." : "That was it.", code !== 0),
+    });
+  } catch (e) {
+    console.error(e);
+    finish(String(e.message || e), true);
+  }
+};
+
+// the keys of the player; the page must not scroll or click on them
+addEventListener("keydown", (e) => {
+  if (!$("canvas").hidden && (e.code === "Space" || e.code === "KeyJ" || e.code === "KeyF")) e.preventDefault();
+});
+
+$("go").onclick = start;
+if (params.get("autostart") === "1" || params.get("smoke") === "1") start();
+</script>
+</body>
+</html>

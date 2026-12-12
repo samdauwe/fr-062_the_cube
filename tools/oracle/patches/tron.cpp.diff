@@ -1,0 +1,21 @@
+--- a/a/tron.cpp
++++ b/b/tron.cpp
+@@ -12,6 +12,10 @@
+ #include "wz4frlib/wz4_ipp.hpp"
+ #include "wz4frlib/fxparticle_shader.hpp"
+ #include "tron_shader.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
++extern sInt gIppRec;
++void FrameRecEffect(Wz4RenderNode *,Wz4RenderContext *);
+ 
+ #define COMPILE_FR033 1
+ /****************************************************************************/
+@@ -765,6 +769,7 @@
+ void RNBloom::Render(Wz4RenderContext *ctx)
+ {
+   RenderChilds(ctx);
++  if(gFrameRec) { if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN) FrameRecEffect(this,ctx); if(!gIppRec) return; }
+ 
+   if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN)
+   {

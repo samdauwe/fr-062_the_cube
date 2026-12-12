@@ -1,0 +1,13 @@
+# the 11 entries of assets/fr-062.pak after unpacking with the original CCA decoder (tools/pak_extract.py): name, packed, original, SHA-256 of the unpacked bytes
+# core/cca.h must reproduce every line byte for byte
+fr-062_merged2.wz4	14249	222280	f9fec3ac2cabe5864d2a195e37494a17e8cd9fc0b255d00f85b89a2811e65197
+txt_fr.wz4tex	7904	349616	d24ff5f9c9e0cd553497df14397269ea447bbf1fbc8553cedc00781d563bdad2
+txt_062.wz4tex	11712	699140	d488982fa6273756e1961a77a2906750a814b11c67cc177041ea7984f24b47c0
+txt_cr_0.wz4tex	5344	174856	be66fdc37da7400a1e74157b4d104464363da291ecd9241018c546a38ffdac59
+txt_cr_1.wz4tex	3787	87476	dad481abcfd7c83030711e8bdcbc3b0c3761f8fc4e2cedfae1f5650a0e1e46a1
+txt_cr_2.wz4tex	3610	174856	ea6fc0e03ee94e6382fc1fecabe75cdaa6ef9f5c4c03e2e382a8e2d52b83ff87
+txt_cr_3.wz4tex	2207	87476	8d19acba1ea5c981625ad52f7c9fbfdda62d2f9da5dd5fb44767d04209c64d00
+txt_cr_4.wz4tex	5199	174856	a18d003ec2064753d1e95d4b6d505440eddd733557abdd8aa038f248b362bafb
+txt_cr_5.wz4tex	10000	174852	bde7650f2a22ec643465ab9cefa3dfc4d0b7cab42a99619108c261884a655c85
+sopho (edited).ogg	5476351	5476351	cb4e8d108d9c4722140bb9edf5efe7c5d3c6936798c114feb463e348d2aba8d7
+wz4file.txt	27	18	22830921f36a29be5b05e77fa1ca2f5a0efa284748f1781f6434bc14c542ccb4

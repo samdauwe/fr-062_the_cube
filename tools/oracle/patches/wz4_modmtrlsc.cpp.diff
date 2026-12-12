@@ -1,0 +1,71 @@
+--- a/a/wz4_modmtrlsc.cpp
++++ b/b/wz4_modmtrlsc.cpp
+@@ -11,6 +11,14 @@
+ #include "base/graphics.hpp"
+ #include "shadercomp/shadercomp.hpp"
+ #include "shadercomp/shaderdis.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
++void ShaderDumpBegin(sInt shadertype,const sChar *text);
++void ShaderDumpPara(const sChar *name,sInt type,sInt index);
++void ShaderDumpBind(const sChar *name,sInt type,sInt bind,sInt index);
++void ShaderDumpInput(const sChar *name,sInt type,sInt index);
++void ShaderDumpTex(sInt slot,sInt flags,Texture2D *tex);
++void ShaderDumpEnd();
+ 
+ const sChar *ShaderCreator::swizzle[4][5]=
+ {
+@@ -219,7 +227,7 @@
+   const sChar *profile = L"???";
+   sInt shadertype = 0;
+ 
+-#if sRENDERER==sRENDER_DX9
++#if sRENDERER==sRENDER_DX9 || sRENDERER==sRENDER_BLANK
+   const sChar *psp = L"ps_3_0";
+   const sChar *vsp = L"vs_3_0";
+   shadertype = sSTF_HLSL23;
+@@ -243,7 +251,7 @@
+   }
+ 
+ 
+-#if sRENDERER==sRENDER_DX9
++#if sRENDERER==sRENDER_DX9 || sRENDERER==sRENDER_BLANK
+   sFORALL(Texs,t)
+   {
+     if(t->Tex2D)
+@@ -332,7 +340,7 @@
+     tb.PrintF(L"  in %s %s : %s%d,\n",types[r->Type],r->Name,binds[r->Bind],r->Index);
+   sFORALL(Outputs,r)
+     tb.PrintF(L"  out %s %s : %s%d,\n",types[r->Type],r->Name,binds[r->Bind],r->Index);
+-#if sRENDERER==sRENDER_DX9
++#if sRENDERER==sRENDER_DX9 || sRENDERER==sRENDER_BLANK
+   sFORALL(Uniforms,r)
+   {
+     if(r->Type==SCT_SKINNING)
+@@ -446,6 +454,17 @@
+ 
+   // compile
+ 
++  if(gFrameRec)
++  {
++    ShaderDumpBegin(ShaderType,tb.Get());
++    sFORALL(Paras,r) ShaderDumpPara(r->Name,r->Type,r->Index);
++    sFORALL(Binds,r) ShaderDumpBind(r->Name,r->Type,r->Bind,r->Index);
++    sFORALL(Inputs,r) ShaderDumpInput(r->Name,r->Type,r->Index);
++    sFORALL(Texs,t) ShaderDumpTex(t->Slot,t->Flags,t->Tex2D);
++    ShaderDumpEnd();
++    return 0;
++  }
++
+   sInt len = sGetStringLen(tb.Get());
+   sU32 hash = sChecksumMurMur((sU32 *)tb.Get(),len/2);      // this is safe because of the trailing 0.
+   CompiledShaderInfo *cs;
+@@ -519,7 +538,7 @@
+       sVERIFY(mtrl->Texture[slot]==0);
+       mtrl->Texture[slot] = tex;
+       mtrl->TFlags[slot] = t->Flags;
+-      mtrl->TBind[slot] = mtb | t->Slot;
++      (void)mtb;
+       slot++;
+     }
+   }

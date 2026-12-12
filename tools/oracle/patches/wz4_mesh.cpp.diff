@@ -1,0 +1,45 @@
+--- a/a/wz4_mesh.cpp
++++ b/b/wz4_mesh.cpp
+@@ -9,6 +9,9 @@
+ #include "wz4frlib/wz4_mesh_ops.hpp"
+ #include "util/algorithms.hpp"
+ #include "wz4frlib/wz4_mtrl2.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
++void FrameRecMesh(Wz4Mesh *m,sInt kind,sInt flags,sInt index,sInt mc,const sMatrix34CM *mats,const sFrustum *fr);
+ //#include "wz4frlib/chaosmesh_code.hpp"
+ 
+ struct SolidVertex
+@@ -4953,6 +4956,7 @@
+ 
+ void Wz4Mesh::BeforeFrame(sInt lightenv,sInt matcount,const sMatrix34CM *mat)
+ {
++  if(gFrameRec) { if(!BBoxValid) ChargeBBox(); FrameRecMesh(this,0,0,lightenv,matcount,mat,0); return; }
+   Wz4MeshCluster *cl;
+ 
+   if(!BBoxValid)
+@@ -4969,6 +4973,7 @@
+ 
+ void Wz4Mesh::Render(sInt flags,sInt index,const sMatrix34CM *mat,sF32 time,const sFrustum &fr)
+ {
++  if(gFrameRec) { if(!BBoxValid) ChargeBBox(); FrameRecMesh(this,1,flags,index,1,mat,&fr); return; }
+   Wz4MeshCluster *cl;
+   sVERIFY((flags & sRF_MATRIX_MASK)==0); // do not set matrix mask
+   sInt geoindex = 0;
+@@ -5042,6 +5047,7 @@
+ 
+ void Wz4Mesh::RenderInst(sInt flags,sInt index,sInt mc,const sMatrix34CM *mats,sU32 *colors)
+ {
++  if(gFrameRec) { FrameRecMesh(this,2,flags,index,mc,mats,0); return; }
+   Wz4MeshCluster *cl;
+   sVERIFY((flags & sRF_MATRIX_MASK)==0); // do not set matrix mask
+   sInt geoindex = 0;
+@@ -6641,7 +6647,7 @@
+   sFatal(L"Wz4Mesh::MakeText() only for windows...");
+ }
+ 
+-void Wz4Mesh::MakePath(const sChar *path,sF32 extrude,sF32 maxErr,sInt flags)
++void Wz4Mesh::MakePath(const sChar *path,sF32 extrude,sF32 maxErr,sF32 weldThreshold,sInt flags)
+ {
+   sFatal(L"Wz4Mesh::MakePath() only for windows...");
+ }

@@ -1,0 +1,11 @@
+--- a/altona/main/base/types.hpp
++++ b/altona/main/base/types.hpp
+@@ -687,7 +687,7 @@
+ 
+ #if sCONFIG_COMPILER_GCC
+   #if __GNUC__ >= 4
+-    #define sOFFSET(TYPE, MEMBER) __builtin_offsetof(TYPE,MEMBER)
++    #define sOFFSET(t,m) (((sDInt)(&((t*)64)->m))-64)  // patched: allow non-constant array index (builtin_offsetof rejects it)
+   #else
+     #define sOFFSET(TYPE, MEMBER)					\
+     (__offsetof__ (reinterpret_cast <sDInt>			\

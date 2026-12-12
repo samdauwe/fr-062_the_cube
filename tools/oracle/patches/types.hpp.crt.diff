@@ -1,0 +1,30 @@
+--- a/altona/main/base/types.hpp
++++ b//tmp/types.hpp.new
+@@ -3998,8 +3998,9 @@
+ #define sHASINTRINSIC_DIVSHIFT
+ #define sHASINTRINSIC_ABSF
+ 
+-sINLINE sF32 sCos(sF32 f)                       { return __builtin_cosf(f); }
+-sINLINE sF32 sSin(sF32 f)                       { return __builtin_sinf(f); }
++extern int sCrtModel; // (oracle patch) 1 = the float functions of the Windows build: the double function rounded to float
++sINLINE sF32 sCos(sF32 f)                       { return sCrtModel ? (sF32)cos((double)f) : __builtin_cosf(f); }
++sINLINE sF32 sSin(sF32 f)                       { return sCrtModel ? (sF32)sin((double)f) : __builtin_sinf(f); }
+ sINLINE sF32 sSqrt(sF32 f)                      { return __builtin_sqrtf(f); }
+ sINLINE sF32 sFSqrt(sF32 f)                     { return __builtin_sqrtf(f); }
+ sINLINE sF32 sRSqrt(sF32 f)                     { return 1.0f/__builtin_sqrtf(f); }
+@@ -4012,11 +4013,11 @@
+ #define sHASINTRINSIC_RSQRT
+ #define sHASINTRINSIC_FRSQRT
+ 
+-sINLINE sF32 sLog(sF32 x)                       { return __builtin_logf(x); }
+-sINLINE sF32 sExp(sF32 x)                       { return __builtin_expf(x); }
++sINLINE sF32 sLog(sF32 x)                       { return sCrtModel ? (sF32)log((double)x) : __builtin_logf(x); }
++sINLINE sF32 sExp(sF32 x)                       { return sCrtModel ? (sF32)exp((double)x) : __builtin_expf(x); }
+ 
+-sINLINE sF32 sFLog(sF32 x)                       { return __builtin_logf(x); }
+-sINLINE sF32 sFExp(sF32 x)                       { return __builtin_expf(x); }
++sINLINE sF32 sFLog(sF32 x)                       { return sCrtModel ? (sF32)log((double)x) : __builtin_logf(x); }
++sINLINE sF32 sFExp(sF32 x)                       { return sCrtModel ? (sF32)exp((double)x) : __builtin_expf(x); }
+ 
+ #define sHASINTRINSIC_LOG
+ #define sHASINTRINSIC_EXP

@@ -1,0 +1,46 @@
+--- a/a/wz4_demo2.cpp
++++ b/b/wz4_demo2.cpp
+@@ -12,6 +12,11 @@
+ 
+ #include "wz4lib/gui.hpp"
+ #include "base/devices.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
++void FrameRecSimulateCalc(Wz4RenderNode *);
++void FrameRecSimulateChilds(Wz4RenderNode *);
++void FrameRecControl(Wz4RenderContext *,Wz4RenderNode *,sInt clrflg,sU32 clrcol,sInt zonly);
+ 
+ /****************************************************************************/
+ 
+@@ -519,6 +524,7 @@
+ 
+ void Wz4RenderContext::RenderControl(Wz4RenderNode *root,sInt clrflg,sU32 clrcol,const sTargetSpec &spec)
+ {
++  if(gFrameRec) { FrameRecControl(this,root,clrflg,clrcol,0); return; }
+   sVERIFY(RenderMode == 0);
+ 
+   sMatrix34 mat;
+@@ -616,6 +622,7 @@
+ 
+ void Wz4RenderContext::RenderControlZ(Wz4RenderNode *root,const sTargetSpec &spec)
+ {
++  if(gFrameRec) { FrameRecControl(this,root,0,0,1); return; }
+   sVERIFY(RenderMode == 0);
+ 
+   sMatrix34 mat;
+@@ -737,6 +744,7 @@
+ 
+ void Wz4RenderNode::SimulateCalc(Wz4RenderContext *ctx)
+ {
++  if(gFrameRec) FrameRecSimulateCalc(this);
+   if(Code)
+   {
+     const sChar *err = 0;
+@@ -765,6 +773,7 @@
+ void Wz4RenderNode::SimulateChilds(Wz4RenderContext *ctx)
+ {
+   Wz4RenderNode *c;
++  if(gFrameRec) FrameRecSimulateChilds(this);
+ 
+   RecFlags |= 1;
+   sInt max = Childs.GetCount();

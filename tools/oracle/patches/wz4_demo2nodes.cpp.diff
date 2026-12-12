@@ -1,0 +1,35 @@
+--- a/a/wz4_demo2nodes.cpp
++++ b/b/wz4_demo2nodes.cpp
+@@ -7,6 +7,10 @@
+ 
+ #include "wz4_demo2nodes.hpp"
+ #include "wz4_ipp_shader.hpp"
++// oracle: recording hooks (tools/oracle/oracle.cpp)
++extern sInt gFrameRec;
++void FrameRecLayerQuad(Wz4RenderNode *,const sF32 *quad);
++void FrameRecLayerDraw(Wz4RenderNode *,sInt mode);
+ 
+ /****************************************************************************/
+ 
+@@ -1445,6 +1449,13 @@
+   sF32 z = 0.0f;
+   sU32 col = Para.Color;
+ 
++  if(gFrameRec)
++  {
++    sF32 q[16] = { r.x0,r.y0,r.x1,r.y1, uv0.x0,uv0.y0,uv0.x1,uv0.y1, uv1.x0,uv1.y0,uv1.x1,uv1.y1, z,0,0,0 };
++    ((sU32 *)q)[13] = col;
++    FrameRecLayerQuad(this,q);
++    return;
++  }
+   Geo->BeginLoadVB(4,sGD_FRAME,&vp);
+   vp[0].Init(r.x0-0.5f,r.y0-0.5f,z,col,uv0.x0,uv0.y0,uv1.x0,uv1.y0);
+   vp[1].Init(r.x1-0.5f,r.y0-0.5f,z,col,uv0.x1,uv0.y0,uv1.x1,uv1.y0);
+@@ -1455,6 +1466,7 @@
+ 
+ void RNLayer2D::Render(Wz4RenderContext *ctx)
+ {
++  if(gFrameRec) { FrameRecLayerDraw(this,ctx->RenderMode & sRF_TARGET_MASK); return; }
+   if((ctx->RenderMode & sRF_TARGET_MASK)==sRF_TARGET_MAIN)
+   {
+     sViewport view;

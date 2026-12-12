@@ -1,0 +1,18 @@
+--- a/a/ipp.cpp
++++ b/b/ipp.cpp
+@@ -12,6 +12,7 @@
+ #include "base/system.hpp"
+ #include "util/shaders.hpp"
+ #include "util/ipp.hpp"
++extern void IppRecTarget(sTexture2D *) __attribute__((weak));
+ 
+ extern sInt sExitFlag;
+ 
+@@ -285,6 +286,7 @@
+ 
+ void sRenderTargetManager_::SetTarget(sTexture2D *tex,sInt clrflags,sU32 clrcol,sTexture2D *dep)
+ {
++  if(IppRecTarget) IppRecTarget(tex);
+   if(tex)
+     sSetTarget(sTargetPara((clrflags&3)|sST_NOMSAA,clrcol,0,tex,dep));
+   else

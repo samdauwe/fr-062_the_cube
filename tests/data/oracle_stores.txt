@@ -1,0 +1,15 @@
+# Ground truth from the ORIGINAL werkkzeug4 code (tools/oracle, built from github.com/farbrausch/fr_public altona_wz4), evaluated on fr-062_party.wz4.
+# 'vertex-fnv'/'fnv' = FNV-1a over the raw memory of the vertices / 16-bit pixels. Times are g++ -O1 on the development machine (not a test).
+# Regenerate: tools/oracle/build_oracle.sh build/oracle && (cd build/oracle && ./oracle <doc>)
+loading doc.wz4
+loaded: 916 ops, 51 stores unknown=0
+sky: mesh faces=6 verts=24 clusters=1 vertex-fnv=271ab41b
+regulargrid: mesh faces=198 verts=792 clusters=1 vertex-fnv=31c1c285
+regulargridhalf: mesh faces=102 verts=408 clusters=1 vertex-fnv=79b19cc5
+morphgrid_small: mesh faces=524288 verts=540800 clusters=1 vertex-fnv=4de6c3bd
+morphgrid: mesh faces=786432 verts=811200 clusters=1 vertex-fnv=d0e409dd
+morphgrid2: mesh faces=786432 verts=811200 clusters=1 vertex-fnv=71483e37
+splittercube: mesh faces=265024 verts=625952 clusters=1 vertex-fnv=06dae875
+cell1bmp: bitmap 1024x1024 fnv=d9252b41
+cell1smallbmp: bitmap 256x256 fnv=b9adcb9d
+cell1: object of type Texture2D
